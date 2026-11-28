@@ -1418,5 +1418,12 @@ Entries:
   id: 28201
   time: '2026-11-26T23:40:43.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/282
+- author: Shimmers
+  changes:
+  - message: Made the rest of the evacuation shuttles BlueSec.
+    type: Fix
+  id: 28501
+  time: '2026-11-28T16:48:48.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/285
 Order: -1
 
