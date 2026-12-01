@@ -1,0 +1,6 @@
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: SpeedLoaderPistol40
+  result: SpeedLoaderPistol40
+  materials:
+    Steel: 200
