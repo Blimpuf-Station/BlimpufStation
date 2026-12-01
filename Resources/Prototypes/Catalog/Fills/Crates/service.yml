@@ -200,6 +200,7 @@
         - id: NewtonCradle
         - id: BoxEnvelope
         - id: BrbSign
+        - id: PrinterDocFlatpack
 
 - type: entity
   parent: CrateGenericSteel
