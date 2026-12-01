@@ -47,6 +47,7 @@
   - CellRechargerCircuitboard
   - WeaponCapacitorRechargerCircuitboard
   - FreezerElectronics
+  - PrinterDocMachineCircuitboard # Blimpuf
 
 - type: latheRecipePack
   id: EngineeringBoardsStatic
