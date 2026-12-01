@@ -2,14 +2,21 @@
   id: SpeedLoaderPistol40
   name: "speed loader (.40)"
   description: "A stripper clip pre-loaded with .40 pistol rounds. Feeds directly into the Cold Case's internal magazine."
-  parent: [BaseSpeedLoaderShotgun, BaseSecurityContraband]
+  parent: [BaseItem, BaseSecurityContraband, BaseContrabandTier3]
   components:
+  - type: SpeedLoader
   - type: BallisticAmmoProvider
+    mayTransfer: true
+    fillDelay: 0.1 #Starlight
     whitelist:
       tags:
         - CartridgePistolDP
     capacity: 8
     proto: CartridgePistol40SP
+  - type: ContainerContainer
+    containers:
+      ballistic-ammo: !type:Container
+        ents: []
   - type: Item
     size: Small
   - type: Sprite
@@ -23,3 +30,4 @@
     magState: mag
     steps: 9
     zeroVisible: false
+  - type: Appearance
