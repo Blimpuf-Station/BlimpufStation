@@ -1441,5 +1441,15 @@ Entries:
   id: 29101
   time: '2026-12-01T12:05:52.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/291
+- author: Shimmers
+  changes:
+  - message: Paradox clones now get the character info of the character they're a
+      double of.
+    type: Fix
+  - message: Hay Fever now persists after cloning.
+    type: Fix
+  id: 28301
+  time: '2026-12-01T13:10:12.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/283
 Order: -1
 
