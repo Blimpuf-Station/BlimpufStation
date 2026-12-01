@@ -1432,5 +1432,14 @@ Entries:
   id: 28601
   time: '2026-11-29T12:42:52.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/286
+- author: LadyLiliana
+  changes:
+  - message: Added the document printer circuit board to several lathes.
+    type: Add
+  - message: Added a document printer flatpack into the bureaucracy crate.
+    type: Add
+  id: 29101
+  time: '2026-12-01T12:05:52.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/291
 Order: -1
 
