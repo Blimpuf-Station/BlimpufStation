@@ -4,6 +4,7 @@ using Content.Server._Starlight.Medical.Body.Systems;
 using Content.Server._Starlight.Medical.Limbs;
 using Content.Shared.Administration;
 using Content.Shared._Starlight;
+using Content.Shared._Starlight.Medical.Body;
 using Content.Shared._Starlight.Medical.Body.Part;
 using Content.Shared._Starlight.Medical.Surgery.Components;
 using Content.Shared.Body.Components;
@@ -30,28 +31,51 @@ public sealed class LimbCommand : ToolshedCommand
 
         var limb = _body.GetBodyChildren(uid)
             .FirstOrDefault(part => _body.GetParentPartAndSlotOrNull(part.Id)?.Slot == slot);
-        if (limb == default
-            || limb.Component.PartType is not (BodyPartType.Arm or BodyPartType.Hand or BodyPartType.Leg or BodyPartType.Foot)
-            || HasComp<CustomLimbComponent>(limb.Id))
+        var partType = limb.Component?.PartType ?? BodyParts.GetBodyPart(slot);
+        if (partType is not (BodyPartType.Arm or BodyPartType.Hand or BodyPartType.Leg or BodyPartType.Foot)
+            || (limb != default && HasComp<CustomLimbComponent>(limb.Id)))
             return uid;
 
-        if (_body.GetParentPartOrNull(limb.Id) is { } parent
-            && _entitySystem.TryEntity<BodyPartComponent>(parent, out var parentPart)
-            && _entitySystem.TryEntity<TransformComponent, HumanoidAppearanceComponent, BodyComponent>(uid, out var body)
-            && _entitySystem.TryEntity<TransformComponent, MetaDataComponent, BodyPartComponent>(limb.Id, out var oldLimb))
+        EntityUid? parent;
+        Entity<TransformComponent, MetaDataComponent, BodyPartComponent>? oldLimb = null;
+        if (limb == default)
         {
-            var replacement = Spawn(prototype, body.Comp1.Coordinates);
-            if (_entitySystem.TryEntity<BodyPartComponent>(replacement, out var newLimb, log: false)
-                && newLimb.Comp.PartType == oldLimb.Comp3.PartType
-                && newLimb.Comp.Symmetry == oldLimb.Comp3.Symmetry)
-            {
-                _limbs.Amputatate(body, oldLimb);
-                _limbs.AttachLimb((body.Owner, body.Comp2), slot, parentPart, newLimb);
-            }
-            else
-                Del(replacement);
+            var freeSlotParent = _body.GetBodyChildren(uid)
+                .FirstOrDefault(part => _body.TryGetFreePartSlots(part.Id, part.Component).Contains(slot));
+            if (freeSlotParent == default)
+                return uid;
+
+            parent = freeSlotParent.Id;
+        }
+        else
+        {
+            parent = _body.GetParentPartOrNull(limb.Id);
+            if (!_entitySystem.TryEntity<TransformComponent, MetaDataComponent, BodyPartComponent>(limb.Id, out var existingLimb))
+                return uid;
+
+            oldLimb = existingLimb;
         }
 
+        if (parent is not { } parentId
+            || !_entitySystem.TryEntity<BodyPartComponent>(parentId, out var parentPart)
+            || !_entitySystem.TryEntity<TransformComponent, HumanoidAppearanceComponent, BodyComponent>(uid, out var body))
+            return uid;
+
+        var symmetry = limb.Component?.Symmetry
+            ?? (slot.StartsWith("left ", StringComparison.Ordinal) ? BodyPartSymmetry.Left : BodyPartSymmetry.Right);
+        var replacement = Spawn(prototype, body.Comp1.Coordinates);
+        if (_entitySystem.TryEntity<BodyPartComponent>(replacement, out var newLimb, log: false)
+            && newLimb.Comp.PartType == partType
+            && newLimb.Comp.Symmetry == symmetry)
+        {
+            if (oldLimb is { } part)
+                _limbs.Amputatate(body, part);
+
+            if (_limbs.AttachLimb((body.Owner, body.Comp2), slot, parentPart, newLimb))
+                return uid;
+        }
+
+        Del(replacement);
         return uid;
     }
 
