@@ -1,9 +1,9 @@
 using System.IO;
 using System.Linq;
-using Content.Shared._Blimpuf.Administration;
 using Robust.Client.UserInterface;
 using Robust.Shared.Console;
 using Robust.Shared.ContentPack;
+using Robust.Shared.Network;
 using Robust.Shared.Utility;
 
 namespace Content.Client._Blimpuf.Administration.Commands;
@@ -15,27 +15,60 @@ public sealed class LoadCharacterCommand : IConsoleCommand
 {
     public string Command => "loadcharacter";
     public string Description => "Spawn a character from a profile YAML file at your current location.";
-    public string Help => "loadcharacter [path to a .yml file in client user data]";
+    public string Help => "loadcharacter [profile.yml] [--control] [--then script.txt]";
 
     public async void Execute(IConsoleShell shell, string argStr, string[] args)
     {
-        if (args.Length > 1)
-        {
-            shell.WriteError(Help);
-            return;
-        }
-
         try
         {
-            var path = args.Length == 1 ? new ResPath(args[0]).ToRootedPath() : (ResPath?) null;
+            var index = 0;
+            ResPath? path = null;
+            if (args.Length > 0 && !args[0].StartsWith("--", StringComparison.Ordinal))
+                path = new ResPath(args[index++]).ToRootedPath();
+
+            var control = false;
+            ResPath? script = null;
+            for (; index < args.Length; index++)
+            {
+                switch (args[index])
+                {
+                    case "--control" when !control:
+                        control = true;
+                        break;
+                    case "--then" when script == null && index + 1 < args.Length &&
+                                       !string.IsNullOrWhiteSpace(args[index + 1]) &&
+                                       !args[index + 1].StartsWith("--", StringComparison.Ordinal):
+                        script = new ResPath(args[++index]).ToRootedPath();
+                        break;
+                    default:
+                        shell.WriteError(Help);
+                        return;
+                }
+            }
+
             if (path is { } profilePath && !profilePath.Extension.Equals("yml", StringComparison.OrdinalIgnoreCase))
             {
                 shell.WriteError("Select a .yml character profile.");
                 return;
             }
 
+            var net = IoCManager.Resolve<IClientNetManager>();
+            var channel = net.ServerChannel;
+            if (channel == null)
+            {
+                shell.WriteError("You must be connected to a server to load a character.");
+                return;
+            }
+
+            var userData = IoCManager.Resolve<IResourceManager>().UserData;
+            if (script is { } scriptPath && (!userData.Exists(scriptPath) || userData.IsDir(scriptPath)))
+            {
+                shell.WriteError($"Setup script not found: {scriptPath}");
+                return;
+            }
+
             await using var file = path is { } userPath
-                ? IoCManager.Resolve<IResourceManager>().UserData.OpenRead(userPath)
+                ? userData.OpenRead(userPath)
                 : await IoCManager.Resolve<IFileDialogManager>().OpenFile(
                     new FileDialogFilters(new FileDialogFilters.Group("yml")), FileAccess.Read);
             if (file == null)
@@ -43,7 +76,13 @@ public sealed class LoadCharacterCommand : IConsoleCommand
 
             using var reader = new StreamReader(file, leaveOpen: true);
             var yaml = await reader.ReadToEndAsync();
-            IoCManager.Resolve<IEntityManager>().EntityNetManager.SendSystemNetworkMessage(new LoadCharacterEvent(yaml));
+            if (net.ServerChannel != channel)
+            {
+                shell.WriteError("The server connection changed while reading the character file.");
+                return;
+            }
+
+            IoCManager.Resolve<IEntityManager>().System<LoadCharacterSystem>().Load(shell, yaml, control, script);
         }
         catch (Exception ex)
         {
@@ -53,6 +92,13 @@ public sealed class LoadCharacterCommand : IConsoleCommand
 
     public CompletionResult GetCompletion(IConsoleShell shell, string[] args)
     {
+        if (args.Length >= 2 && args[^2] == "--then")
+        {
+            var scriptPath = new ResPath(args[^1]).ToRootedPath();
+            var scripts = CompletionHelper.UserFilePath(scriptPath.ToString(), IoCManager.Resolve<IResourceManager>().UserData);
+            return CompletionResult.FromHintOptions(scripts, "Setup script");
+        }
+
         if (args.Length != 1)
             return CompletionResult.Empty;
 
