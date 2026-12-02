@@ -63,7 +63,7 @@ public abstract class SharedHeadsetSystem : EntitySystem
 
     private void GetVerb(EntityUid uid, HeadsetLoudModeComponent component, GetVerbsEvent<Verb> args)
     {
-        if (!args.CanInteract)
+        if (!args.CanInteract || !args.CanAccess)
             return;
 
         args.Verbs.Add(new Verb
