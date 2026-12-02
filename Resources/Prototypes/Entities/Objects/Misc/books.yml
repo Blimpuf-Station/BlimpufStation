@@ -89,7 +89,10 @@
       color: "#42b6f5"
   - type: GuideHelp
     guides:
-    - SS14
+    #- SS14 #Contains Metashielded info
+    - Jobs
+    - Survival
+    - Glossary
 
 - type: entity
   id: BookTheBookOfControl
