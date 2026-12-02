@@ -1,7 +1,8 @@
 - type: entity
-  id: SpeedLoaderPistol40
+  abstract: true
+  id: BaseSpeedLoaderPistol40
   name: "speed loader (.40)"
-  description: "A stripper clip pre-loaded with .40 pistol rounds. Feeds directly into the Cold Case's internal magazine."
+  description: "A stripper clip made for .40 pistol rounds. Feeds directly into the Cold Case's internal magazine."
   parent: [BaseItem, BaseSecurityContraband, BaseContrabandTier3]
   components:
   - type: SpeedLoader
@@ -12,7 +13,6 @@
       tags:
         - CartridgePistolDP
     capacity: 8
-    proto: CartridgePistol40SP
   - type: ContainerContainer
     containers:
       ballistic-ammo: !type:Container
@@ -31,3 +31,18 @@
     steps: 9
     zeroVisible: false
   - type: Appearance
+
+- type: entity
+  id: SpeedLoaderPistol40Empty
+  name: "speed loader (.40 any)"
+  suffix: empty
+  parent: [BaseSpeedLoaderPistol40]
+
+- type: entity
+  id: SpeedLoaderPistol40SP
+  name: "speed loader (.40 SP)"
+  description: "A stripper clip pre-loaded with .40 SP pistol rounds. Feeds directly into the Cold Case's internal magazine."
+  parent: [BaseSpeedLoaderPistol40]
+  components:
+  - type: BallisticAmmoProvider
+    proto: CartridgePistol40SP

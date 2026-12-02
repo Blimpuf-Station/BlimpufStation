@@ -93,7 +93,8 @@
   - MagazinePistol40HP
   - MagazinePistol40FMJ
   - MagazinePistol40Empty
-  - SpeedLoaderPistol40
+  - SpeedLoaderPistol40SP
+  - SpeedLoaderPistol40Empty
 # SMG
   - MagazinePistolSubMachineGunSP
   - MagazinePistolSubMachineGunHP
