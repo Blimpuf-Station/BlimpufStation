@@ -230,7 +230,7 @@
   - type: GuideHelp
     guides:
     - Security
-    - Antagonists
+    #- Antagonists # Blimpuf Removed due to containing metashielded information
 
 - type: entity
   id: BookHowToKeepStationClean
