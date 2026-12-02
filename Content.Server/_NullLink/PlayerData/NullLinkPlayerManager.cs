@@ -2,6 +2,8 @@
 using System.Collections.Immutable;
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
+using System.Threading;
+using System.Threading.Tasks;
 using Content.Server._Blimpuf.Discord;
 using Content.Server._NullLink.Core;
 using Content.Server._NullLink.Helpers;
@@ -31,6 +33,7 @@ public sealed partial class NullLinkPlayerManager : INullLinkPlayerManager
     [Dependency] private PlayTimeTrackingManager _playTimeTrackingManager = default!;
     [Dependency] private ISharedNullLinkPlayerResourcesManager _playerResourcesManager = default!;
     [Dependency] private IServerDbManager _dbManager = default!;
+    [Dependency] private UserDbDataManager _userDb = default!;
     [Dependency] private IAdminManager _adminManager = default!;
     [Dependency] private ITaskManager _taskManager = default!;
     [Dependency] private IBlimpufDiscordRoleProvider _blimpufDiscordRoles = default!;
@@ -56,6 +59,8 @@ public sealed partial class NullLinkPlayerManager : INullLinkPlayerManager
         _netMgr.RegisterNetMessage<MsgUpdatePlayerPlayTime>();
         _netMgr.RegisterNetMessage<MsgUpdatePlayerResources>();
         _playerManager.PlayerStatusChanged += PlayerStatusChanged;
+        // Saved loadouts require Discord roles when checking playtime bypasses.
+        _userDb.AddOnLoadPlayer(SyncBlimpufDiscordRoles);
         _cfg.OnValueChanged(NullLinkCCVars.RoleReqMentors, UpdateMentors, true);
         _cfg.OnValueChanged(NullLinkCCVars.AdminRankBuilder, UpdateAdminBuilder, true);
         _cfg.OnValueChanged(NullLinkCCVars.TitleBuild, UpdateTitleBuilder, true);
@@ -107,7 +112,6 @@ public sealed partial class NullLinkPlayerManager : INullLinkPlayerManager
                     serverGrain.PlayerConnected(e.Session.UserId)
                         .FireAndForget(err=> _sawmill.Error($"PlayerConnected dispatch failed: {err}"));
                 SendPlayerRoles(e.Session, state.Roles);
-                SyncBlimpufDiscordRoles(e.Session);
                 break;
             case SessionStatus.InGame:
                 if (_playerById.TryGetValue(e.Session.UserId, out var inGamePlayerData)
@@ -167,49 +171,44 @@ public sealed partial class NullLinkPlayerManager : INullLinkPlayerManager
     }
 
     // Blimpuf Start
-    private void SyncBlimpufDiscordRoles(ICommonSession session)
+    private async Task SyncBlimpufDiscordRoles(ICommonSession session, CancellationToken cancel)
     {
-        Pipe.RunInBackground(async () =>
+        DiscordRoleSnapshot? snapshot;
+        try
         {
-            DiscordRoleSnapshot? snapshot;
+            snapshot = await _blimpufDiscordRoles.GetRolesAsync(session.UserId).WaitAsync(cancel);
+        }
+        catch (OperationCanceledException) when (cancel.IsCancellationRequested)
+        {
+            throw;
+        }
+        catch (Exception ex)
+        {
+            _blimpufDiscordSawmill.Error($"Blimpuf Discord role sync failed for {session.UserId}: {ex}");
+            return;
+        }
 
-            try
-            {
-                snapshot = await _blimpufDiscordRoles.GetRolesAsync(session.UserId);
-            }
-            catch (Exception ex)
-            {
-                _blimpufDiscordSawmill.Error($"Blimpuf Discord role sync failed for {session.UserId}: {ex}");
-                return;
-            }
+        var userId = session.UserId.UserId;
+        if (!_playerById.TryGetValue(userId, out var playerData) || playerData.Session != session)
+            return;
 
-            if (snapshot == null)
-            {
-                var url = _blimpufDiscordLink.GetAuthUrl(session.UserId.ToString());
-                if (!string.IsNullOrEmpty(url))
-                    _taskManager.RunOnMainThread(() => OpenDiscordPrompt(session, url));
+        if (snapshot == null)
+        {
+            var url = _blimpufDiscordLink.GetAuthUrl(session.UserId.ToString());
+            if (!string.IsNullOrEmpty(url))
+                _taskManager.RunOnMainThread(() => OpenDiscordPrompt(session, url));
 
-                return;
-            }
+            return;
+        }
 
-            _taskManager.RunOnMainThread(() =>
-            {
-                var userId = session.UserId.UserId;
+        playerData.Roles = snapshot.Roles.ToImmutableHashSet();
+        playerData.RolesLoaded = true;
+        playerData.DiscordId = snapshot.DiscordId;
 
-                if (!_playerById.TryGetValue(userId, out var playerData)
-                    || playerData.Session != session)
-                    return;
-
-                playerData.Roles = snapshot.Roles.ToImmutableHashSet();
-                playerData.RolesLoaded = true;
-                playerData.DiscordId = snapshot.DiscordId;
-
-                MentorCheck(userId, playerData);
-                AdminCheck(userId, playerData);
-                RebuildTitle(userId, playerData);
-                SendPlayerRoles(playerData.Session, playerData.Roles);
-            });
-        });
+        MentorCheck(userId, playerData);
+        AdminCheck(userId, playerData);
+        RebuildTitle(userId, playerData);
+        SendPlayerRoles(playerData.Session, playerData.Roles);
     }
     // Blimpuf end
 }
