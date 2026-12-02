@@ -10,10 +10,7 @@
   roleLoadout: [ AntagWizardDuelist ]
   requirements:
   - !type:OverallPlaytimeRequirement
-    time: 48h # You've got the potential to mass grief.
-  - !type:DepartmentTimeRequirement
-    department: Security
-    time: 6h
+    time: 5h
   guides: [ WizardDuel ]
 
 # Wizard duelist starting gear
