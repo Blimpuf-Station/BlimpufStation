@@ -283,4 +283,5 @@
       storagebase: !type:AllSelector
         children:
         - id: WeaponPistolColdCase
-        - id: MagazineBoxPistol40SP
+        - id: SpeedLoaderPistol40
+        - id: SpeedLoaderPistol40
