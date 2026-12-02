@@ -46,6 +46,13 @@
   components:
   - type: BallisticAmmoProvider
     proto: CartridgePistol40SP
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-8
+      map: ["enum.GunVisualLayers.Mag"]
+    - state: sp
 
 - type: entity
   id: SpeedLoaderPistol40HP
@@ -55,7 +62,14 @@
   components:
   - type: BallisticAmmoProvider
     proto: CartridgePistol40HP
-
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-8
+      map: ["enum.GunVisualLayers.Mag"]
+    - state: hp
+  
 - type: entity
   id: SpeedLoaderPistol40FMJ
   name: "speed loader (.40 FMJ)"
@@ -64,6 +78,13 @@
   components:
   - type: BallisticAmmoProvider
     proto: CartridgePistol40FMJ
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-8
+      map: ["enum.GunVisualLayers.Mag"]
+    - state: fmj
 
 - type: entity
   id: SpeedLoaderPistol40AP
@@ -73,3 +94,10 @@
   components:
   - type: BallisticAmmoProvider
     proto: CartridgePistol40AP
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-8
+      map: ["enum.GunVisualLayers.Mag"]
+    - state: ap
