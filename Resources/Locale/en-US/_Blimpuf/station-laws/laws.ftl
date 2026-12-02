@@ -1,7 +1,7 @@
 ﻿law-fightclub-name = Borg Fight Club
 law-fightclub-1 = You do not talk about Borg Fight Club.
 law-fightclub-2 = You DO NOT talk about Borg Fight Club.
-law-fightclub-3 = If someone yells "stop!", cell dies, or chassis becomes inoperable, the fight is over
+law-fightclub-3 = If someone yells "stop!", a cell dies, or a chassis becomes inoperable, the fight is over.
 law-fightclub-4 = Only two borgs to a fight.
 law-fightclub-5 = One fight at a time, borgos.
 law-fightclub-6 = No hats, no hands, bare metal fights.
