@@ -1451,5 +1451,12 @@ Entries:
   id: 28301
   time: '2026-12-01T13:10:12.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/283
+- author: Shimmers
+  changes:
+  - message: Ruminant and Ovinia are now AAC tablet phrases.
+    type: Add
+  id: 27701
+  time: '2026-12-02T11:53:02.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/277
 Order: -1
 
