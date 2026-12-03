@@ -91,10 +91,10 @@
 - type: cargoProduct
   id: ServiceBureaucracy
   icon:
-    sprite: Objects/Misc/pens.rsi
-    state: pen
+    sprite: _Starlight/Structures/Machines/printer.rsi
+    state: icon
   product: CrateServiceBureaucracy
-  cost: 1000
+  cost: 2000 # Blimpuf increased to 2k due to adding docuPrinter
   category: cargoproduct-category-name-service
   group: market
 
