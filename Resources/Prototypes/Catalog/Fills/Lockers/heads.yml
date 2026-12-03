@@ -209,6 +209,7 @@
     - id: MetalFoamGrenade
     - id: EngineeringTechFabFlatpack # Starlight
     - id: HammerBreachingCE # Blimpuf
+    - id: WeaponParticleDecelerator # Blimpuf
     - id: BookSecureTerminalManual # Starlight
 
 # Hardsuit table, used for suit storage as well

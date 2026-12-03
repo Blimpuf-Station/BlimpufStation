@@ -104,7 +104,7 @@
         - DepartmentalTechFabCircuitboardStealObjective
         - PTechCircuitboardStealObjective
         - ClothingHeadsetAltMedicalStealObjective
-        - ClothingHeadsetAltCommandStealObjective # Captain, CCE, CCR
+        - ClothingHeadsetAltCommandStealObjective # Captain, HoP, CCE, CCR
         - FireAxeStealObjective
         - AmePartFlatpackStealObjective
         - ExpeditionsCircuitboardStealObjective
