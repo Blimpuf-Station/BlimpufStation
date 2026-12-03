@@ -1465,5 +1465,12 @@ Entries:
   id: 28401
   time: '2026-12-03T00:58:53.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/284
+- author: LadyLiliana
+  changes:
+  - message: Added stripper clips for the cold case.
+    type: Add
+  id: 29201
+  time: '2026-12-03T01:56:15.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/292
 Order: -1
 
