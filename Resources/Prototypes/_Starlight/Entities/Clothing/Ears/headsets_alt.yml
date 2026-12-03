@@ -127,13 +127,14 @@
     containers:
       key_slots:
       - EncryptionKeyService
-      - EncryptionKeyCommand
-      - EncryptionKeyCommon
+      - EncryptionKeyStationMaster # Blimpuf
   - type: Sprite
     sprite: Clothing/Ears/Headsets/command.rsi
   - type: Clothing
     sprite: Clothing/Ears/Headsets/command.rsi
   - type: HeadsetLoudMode
+  - type: StealTarget # Blimpuf
+    stealGroup: ClothingHeadsetAltCommand
 
 - type: entity
   parent: [ClothingHeadsetAlt, BaseRepresentativesContraband]

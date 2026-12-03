@@ -15808,7 +15808,7 @@ entities:
     - type: Transform
       parent: 2
       pos: 4.5,-9.5
-- proto: LockerBlueshieldFilled
+- proto: LockerBlueshieldFilledHardsuit
   entities:
   - uid: 2237
     components:
