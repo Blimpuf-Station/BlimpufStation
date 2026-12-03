@@ -95,6 +95,33 @@
         - id: BoxFolderCentComClipboard
         - id: BriefcaseBrown # Empty
 
+- type: entityTable
+  id: LockerFillBlueshieldNoHardsuit
+  table: !type:AllSelector
+    children:
+    - id: FlashlightSeclite
+    - id: ClothingShoesBootsJack
+    - id: CommandTrackerImplanter
+      amount: 3
+    - id: MedkitAdvancedFilled
+    - id: WeaponMultiphaseGun
+    - id: GreenLightShield
+    - id: ClothingEyesGlassesBlueShield
+    - id: ClothingEyesHudBlueShield
+    - id: ClothingHeadHatBeretBlueShield
+    - id: ClothingUniformJumpsuitBlueShield
+    - id: ClothingUniformJumpskirtBlueShield
+    - id: HandheldGPSBasic
+    - id: ClothingNeckCloakBsoElite
+    - id: ClothingNeckCloakBsoPoncho
+    - id: RadioHandheldSecurity
+    - id: ClothingUniformJumpsuitBlueShieldShirt
+    - id: ClothingUniformJumpskirtBlueShieldSkirt
+    - id: ClothingOuterCoatBlueShield
+    - id: ClothingOuterArmorBlueShield
+    - id: ClothingNeckCloakBsoCape
+    - id: RubberStampBSO
+
 - type: entity
   id: LockerBlueshieldFilled
   categories: [ ShouldMapStation ]
@@ -103,30 +130,22 @@
   components:
   - type: EntityTableContainerFill
     containers:
+      entity_storage: !type:NestedSelector
+        tableId: LockerFillBlueshieldNoHardsuit
+
+- type: entity
+  id: LockerBlueshieldFilledHardsuit
+  suffix: Filled, Hardsuit
+  parent: LockerBlueshield
+  components:
+  - type: EntityTableContainerFill
+    containers:
       entity_storage: !type:AllSelector
         children:
-        - id: FlashlightSeclite
-        - id: ClothingShoesBootsJack
-        - id: CommandTrackerImplanter
-          amount: 3
-        - id: MedkitAdvancedFilled
-        - id: WeaponMultiphaseGun
-        - id: GreenLightShield
-        - id: ClothingEyesGlassesBlueShield
-        - id: ClothingEyesHudBlueShield
-        - id: ClothingHeadHatBeretBlueShield
-        - id: ClothingUniformJumpsuitBlueShield
-        - id: ClothingUniformJumpskirtBlueShield
-        - id: HandheldGPSBasic
-        - id: ClothingNeckCloakBsoElite
-        - id: ClothingNeckCloakBsoPoncho
-        - id: RadioHandheldSecurity
-        - id: ClothingUniformJumpsuitBlueShieldShirt
-        - id: ClothingUniformJumpskirtBlueShieldSkirt
-        - id: ClothingOuterCoatBlueShield
-        - id: ClothingOuterArmorBlueShield
-        - id: ClothingNeckCloakBsoCape
-        - id: RubberStampBSO
+        - !type:NestedSelector
+          tableId: LockerFillBlueshieldNoHardsuit
+        - !type:NestedSelector
+          tableId: FillBlueshieldHardsuit
 
 - type: entity
   id: LockerBlueshieldFilledBluespaced
