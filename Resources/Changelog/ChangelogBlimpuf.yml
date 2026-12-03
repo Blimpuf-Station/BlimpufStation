@@ -1472,5 +1472,19 @@ Entries:
   id: 29201
   time: '2026-12-03T01:56:15.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/292
+- author: Limerent-Sun
+  changes:
+  - message: CE locker now starts with a portable particle decelerator.
+    type: Add
+  - message: HoP now has access to all department comms, except Corporate.
+    type: Tweak
+  - message: CCE now gets a hardsuit and magboots on Reach.
+    type: Fix
+  - message: HoP's headset now counts for thief "Steal the command over-ear headset"
+      objective.
+    type: Fix
+  id: 29601
+  time: '2026-12-03T11:05:10.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/296
 Order: -1
 
