@@ -1,0 +1,103 @@
+- type: entity
+  abstract: true
+  id: BaseSpeedLoaderPistol40
+  name: "speed loader (.40)"
+  description: "A stripper clip made for .40 pistol rounds. Feeds directly into the Cold Case's internal magazine."
+  parent: [BaseItem, BaseSecurityContraband, BaseContrabandTier3]
+  components:
+  - type: SpeedLoader
+  - type: BallisticAmmoProvider
+    mayTransfer: true
+    fillDelay: 0.1 #Starlight
+    whitelist:
+      tags:
+        - CartridgePistolDP
+    capacity: 8
+  - type: ContainerContainer
+    containers:
+      ballistic-ammo: !type:Container
+        ents: []
+  - type: Item
+    size: Small
+  - type: Sprite
+    sprite: _Blimpuf/Objects/Weapons/Guns/Ammunition/SpeedLoaders/pistol_40_speed_loader.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-8
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: MagazineVisuals
+    magState: mag
+    steps: 9
+    zeroVisible: false
+  - type: Appearance
+
+- type: entity
+  id: SpeedLoaderPistol40Empty
+  name: "speed loader (.40 any)"
+  suffix: empty
+  parent: [BaseSpeedLoaderPistol40]
+
+- type: entity
+  id: SpeedLoaderPistol40SP
+  name: "speed loader (.40 SP)"
+  description: "A stripper clip pre-loaded with .40 SP pistol rounds. Feeds directly into the Cold Case's internal magazine."
+  parent: [BaseSpeedLoaderPistol40]
+  components:
+  - type: BallisticAmmoProvider
+    proto: CartridgePistol40SP
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-8
+      map: ["enum.GunVisualLayers.Mag"]
+    - state: sp
+
+- type: entity
+  id: SpeedLoaderPistol40HP
+  name: "speed loader (.40 HP)"
+  description: "A stripper clip pre-loaded with .40 HP pistol rounds. Feeds directly into the Cold Case's internal magazine."
+  parent: [BaseSpeedLoaderPistol40]
+  components:
+  - type: BallisticAmmoProvider
+    proto: CartridgePistol40HP
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-8
+      map: ["enum.GunVisualLayers.Mag"]
+    - state: hp
+
+- type: entity
+  id: SpeedLoaderPistol40FMJ
+  name: "speed loader (.40 FMJ)"
+  description: "A stripper clip pre-loaded with .40 FMJ pistol rounds. Feeds directly into the Cold Case's internal magazine."
+  parent: [BaseSpeedLoaderPistol40]
+  components:
+  - type: BallisticAmmoProvider
+    proto: CartridgePistol40FMJ
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-8
+      map: ["enum.GunVisualLayers.Mag"]
+    - state: fmj
+
+- type: entity
+  id: SpeedLoaderPistol40AP
+  name: "speed loader (.40 AP)"
+  description: "A stripper clip pre-loaded with .40 AP pistol rounds. Feeds directly into the Cold Case's internal magazine."
+  parent: [BaseSpeedLoaderPistol40]
+  components:
+  - type: BallisticAmmoProvider
+    proto: CartridgePistol40AP
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-8
+      map: ["enum.GunVisualLayers.Mag"]
+    - state: ap

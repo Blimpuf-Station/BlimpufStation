@@ -16,6 +16,7 @@
   - type: RadioChime
     sound:
       path: /Audio/_Starlight/Effects/Radio/cc.ogg
+  - type: HeadsetLoudMode
 
 - type: entity
   parent: [ClothingHeadsetAlt, BaseCentcommContraband]
@@ -37,6 +38,7 @@
   - type: RadioChime
     sound:
       path: /Audio/_Starlight/Effects/Radio/cc.ogg
+  - type: HeadsetLoudMode
 
 - type: entity
   parent: [ClothingHeadsetAlt, BaseRepresentativesContraband]
@@ -57,6 +59,7 @@
   - type: RadioChime
     sound:
       path: /Audio/_Starlight/Effects/Radio/cc.ogg
+  - type: HeadsetLoudMode
 
 - type: entity
   parent: [ClothingHeadsetAlt, BaseRepresentativesContraband]
@@ -77,6 +80,7 @@
       path: /Audio/_Starlight/Effects/Radio/captain.ogg
   - type: StealTarget # Starlight
     stealGroup: ClothingHeadsetAltCommand # Starlight
+  - type: HeadsetLoudMode
 
 - type: entity
   parent: [ClothingHeadsetAlt, BaseRepresentativesContraband]
@@ -97,6 +101,7 @@
   - type: RadioChime
     sound:
       path: /Audio/_Starlight/Effects/Radio/captain.ogg
+  - type: HeadsetLoudMode
 
 - type: entity
   parent: [ClothingHeadsetAlt, BaseContrabandTier4] # Blimpuf
@@ -122,12 +127,14 @@
     containers:
       key_slots:
       - EncryptionKeyService
-      - EncryptionKeyCommand
-      - EncryptionKeyCommon
+      - EncryptionKeyStationMaster # Blimpuf
   - type: Sprite
     sprite: Clothing/Ears/Headsets/command.rsi
   - type: Clothing
     sprite: Clothing/Ears/Headsets/command.rsi
+  - type: HeadsetLoudMode
+  - type: StealTarget # Blimpuf
+    stealGroup: ClothingHeadsetAltCommand
 
 - type: entity
   parent: [ClothingHeadsetAlt, BaseRepresentativesContraband]
@@ -148,6 +155,7 @@
       path: /Audio/_Starlight/Effects/Radio/bso.ogg
   - type: StealTarget # Blimpuf
     stealGroup: ClothingHeadsetAltCommand # Blimpuf
+  - type: HeadsetLoudMode
 
 - type: entity
   parent: [ClothingHeadsetAlt, BaseSyndicateContraband]
@@ -171,6 +179,7 @@
   - type: RadioChime
     sound:
       path: /Audio/_Starlight/Effects/Radio/marauder_commander.ogg
+  - type: HeadsetLoudMode
 
 - type: entity
   parent: [ClothingHeadsetAlt, BaseSyndicateContraband]
@@ -213,6 +222,7 @@
   - type: RadioChime
     sound:
       path: /Audio/_Starlight/Effects/Radio/deathsquad.ogg
+  - type: HeadsetLoudMode
 
 - type: entity
   parent: [ ClothingHeadsetAltNanoTrasen, BaseRepresentativesContraband ]
@@ -232,6 +242,7 @@
   - type: RadioChime
     sound:
       path: /Audio/_Starlight/Effects/Radio/deathsquad.ogg
+  - type: HeadsetLoudMode
 
 - type: entity
   parent: ClothingHeadsetAlt
@@ -249,6 +260,7 @@
       sprite: _Starlight/Clothing/Ears/Headsets/global.rsi
     - type: Clothing
       sprite: _Starlight/Clothing/Ears/Headsets/global.rsi
+    - type: HeadsetLoudMode
 
 - type: entity
   parent: ClothingHeadsetAlt
@@ -266,6 +278,7 @@
       sprite: _Starlight/Clothing/Ears/Headsets/admeme.rsi
     - type: Clothing
       sprite: _Starlight/Clothing/Ears/Headsets/admeme.rsi
+    - type: HeadsetLoudMode
 
 - type: entity
   parent: ClothingHeadsetAlt

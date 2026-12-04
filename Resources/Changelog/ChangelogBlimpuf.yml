@@ -1401,5 +1401,90 @@ Entries:
   id: 23401
   time: '2026-11-19T19:36:32.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/234
+- author: Limerent-Sun
+  changes:
+  - message: Paradox clones of traitors can now perform syndicate research.
+    type: Fix
+  id: 28101
+  time: '2026-11-26T22:04:50.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/281
+- author: Shimmers
+  changes:
+  - message: '[Hotel] The HoPline is now wired correctly 2/3rds of the time, instead
+      of 0/3rds of the time.'
+    type: Fix
+  - message: '[Hotel] The rooms for the CCE and CCR no longer display loyalty to NT.'
+    type: Fix
+  id: 28201
+  time: '2026-11-26T23:40:43.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/282
+- author: Shimmers
+  changes:
+  - message: Made the rest of the evacuation shuttles BlueSec.
+    type: Fix
+  id: 28501
+  time: '2026-11-28T16:48:48.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/285
+- author: ItsMaitake
+  changes:
+  - message: New drip has been added to the wardrobe of the Quartermaster.
+    type: Add
+  id: 28601
+  time: '2026-11-29T12:42:52.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/286
+- author: LadyLiliana
+  changes:
+  - message: Added the document printer circuit board to several lathes.
+    type: Add
+  - message: Added a document printer flatpack into the bureaucracy crate.
+    type: Add
+  id: 29101
+  time: '2026-12-01T12:05:52.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/291
+- author: Shimmers
+  changes:
+  - message: Paradox clones now get the character info of the character they're a
+      double of.
+    type: Fix
+  - message: Hay Fever now persists after cloning.
+    type: Fix
+  id: 28301
+  time: '2026-12-01T13:10:12.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/283
+- author: Shimmers
+  changes:
+  - message: Ruminant and Ovinia are now AAC tablet phrases.
+    type: Add
+  id: 27701
+  time: '2026-12-02T11:53:02.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/277
+- author: Limerent-Sun
+  changes:
+  - message: Added some silly admin tools.
+    type: Add
+  id: 28401
+  time: '2026-12-03T00:58:53.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/284
+- author: LadyLiliana
+  changes:
+  - message: Added stripper clips for the cold case.
+    type: Add
+  id: 29201
+  time: '2026-12-03T01:56:15.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/292
+- author: Limerent-Sun
+  changes:
+  - message: CE locker now starts with a portable particle decelerator.
+    type: Add
+  - message: HoP now has access to all department comms, except Corporate.
+    type: Tweak
+  - message: CCE now gets a hardsuit and magboots on Reach.
+    type: Fix
+  - message: HoP's headset now counts for thief "Steal the command over-ear headset"
+      objective.
+    type: Fix
+  id: 29601
+  time: '2026-12-03T11:05:10.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/296
 Order: -1
 

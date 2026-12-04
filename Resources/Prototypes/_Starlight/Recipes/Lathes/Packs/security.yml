@@ -93,6 +93,10 @@
   - MagazinePistol40HP
   - MagazinePistol40FMJ
   - MagazinePistol40Empty
+  - SpeedLoaderPistol40SP
+  - SpeedLoaderPistol40HP
+  - SpeedLoaderPistol40FMJ
+  - SpeedLoaderPistol40Empty
 # SMG
   - MagazinePistolSubMachineGunSP
   - MagazinePistolSubMachineGunHP
@@ -220,6 +224,7 @@
   - MagazinePistolUranium
   - MagazinePistolAP
   - MagazinePistol40AP
+  - SpeedLoaderPistol40AP
 # SMG
   - MagazinePistolSubMachineGunIncendiary
   - MagazinePistolSubMachineGunUranium
