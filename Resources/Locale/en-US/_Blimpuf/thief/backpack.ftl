@@ -66,7 +66,8 @@ thief-backpack-category-prankster-name = Prankster Kit
 thief-backpack-category-prankster-description =
     Honk!
     Includes: A pie cannon, 3 pies, no-slip clown shoes,
-    a banana energy sword and a holopeel projector.
+    a banana energy sword, holopeel projector, and a 'get
+    out of jail free' card.
 
 thief-backpack-category-blinding-name = Blinding Kit
 thief-backpack-category-blinding-description =
