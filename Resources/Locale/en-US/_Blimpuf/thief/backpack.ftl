@@ -3,29 +3,28 @@
 thief-backpack-category-extrovert-name = Extrovert Kit
 thief-backpack-category-extrovert-description =
     Who doesn't like a partner in crime, right? Includes:
-    A Mind Control Implant, a hypopen filled with Nocturine,
-    and a second pair of non-chameleon thieving gloves.
+    A Mind Control Implant, a second pair of non-chameleon
+    thieving gloves, and a pair of twinpointers.
     Go get 'em, Tiger!
 
 thief-backpack-category-getaway-name = Getaway Kit
 thief-backpack-category-getaway-description =
     Got caught? No problem! This kit will help you run away
-    with style! Includes: A set of speed boots, a hyper
-    capacity power cell, a Freedom Implant, and 3 Hyperzine
-    auto injectors. Gotta go fast!
+    with style! Includes: A Scram implant, a Freedom implant,
+    3 Hyperzine auto injectors, and a pair of ordinary
+    red sneakers. Gotta go fast!
 
 thief-backpack-category-ninja-name = Ninja Kit
 thief-backpack-category-ninja-description =
     Saw this in a movie once. Fell in love with the ways
     of the ninja since!
     Includes: A battery powered chameleon stealth scarf, an
-    EMP Implant, a bottle of Tanzinide, a Hypopen and a
-    Scram Implant.
+    EMP Implant, a bottle of Tazinide, and a jet injector.
 
 thief-backpack-category-demolitionist-name = Demolitionist Kit
 thief-backpack-category-demolitionist-description =
     Walls are just a suggestion! Nothing is stopping you!
-    Includes: A breaching hammer, an RCD, 4 seismic charges
+    Includes: A breaching hammer, 4 seismic charges
     and a full Syndicate toolbox. Coming through!
 
 thief-backpack-category-infiltrator-name = Infiltrator Kit
