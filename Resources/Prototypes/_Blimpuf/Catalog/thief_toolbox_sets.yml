@@ -7,7 +7,7 @@
     state: brain
   content:
   - MindControlImplanter
-  - HypopenNocturine
+  - TwinPointerKit
   - ThievingGloves
 
 - type: thiefBackpackSet
@@ -15,11 +15,11 @@
   name: thief-backpack-category-getaway-name
   description: thief-backpack-category-getaway-description
   sprite:
-    sprite: Clothing/Shoes/Boots/speedboots.rsi
+    sprite: _Blimpuf/Clothing/Shoes/red_shoes_icon.rsi
     state: icon
   content:
-  - ClothingShoesBootsSpeed
-  - PowerCellHyper
+  - ClothingShoesColorRed
+  - ScramImplanter
   - FreedomImplanter
   - Stimpack
   - Stimpack
@@ -36,8 +36,7 @@
   - ClothingNeckChameleonPhaseCloak
   - EmpImplanter
   - ChemistryBottleTazinide
-  - Hypopen
-  - ScramImplanter
+  - JetInjector
 
 - type: thiefBackpackSet
   id: DemolitionistSet
@@ -48,7 +47,6 @@
     state: icon
   content:
   - HammerBreachingNT
-  - RCD
   - SeismicCharge
   - SeismicCharge
   - SeismicCharge
@@ -146,6 +144,7 @@
   - ClownShoesNoSlip
   - EnergySwordBanana
   - HoloprojectorClownBorg
+  - JailFree
 
 - type: thiefBackpackSet
   id: BlindingSet
