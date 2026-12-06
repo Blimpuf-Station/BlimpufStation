@@ -10,6 +10,7 @@ using Content.Server.Shuttles.Systems;
 using Content.Server.Station.Systems;
 using Content.Server.Store.Systems;
 using Content.Server.Traitor.Uplink;
+using Content.Shared._Starlight.Antags.Traitor;
 using Content.Shared.Access.Components;
 using Content.Shared.CartridgeLoader;
 using Content.Shared.Chat;
@@ -284,6 +285,9 @@ namespace Content.Server.PDA
             if (!PdaUiKey.Key.Equals(msg.UiKey))
                 return;
 
+            if (!HasComp<TraitorComponent>(msg.Actor))
+                return;
+
             // check if its locked again to prevent malicious clients opening locked uplinks
             if (HasComp<UplinkComponent>(uid) && IsUnlocked(uid))
                 _store.ToggleUi(msg.Actor, uid);
@@ -292,6 +296,9 @@ namespace Content.Server.PDA
         private void OnUiMessage(EntityUid uid, PdaComponent pda, PdaLockUplinkMessage msg)
         {
             if (!PdaUiKey.Key.Equals(msg.UiKey))
+                return;
+
+            if (!HasComp<TraitorComponent>(msg.Actor))
                 return;
 
             if (TryComp<RingerUplinkComponent>(uid, out var uplink))
