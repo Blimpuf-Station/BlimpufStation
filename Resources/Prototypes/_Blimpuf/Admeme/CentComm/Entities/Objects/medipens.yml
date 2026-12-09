@@ -195,6 +195,98 @@
         maxVol: 30
         reagents:
         - ReagentId: AmbuzolPlus
-          Quantity: 30
+          Quantity: 10
+        - ReagentId: Dylovene
+          Quantity: 20
+  - type: StaticPrice
+    price: 250
+
+- type: entity
+  parent: [BaseMedipenCC]
+  id: NacroticMedipenCC
+  name: "CDHM medipen #044 'Ascension'"
+  description: A single-dose, non-refillable medipen developed by the Central Department of Health and Medicine. It contains an experimental narcotic mixture, designed to be strong enough to make even addicts reconsider.
+  components:
+  - type: Item
+    sprite: Objects/Specific/Medical/medipen.rsi
+    inhandVisuals:
+      left:
+      - state: base-needle-inhand-left
+      - state: base-colorA-inhand-left
+        color: "#035D00"  # Green
+      - state: base-colorB-inhand-left
+        color: "#BF8933"  # Gold
+      right:
+      - state: base-needle-inhand-right
+      - state: base-colorA-inhand-right
+        color: "#035D00" # Green
+      - state: base-colorB-inhand-right
+        color: "#BF8933" # Gold
+    size: Tiny
+  - type: Sprite
+    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
+    layers:
+    - state: ccinjector5
+      map: ["enum.SolutionContainerLayers.Fill"]
+  - type: SolutionContainerVisuals
+    maxFillLevels: 1
+    changeColor: false
+    emptySpriteName: ccinjector5_empty
+  - type: SolutionContainerManager
+    solutions:
+      pen:
+        maxVol: 30
+        reagents:
+        - ReagentId: Phenylpiperidine
+          Quantity: 6.5
+        - ReagentId: Frezon
+          Quantity: 11.75
+        - ReagentId: Desoxyephedrine
+          Quantity: 11.75
+  - type: StaticPrice
+    price: 250
+
+- type: entity
+  parent: [BaseMedipenCC]
+  id: SoberMedipenCC
+  name: "CDHM medipen #045 'System Purge'"
+  description: A single-dose, non-refillable medipen developed by the Central Department of Health and Medicine. It contains an experimental drug mixture, designed to immediately sober up from all influences.
+  components:
+  - type: Item
+    sprite: Objects/Specific/Medical/medipen.rsi
+    inhandVisuals:
+      left:
+      - state: base-needle-inhand-left
+      - state: base-colorA-inhand-left
+        color: "#035D00"  # Green
+      - state: base-colorB-inhand-left
+        color: "#BF8933"  # Gold
+      right:
+      - state: base-needle-inhand-right
+      - state: base-colorA-inhand-right
+        color: "#035D00" # Green
+      - state: base-colorB-inhand-right
+        color: "#BF8933" # Gold
+    size: Tiny
+  - type: Sprite
+    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
+    layers:
+    - state: ccinjector5
+      map: ["enum.SolutionContainerLayers.Fill"]
+  - type: SolutionContainerVisuals
+    maxFillLevels: 1
+    changeColor: false
+    emptySpriteName: ccinjector5_empty
+  - type: SolutionContainerManager
+    solutions:
+      pen:
+        maxVol: 30
+        reagents:
+        - ReagentId: Haloperidol
+          Quantity: 10
+        - ReagentId: Ethylredoxrazine
+          Quantity: 10
+        - ReagentId: Diphenylmethylamine
+          Quantity: 10
   - type: StaticPrice
     price: 250

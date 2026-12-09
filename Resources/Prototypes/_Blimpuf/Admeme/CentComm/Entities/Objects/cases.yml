@@ -88,7 +88,7 @@
   id: MiniSyringeCaseCC
   suffix: Empty
   parent: [ BaseStorageItem, BaseBagOpenClose, ContentsExplosionResistanceBase, BaseCentcommContraband ]
-  name: CentComm mini syringe case
+  name: CDHM mini syringe case
   description: A locked case to store mini syringes safely.
   components:
   - type: ExplosionResistance
@@ -452,7 +452,7 @@
 
 - type: entity
   id: MiniSyringeCaseCCFilledBurn
-  suffix: Arsonist
+  suffix: Burning Desire
   parent: MiniSyringeCaseCC
   components:
   - type: EntityTableContainerFill

@@ -183,7 +183,7 @@
 - type: entity
   name: "CDHM mini syringe 'Explosive'"
   parent: BaseMiniSyringeCC
-  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains an explosive mixture.
+  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains a explosive mixture.
   id: MiniSyringeCCExplosive
   components:
   - type: SolutionContainerManager
@@ -198,9 +198,82 @@
           Quantity: 15
 
 - type: entity
-  name: "CDHM mini syringe 'Arsonist'"
+  name: "CDHM mini syringe 'High Explosive'"
   parent: BaseMiniSyringeCC
-  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains a self-igniting mixture.
+  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains a volatile explosive mixture.
+  id: MiniSyringeCCHighExplosive
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      injector:
+        maxVol: 30
+        canReact: false
+        temperature: 370
+        reagents:
+        - ReagentId: Chlorine
+          Quantity: 7.5
+        - ReagentId: Fluorine
+          Quantity: 22.5
+
+- type: entity
+  name: "CDHM mini syringe 'Flash'"
+  parent: BaseMiniSyringeCC
+  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains a mixture designed to blind people.
+  id: MiniSyringeCCFlash
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      injector:
+        maxVol: 30
+        canReact: false
+        reagents:
+        - ReagentId: Aluminium
+          Quantity: 10
+        - ReagentId: Sulfur
+          Quantity: 10
+        - ReagentId: Potassium
+          Quantity: 10
+
+- type: entity
+  name: "CDHM mini syringe 'EMP'"
+  parent: BaseMiniSyringeCC
+  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains a mixture designed to disrupt electronics.
+  id: MiniSyringeCCEmp
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      injector:
+        maxVol: 30
+        canReact: false
+        reagents:
+        - ReagentId: Aluminium
+          Quantity: 10
+        - ReagentId: Iron
+          Quantity: 10
+        - ReagentId: Uranium
+          Quantity: 10
+
+- type: entity
+  name: "CDHM mini syringe #001 'Combat Mix'"
+  parent: BaseMiniSyringeCC
+  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains an experimental medication mix, desgined as combat medication.
+  id: MiniSyringeCCHealing
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      injector:
+        maxVol: 30
+        canReact: false
+        reagents:
+        - ReagentId: Omnizine
+          Quantity: 25
+        - ReagentId: TranexamicAcid
+          Quantity: 5
+
+- type: entity
+  name: "CDHM mini syringe 'Burning Desire'"
+  parent: BaseMiniSyringeCC
+  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains a self-igniting mixture designed for combat purposes.
   id: MiniSyringeCCBurn
   components:
   - type: SolutionContainerManager
@@ -215,10 +288,10 @@
           Quantity: 29.99
 
 - type: entity
-  name: "CDHM mini syringe 'Combat Mix'"
+  name: "CDHM mini syringe 'Ashing Evidence'"
   parent: BaseMiniSyringeCC
-  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices.  It contains an experimental medication mix, desgined as combat medication.
-  id: MiniSyringeCCHealing
+  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains a highly volatile self-igniting mixture designed to leave no evidence.
+  id: MiniSyringeCCPlasmaBurn
   components:
   - type: SolutionContainerManager
     solutions:
@@ -226,7 +299,30 @@
         maxVol: 30
         canReact: false
         reagents:
-        - ReagentId: Omnizine
-          Quantity: 25
-        - ReagentId: TranexamicAcid
-          Quantity: 5
+        - ReagentId: Phlogiston
+          Quantity: 0.02
+        - ReagentId: Napalm
+          Quantity: 10
+        - ReagentId: Plasma
+          Quantity: 6.66
+        - ReagentId: Phosphorus
+          Quantity: 6.66
+        - ReagentId: SulfuricAcid
+          Quantity: 6.66
+
+- type: entity
+  name: "CDHM mini syringe #052 'Peace & Quiet'"
+  parent: BaseMiniSyringeCC
+  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains an experimental drug mix designed to shut noisy people up.
+  id: MiniSyringeCCQuietPeace
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      injector:
+        maxVol: 30
+        canReact: false
+        reagents:
+        - ReagentId: Silencer
+          Quantity: 15
+        - ReagentId: Pax
+          Quantity: 15
