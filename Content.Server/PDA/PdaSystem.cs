@@ -10,7 +10,7 @@ using Content.Server.Shuttles.Systems;
 using Content.Server.Station.Systems;
 using Content.Server.Store.Systems;
 using Content.Server.Traitor.Uplink;
-using Content.Shared._Starlight.Antags.Traitor;
+using Content.Shared._Starlight.Antags.Traitor; // Blimpuf
 using Content.Shared.Access.Components;
 using Content.Shared.CartridgeLoader;
 using Content.Shared.Chat;
@@ -19,6 +19,7 @@ using Content.Shared.Implants;
 using Content.Shared.Inventory;
 using Content.Shared.Light;
 using Content.Shared.Light.EntitySystems;
+using Content.Shared.NukeOps; // Blimpuf
 using Content.Shared.PDA;
 using Content.Shared.PDA.Ringer;
 using Robust.Server.Containers;
@@ -285,7 +286,7 @@ namespace Content.Server.PDA
             if (!PdaUiKey.Key.Equals(msg.UiKey))
                 return;
 
-            if (!HasComp<TraitorComponent>(msg.Actor))
+            if (!CanUseUplink(msg.Actor))
                 return;
 
             // check if its locked again to prevent malicious clients opening locked uplinks
@@ -298,7 +299,7 @@ namespace Content.Server.PDA
             if (!PdaUiKey.Key.Equals(msg.UiKey))
                 return;
 
-            if (!HasComp<TraitorComponent>(msg.Actor))
+            if (!CanUseUplink(msg.Actor))
                 return;
 
             if (TryComp<RingerUplinkComponent>(uid, out var uplink))
@@ -307,6 +308,13 @@ namespace Content.Server.PDA
                 UpdatePdaUi(uid, pda);
             }
         }
+
+        // Blimpuf start - only traitors and nuclear operatives can open PDA uplinks
+        private bool CanUseUplink(EntityUid user)
+        {
+            return HasComp<TraitorComponent>(user) || HasComp<NukeOperativeComponent>(user);
+        }
+        // Blimpuf end
 
         private bool IsUnlocked(EntityUid uid)
         {
