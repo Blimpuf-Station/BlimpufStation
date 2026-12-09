@@ -8404,4 +8404,431 @@
   id: 407561
   time: '2026-08-13T14:28:17.000000+00:00'
   url: https://github.com/ss14Starlight/space-station-14/pull/5429
+- author: RedSpeeds
+  changes:
+  - message: Added a printout of the animal your faxing.
+    type: Add
+  id: 407583
+  time: '2026-08-16T10:51:06.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5593
+- author: Romero
+  changes:
+  - message: Thermal implant are now a tech 3 med technology.
+    type: Tweak
+  id: 407581
+  time: '2026-08-16T10:51:04.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5545
+- author: Romero
+  changes:
+  - message: NVG are moved to tier 2.
+    type: Tweak
+  id: 407582
+  time: '2026-08-16T10:51:04.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5545
+- author: RedSpeeds
+  changes:
+  - message: Added a printout of the animal your faxing.
+    type: Add
+  id: 407583
+  time: '2026-08-16T10:51:06.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5593
+- author: bynddark8, Rinary1
+  changes:
+  - message: Introduces recipes for doughs and cake batter to the in game guidebook.
+    type: Add
+  id: 407586
+  time: '2026-08-16T11:48:34.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5354
+- author: bynddark8, Rinary1
+  changes:
+  - message: Introduces a method to document chemical reactions in the guidebook  as cooking recipes.
+    type: Add
+  id: 407587
+  time: '2026-08-16T11:48:34.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5354
+- author: OMEGA
+  changes:
+  - message: Air alarm variants for Chamber, ChamberUnlocked, and Sauna for mapping use.
+    type: Add
+  id: 407588
+  time: '2026-08-16T12:16:59.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5542
+- author: OMEGA
+  changes:
+  - message: Scrubber and vent variants for Chamber, ChamberUnlocked, and Sauna for mapping use.
+    type: Add
+  id: 407589
+  time: '2026-08-16T12:16:59.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5542
+- author: OMEGA
+  changes:
+  - message: Changed all air alarm variants to reflect their function.
+    type: Tweak
+  id: 407590
+  time: '2026-08-16T12:16:59.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5542
+- author: Orange Juice Goose
+  changes:
+  - message: Electrolyser now runs off of HV electricity, solid plasma can be used to massively boot its output.
+    type: Tweak
+  id: 407593
+  time: '2026-08-16T12:38:33.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5571
+- author: Orange Juice Goose
+  changes:
+  - message: Tesla coils and grounding rods can now electrolyze with very low efficiency.
+    type: Tweak
+  id: 407594
+  time: '2026-08-16T12:38:33.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5571
+- author: Orange Juice Goose
+  changes:
+  - message: Electrolyzer can no longer use uranium sheets as fuel.
+    type: Remove
+  id: 407595
+  time: '2026-08-16T12:38:33.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5571
+- author: Musiklie
+  changes:
+  - message: Removed the DoorRuntime event, NT finally solved the virus.
+    type: Remove
+  id: 407596
+  time: '2026-08-16T12:38:35.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5607
+- author: SirLutz
+  changes:
+  - message: Malign Minons now can fly over railings, tables, computers, thus not getting stuck.
+    type: Add
+  id: 407597
+  time: '2026-08-16T12:38:37.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5563
+- author: SirLutz
+  changes:
+  - message: Malign Minions now ghost after death when pressing WASD.
+    type: Add
+  id: 407598
+  time: '2026-08-16T12:38:37.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5563
+- author: SirLutz
+  changes:
+  - message: Malign Minions now have FlyingMobHitboxes.
+    type: Add
+  id: 407599
+  time: '2026-08-16T12:38:37.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5563
+- author: SirLutz
+  changes:
+  - message: Custoidan and Oracle do more struct damage so they can break reinf. windows.
+    type: Tweak
+  id: 407600
+  time: '2026-08-16T12:38:37.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5563
+- author: SirLutz
+  changes:
+  - message: Colossal Ingress now can also remove secure windoors and small firelocks.
+    type: Fix
+  id: 407601
+  time: '2026-08-16T12:38:37.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5563
+- author: SirLutz
+  changes:
+  - message: Malign passageway health reduced from 600->300, and RCD can remove them now.
+    type: Tweak
+  id: 407602
+  time: '2026-08-16T12:38:37.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5563
+- author: Caws
+  changes:
+  - message: Space koi are now pacified and should no longer angrily bite the windows of their fish tanks.
+    type: Tweak
+  id: 407603
+  time: '2026-08-16T13:06:48.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5631
+- author: DocMoth
+  changes:
+  - message: Foxfire Charm to fashion vend.
+    type: Add
+  id: 407610
+  time: '2026-08-16T14:57:21.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5659
+- author: SirLutz
+  changes:
+  - message: Turnstile HP reduced from 500-> 150.
+    type: Tweak
+  id: 407648
+  time: '2026-08-16T15:53:53.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5672
+- author: SirLutz
+  changes:
+  - message: Airlocks HP reduced from 500 -> 300.
+    type: Tweak
+  id: 407649
+  time: '2026-08-16T15:53:53.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5672
+- author: SirLutz
+  changes:
+  - message: Firelocks HP reduced from 500 -> 250.
+    type: Tweak
+  id: 407650
+  time: '2026-08-16T15:53:53.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5672
+- author: SirLutz
+  changes:
+  - message: Reinf. Windoors HP reduced from 400 -> 300.
+    type: Tweak
+  id: 407651
+  time: '2026-08-16T15:53:53.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5672
+- author: SirLutz
+  changes:
+  - message: Rebuffed Turnstiles to 250HP, but now costs 4 Rods and 2 Plasteel and door eletronics.
+    type: Tweak
+  id: 408006
+  time: '2026-08-30T18:09:30.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5689
+- author: SirLutz
+  changes:
+  - message: Turnstile Assembly, now you can move it after deconstruction.
+    type: Add
+  id: 408007
+  time: '2026-08-30T18:09:30.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5689
+- author: SirLutz
+  changes:
+  - message: Turnstile can now take door eletronics, so easy config managment.
+    type: Add
+  id: 408008
+  time: '2026-08-30T18:09:30.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5689
+- author: OMEGA
+  changes:
+  - message: The engi dispenser now has a separate Atmospherics tab, and sells a mini jetpack, double emergency oxygen and nitrogen tanks, and a holofan projector.
+    type: Add
+  id: 407652
+  time: '2026-08-16T15:53:55.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5638
+- author: OMEGA
+  changes:
+  - message: The EngiVend now stocks a handheld radio, Geiger counter and hand labeler.
+    type: Add
+  id: 407653
+  time: '2026-08-16T15:53:55.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5638
+- author: OMEGA
+  changes:
+  - message: The EngiDrobe and AtmosDrobe now stock a utility belt and a gas mask.
+    type: Add
+  id: 407654
+  time: '2026-08-16T15:53:55.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5638
+- author: OMEGA
+  changes:
+  - message: The Chief Engineer's access configurator now starts in their toolbelt instead of their locker.
+    type: Tweak
+  id: 407655
+  time: '2026-08-16T15:53:55.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5638
+- author: OMEGA
+  changes:
+  - message: Removed duplicate items from the Chief Engineer's locker.
+    type: Remove
+  id: 407656
+  time: '2026-08-16T15:53:55.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5638
+- author: Conflee
+  changes:
+  - message: increased Max Title Length from 25 to 35, and Max Content Length from 2048 to 3072, for News Articles.
+    type: Tweak
+  id: 407658
+  time: '2026-08-16T16:24:10.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5636
+- author: Johnny
+  changes:
+  - message: Added some extra spawners for mappers to use for EVA ERT.
+    type: Add
+  id: 407659
+  time: '2026-08-16T16:24:12.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5654
+- author: Johnny
+  changes:
+  - message: Changed some other loadouts slightly based off feedback.
+    type: Tweak
+  id: 407661
+  time: '2026-08-16T16:24:12.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5654
+- author: Johnny
+  changes:
+  - message: ERT Now actually get knives in their boots (including magboots).
+    type: Tweak
+  id: 407662
+  time: '2026-08-16T16:24:12.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5654
+- author: Musiklie
+  changes:
+  - message: Mumbling (ending the message with ..) will now make your text smaller.
+    type: Tweak
+  id: 407663
+  time: '2026-08-16T16:57:14.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5663
+- author: Common
+  changes:
+  - message: Specific accesses added for Clown and Mime.
+    type: Add
+  id: 407664
+  time: '2026-08-16T16:57:16.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5665
+- author: Common
+  changes:
+  - message: Change access on Clown Vend and Locker from theatre to Clown.
+    type: Tweak
+  id: 407665
+  time: '2026-08-16T16:57:16.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5665
+- author: Common
+  changes:
+  - message: Change access on Mime Vend and Locker from theatre to Mime.
+    type: Tweak
+  id: 407666
+  time: '2026-08-16T16:57:16.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5665
+- author: Conflee
+  changes:
+  - message: Added a Cat Bed, Raccoon Bed, generic Pet Bed, and 9 colored Soft Pet Beds, for more decorating options for mappers.
+    type: Add
+  id: 407667
+  time: '2026-08-16T17:31:59.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5666
+- author: Conflee
+  changes:
+  - message: Resprited the Dog Bed slightly to match the new Pet Beds.
+    type: Tweak
+  id: 407668
+  time: '2026-08-16T17:31:59.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5666
+- author: briochebear
+  changes:
+  - message: Added janitorial maid dress to janitor jumpsuit loadout.
+    type: Add
+  id: 407669
+  time: '2026-08-16T17:32:01.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5643
+- author: briochebear
+  changes:
+  - message: Added janitorial maid dress to service worker loadout.
+    type: Add
+  id: 407670
+  time: '2026-08-16T17:32:01.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5643
+- author: briochebear
+  changes:
+  - message: Added janitorial maid dress to trinkets category, under maid dresses.
+    type: Add
+  id: 407671
+  time: '2026-08-16T17:32:01.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5643
+- author: briochebear
+  changes:
+  - message: Janidrobe now offers the janitorial maid dress under the contraband catalogue, instead of the emagged catalogue.
+    type: Tweak
+  id: 407672
+  time: '2026-08-16T17:32:01.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5643
+- author: XeroTec/Meepmerp
+  changes:
+  - message: Plasteel knuckle dusters crafting recipe.
+    type: Add
+  id: 407675
+  time: '2026-08-16T18:06:06.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5609
+- author: XeroTec/Meepmerp
+  changes:
+  - message: Plasteel knuckle dusters makeshift anvil recipe.
+    type: Add
+  id: 407676
+  time: '2026-08-16T18:06:06.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5609
+- author: Conflee
+  changes:
+  - message: Changed the EntityHealthBarOverlay (Med HUD health bar) to not render if the entity is full health. This removes some visual clutter and should make parsing who is hurt in medbay easier for med staff.
+    type: Tweak
+  id: 407677
+  time: '2026-08-16T18:06:08.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5625
+- author: Rhapsody (Pepta Vismahl)
+  changes:
+  - message: Removed medical analyzer from medical cyborg modules.
+    type: Remove
+  id: 407678
+  time: '2026-08-16T19:58:13.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5622
+- author: Rhapsody (Pepta Vismahl)
+  changes:
+  - message: Medical cyborgs can now scan from the action hotbar, like with medical PDAs.
+    type: Add
+  id: 407679
+  time: '2026-08-16T19:58:13.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5622
+- author: STARLIGHT TEAM
+  changes:
+  - message: Guidebook entries with basic information on how to create for all existing atmospheric gasses AND metal hydrogen.
+    type: Add
+  id: 407685
+  time: '2026-08-17T11:23:48.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5219
+- author: STARLIGHT TEAM
+  changes:
+  - message: Lizard plushie and lizard sword chemistry recipes.
+    type: Add
+  id: 407686
+  time: '2026-08-17T11:47:10.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5412
+- author: STARLIGHT TEAM
+  changes:
+  - message: Amethyst Lizitar. Hew!
+    type: Add
+  id: 407687
+  time: '2026-08-17T11:47:10.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5412
+- author: STARLIGHT TEAM
+  changes:
+  - message: Lizard swords inject a little bit of juice on hit. Weh!
+    type: Tweak
+  id: 407688
+  time: '2026-08-17T11:47:10.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5412
+- author: STARLIGHT TEAM
+  changes:
+  - message: Amethyst lizard sword added to maints weapon pool and grand lottery loot pool.
+    type: Tweak
+  id: 407689
+  time: '2026-08-17T11:47:10.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5412
+- author: OJG
+  changes:
+  - message: Increased base electrolyzer fuel value of plasma sheets.
+    type: Tweak
+  id: 407753
+  time: '2026-08-18T22:19:03.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5690
+- author: OJG
+  changes:
+  - message: Adjust electrolyzer values to ensure plasma sheets last long than 2 seconds.
+    type: Tweak
+  id: 407754
+  time: '2026-08-18T22:19:03.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5690
+- author: OJG
+  changes:
+  - message: Lowered tesla-coil and grounding rod electrolyzing efficiency.
+    type: Tweak
+  id: 407755
+  time: '2026-08-18T22:19:03.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5690
+- author: OJG
+  changes:
+  - message: Made electrolyzer account for heatscale factor.
+    type: Fix
+  id: 407756
+  time: '2026-08-18T22:19:03.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5690
 Order: -1
