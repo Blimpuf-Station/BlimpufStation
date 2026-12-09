@@ -1,5 +1,6 @@
 using Content.Shared.Emag.Systems;
 using Content.Shared.Tag;
+using Content.Shared.Whitelist;
 using Robust.Shared.Audio;
 using Robust.Shared.GameStates;
 using Robust.Shared.Prototypes;
@@ -89,4 +90,10 @@ public sealed partial class EmagComponent : Component
     /// </summary>
     [DataField] public bool DoEmaggedSound = true;
     //#endregion Starlight
+
+    /// <summary>
+    /// Blimpuf - Restricts which entities this emag can target. If null, the usual emag target checks apply.
+    /// </summary>
+    [DataField, AutoNetworkedField]
+    public EntityWhitelist? TargetWhitelist;
 }

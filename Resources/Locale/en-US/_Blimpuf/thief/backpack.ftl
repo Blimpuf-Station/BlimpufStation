@@ -79,6 +79,6 @@ thief-backpack-category-silicon-artist-name = Silicon Artist Kit
 thief-backpack-category-silicon-artist-description =
     There is no master but you,
     and borgs shall be your prophet.
-    Includes: An emag, a binary translator encrpytion key,
-    a roboticist ID card, and a stealth module for your
-    new cyborg friend.
+    Includes: A cyborg-only emag, a binary translator
+    encryption key, a roboticist ID card, and a
+    stealth module for your new cyborg friend.
