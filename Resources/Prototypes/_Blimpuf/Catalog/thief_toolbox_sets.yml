@@ -159,3 +159,16 @@
   - GrenadeFlashBang
   - ClusterBangFull
   - ClothingEyesGlassesSunglasses
+
+- type: thiefBackpackSet
+  id: SiliconArtistSet
+  name: thief-backpack-category-silicon-artist-name
+  description: thief-backpack-category-silicon-artist-description
+  sprite:
+    sprite: Mobs/Silicon/Chassis/synd_eng.rsi
+    state: borg
+  content:
+  - RoboticistIDCard
+  - BorgModuleSyndicateStealth
+  - Emag
+  - EncryptionKeyBinarySyndicate

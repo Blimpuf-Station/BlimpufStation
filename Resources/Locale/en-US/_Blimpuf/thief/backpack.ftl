@@ -75,3 +75,10 @@ thief-backpack-category-blinding-description =
     Includes: A 6 charge flash, 2 flashbangs, a clusterbang
     and some sick shades so you don't get blinded yourself.
 
+thief-backpack-category-silicon-artist-name = Silicon Artist Kit
+thief-backpack-category-silicon-artist-description =
+    There is no master but you,
+    and borgs shall be your prophet.
+    Includes: An emag, a binary translator encrpytion key,
+    a roboticist ID card, and a stealth module for your
+    new cyborg friend.
