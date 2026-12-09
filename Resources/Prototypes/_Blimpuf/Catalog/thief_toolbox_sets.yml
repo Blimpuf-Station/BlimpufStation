@@ -169,6 +169,6 @@
     state: borg
   content:
   - RoboticistIDCard
-  - BorgModuleSyndicateStealth
+  - BorgModuleStealth
   - EmagCyborg
   - EncryptionKeyBinarySyndicate

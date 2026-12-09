@@ -1,0 +1,11 @@
+- type: entity
+  parent: BorgModuleSyndicateStealth
+  id: BorgModuleStealth
+  name: stealth module
+  description: Contains an adaptation of the infiltration suit's cloaking device that fits standard crew cyborgs.
+  components:
+  - type: Tag
+    tags:
+    - BorgModuleGeneric
+    - BorgModuleSyndicateStealth
+    - PersonnelStorage
