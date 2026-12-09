@@ -54,7 +54,7 @@ thief-backpack-category-bluespace-description =
     Who knew harnessing the power of bluespace would
     make such an effective thief?
     Includes: A pair of Quantum spin inverters, a
-    Bluespace Backpack, and 4 Bluespace Crystals.
+    chameleon Bluespace Backpack, and 4 Bluespace Crystals.
 
 thief-backpack-category-self-defence-name = Self Defence Kit
 thief-backpack-category-self-defence-description =
