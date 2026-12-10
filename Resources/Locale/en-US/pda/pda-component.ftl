@@ -18,6 +18,7 @@ comp-pda-io-no-programs-available = No Programs Available
 
 pda-bound-user-interface-show-uplink-title = Open Uplink
 pda-bound-user-interface-show-uplink-description = Access your uplink
+pda-uplink-access-denied = Your attempt to fiddle with the PDA fails.
 
 pda-bound-user-interface-lock-uplink-title = Lock Uplink
 pda-bound-user-interface-lock-uplink-description = Prevent anyone from accessing your uplink without the code
