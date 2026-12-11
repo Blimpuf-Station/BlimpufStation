@@ -6,6 +6,7 @@
     - id: BoxFolderClipboardSalvageLead
     - id: RubberStampSalvageLead
     - id: ClothingNeckMantleDecoratedSalvager
+    - id: Weaponpkashotgun
 
 - type: entityTable
   id: FillSalvageLeadHardsuitSpatio
