@@ -1,8 +1,10 @@
 ﻿using System.Linq;
 using Content.Server.Store.Components;
+using Content.Shared._Starlight.Antags.Traitor; // Blimpuf
 using Content.Shared.FixedPoint;
 using Content.Shared.Implants.Components;
 using Content.Shared.Interaction;
+using Content.Shared.NukeOps; // Blimpuf
 using Content.Shared.Popups;
 using Content.Shared.Stacks;
 using Content.Shared.Store.Components;
@@ -90,6 +92,16 @@ public sealed partial class StoreSystem : EntitySystem
 
     private void OnStoreOpenAttempt(EntityUid uid, StoreComponent component, ActivatableUIOpenAttemptEvent args)
     {
+        // Blimpuf start - error feedback if a non-syndicate attempts to use an uplink radio
+        if (!args.Silent && !HasComp<TraitorComponent>(args.User) && !HasComp<NukeOperativeComponent>(args.User)
+            && IsSyndicateUplinkRadio(uid))
+        {
+            _popup.PopupEntity(Loc.GetString("store-uplink-radio-unresponsive"), uid, args.User);
+            args.Cancel();
+            return;
+        }
+        // Blimpuf end
+
         if (!component.OwnerOnly)
             return;
 
@@ -107,6 +119,16 @@ public sealed partial class StoreSystem : EntitySystem
 
         args.Cancel();
     }
+
+    // Blimpuf start - verify if an uplink radio should be locked to syndicate agents only
+    private bool IsSyndicateUplinkRadio(EntityUid uid)
+    {
+        return MetaData(uid).EntityPrototype is { } prototype
+            && (prototype.ID == "BaseUplinkRadio"
+                || _proto.EnumerateAllParents<EntityPrototype>(prototype.ID, includeSelf: true)
+                    .Any(parent => parent.id == "BaseUplinkRadioPreset"));
+    }
+    // Blimpuf end
 
     private void OnAfterInteract(EntityUid uid, CurrencyComponent component, AfterInteractEvent args)
     {

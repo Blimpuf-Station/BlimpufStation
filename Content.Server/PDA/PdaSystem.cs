@@ -1,30 +1,44 @@
+using System.Numerics;
 using Content.Server.Access.Systems;
 using Content.Server.AlertLevel;
 using Content.Server.CartridgeLoader;
 using Content.Server.Chat.Managers;
+using Content.Server.Chat.Systems;
+using Content.Server.Electrocution;
 using Content.Server.Instruments;
 using Content.Server.PDA.Ringer;
+using Content.Server.Popups;
 using Content.Server.RoundEnd;
 using Content.Server.Shuttles.Components;
 using Content.Server.Shuttles.Systems;
 using Content.Server.Station.Systems;
 using Content.Server.Store.Systems;
 using Content.Server.Traitor.Uplink;
+using Content.Shared._Starlight.Antags.Traitor; // Blimpuf
 using Content.Shared.Access.Components;
 using Content.Shared.CartridgeLoader;
 using Content.Shared.Chat;
+using Content.Shared.Damage;
+using Content.Shared.Damage.Prototypes;
+using Content.Shared.Damage.Systems;
 using Content.Shared.DeviceNetwork.Components;
+using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Implants;
 using Content.Shared.Inventory;
 using Content.Shared.Light;
 using Content.Shared.Light.EntitySystems;
+using Content.Shared.NukeOps; // Blimpuf
 using Content.Shared.PDA;
 using Content.Shared.PDA.Ringer;
+using Content.Shared.Popups;
+using Content.Shared.Speech.Components;
+using Content.Shared.Stunnable;
 using Robust.Server.Containers;
 using Robust.Server.GameObjects;
 using Robust.Shared.Configuration;
 using Robust.Shared.Containers;
 using Robust.Shared.Player;
+using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
 using Content.Shared.CCVar;
 using Robust.Shared.Timing;
@@ -33,12 +47,21 @@ namespace Content.Server.PDA
 {
     public sealed partial class PdaSystem : SharedPdaSystem
     {
+        private static readonly ProtoId<DamageTypePrototype> CellularDamage = "Cellular";
+
         [Dependency] private CartridgeLoaderSystem _cartridgeLoader = default!;
+        [Dependency] private DamageableSystem _damageable = default!;
+        [Dependency] private ElectrocutionSystem _electrocution = default!;
+        [Dependency] private SharedHandsSystem _hands = default!;
         [Dependency] private InstrumentSystem _instrument = default!;
+        [Dependency] private PopupSystem _popup = default!;
+        [Dependency] private IPrototypeManager _prototypeManager = default!;
         [Dependency] private RingerSystem _ringer = default!;
+        [Dependency] private SharedStunSystem _stun = default!;
         [Dependency] private StationSystem _station = default!;
         [Dependency] private StoreSystem _store = default!;
         [Dependency] private IChatManager _chatManager = default!;
+        [Dependency] private ChatSystem _chat = default!;
         [Dependency] private UserInterfaceSystem _ui = default!;
         [Dependency] private UnpoweredFlashlightSystem _unpoweredFlashlight = default!;
         [Dependency] private ContainerSystem _containerSystem = default!;
@@ -284,14 +307,24 @@ namespace Content.Server.PDA
             if (!PdaUiKey.Key.Equals(msg.UiKey))
                 return;
 
-            // check if its locked again to prevent malicious clients opening locked uplinks
-            if (HasComp<UplinkComponent>(uid) && IsUnlocked(uid))
-                _store.ToggleUi(msg.Actor, uid);
+            if (!HasComp<UplinkComponent>(uid) || !IsUnlocked(uid))
+                return;
+
+            if (!CanUseUplink(msg.Actor))
+            {
+                RejectUplinkAccess(uid, msg.Actor);
+                return;
+            }
+
+            _store.ToggleUi(msg.Actor, uid);
         }
 
         private void OnUiMessage(EntityUid uid, PdaComponent pda, PdaLockUplinkMessage msg)
         {
             if (!PdaUiKey.Key.Equals(msg.UiKey))
+                return;
+
+            if (!CanUseUplink(msg.Actor))
                 return;
 
             if (TryComp<RingerUplinkComponent>(uid, out var uplink))
@@ -300,6 +333,28 @@ namespace Content.Server.PDA
                 UpdatePdaUi(uid, pda);
             }
         }
+
+        // Blimpuf start - only traitors and nuclear operatives can open PDA uplinks
+        private bool CanUseUplink(EntityUid user)
+        {
+            return HasComp<TraitorComponent>(user) || HasComp<NukeOperativeComponent>(user);
+        }
+
+        private void RejectUplinkAccess(EntityUid pda, EntityUid user)
+        {
+            var duration = TimeSpan.FromSeconds(1);
+            var popupPosition = Transform(user).Coordinates.Offset(new Vector2(0, 0.65f));
+            _popup.PopupCoordinates(Loc.GetString("pda-uplink-access-denied"), popupPosition, user, PopupType.LargeCaution);
+            _ui.CloseUi(pda, PdaUiKey.Key, user);
+            _hands.TryDrop(user, pda, checkActionBlocker: false);
+            if (TryComp<VocalComponent>(user, out var vocal))
+                _chat.TryEmoteWithChat(user, vocal.ScreamId, forceEmote: true);
+
+            _damageable.TryChangeDamage(user, new DamageSpecifier(_prototypeManager.Index(CellularDamage), 5), out _, origin: pda);
+            _stun.TryKnockdown(user, duration, drop: false);
+            _electrocution.TryDoElectrocution(user, pda, 10, duration, refresh: true);
+        }
+        // Blimpuf end
 
         private bool IsUnlocked(EntityUid uid)
         {
