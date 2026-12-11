@@ -19,7 +19,7 @@ thief-backpack-category-ninja-description =
     Saw this in a movie once. Fell in love with the ways
     of the ninja since!
     Includes: A battery powered chameleon stealth scarf, an
-    EMP Implant, a bottle of Tazinide, and a jet injector.
+    EMP Implant, and 3 tazinide auto-injectors.
 
 thief-backpack-category-demolitionist-name = Demolitionist Kit
 thief-backpack-category-demolitionist-description =

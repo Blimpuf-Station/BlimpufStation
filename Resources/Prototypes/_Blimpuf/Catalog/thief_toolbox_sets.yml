@@ -35,8 +35,9 @@
   content:
   - ClothingNeckChameleonPhaseCloak
   - EmpImplanter
-  - ChemistryBottleTazinide
-  - JetInjector
+  - TazinideAutoInjector
+  - TazinideAutoInjector
+  - TazinideAutoInjector
 
 - type: thiefBackpackSet
   id: DemolitionistSet
