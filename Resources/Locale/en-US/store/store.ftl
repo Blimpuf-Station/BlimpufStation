@@ -14,6 +14,7 @@ store-ui-button-charging = {""} (Charging)
 store-not-account-owner = This {$store} is not bound to you!
 
 store-preset-name-uplink = Uplink
+store-uplink-radio-unresponsive = The radio doesn't seem to respond.
 store-preset-name-spellbook = Spellbook
 store-preset-name-nukie-delivery = NukeOps Bluespace Delivery
 store-preset-name-changeling = DNA Store
