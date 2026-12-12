@@ -170,6 +170,7 @@
     state: borg
   content:
   - RoboticistIDCard
-  - BorgModuleStealth
+  - BorgModuleThief
+  - TwinPointerKit
   - EmagCyborg
   - EncryptionKeyBinarySyndicate

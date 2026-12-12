@@ -80,5 +80,6 @@ thief-backpack-category-silicon-artist-description =
     There is no master but you,
     and borgs shall be your prophet.
     Includes: A cyborg-only emag, a binary translator
-    encryption key, a roboticist ID card, and a
-    stealth module for your new cyborg friend.
+    encryption key, a roboticist ID card, a pair of
+    twinpointers, and a thieving module for your
+    new cyborg friend.
