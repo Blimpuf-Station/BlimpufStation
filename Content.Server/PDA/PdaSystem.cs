@@ -307,14 +307,8 @@ namespace Content.Server.PDA
             if (!PdaUiKey.Key.Equals(msg.UiKey))
                 return;
 
-            if (!HasComp<UplinkComponent>(uid) || !IsUnlocked(uid))
+            if (!TryAccessUplink(uid, msg.Actor))
                 return;
-
-            if (!CanUseUplink(msg.Actor))
-            {
-                RejectUplinkAccess(uid, msg.Actor);
-                return;
-            }
 
             _store.ToggleUi(msg.Actor, uid);
         }
@@ -324,7 +318,7 @@ namespace Content.Server.PDA
             if (!PdaUiKey.Key.Equals(msg.UiKey))
                 return;
 
-            if (!CanUseUplink(msg.Actor))
+            if (!TryAccessUplink(uid, msg.Actor))
                 return;
 
             if (TryComp<RingerUplinkComponent>(uid, out var uplink))
@@ -335,9 +329,16 @@ namespace Content.Server.PDA
         }
 
         // Blimpuf start - only traitors and nuclear operatives can open PDA uplinks
-        private bool CanUseUplink(EntityUid user)
+        private bool TryAccessUplink(EntityUid pda, EntityUid user)
         {
-            return HasComp<TraitorComponent>(user) || HasComp<NukeOperativeComponent>(user);
+            if (!HasComp<UplinkComponent>(pda) || !IsUnlocked(pda))
+                return false;
+
+            if (HasComp<TraitorComponent>(user) || HasComp<NukeOperativeComponent>(user))
+                return true;
+
+            RejectUplinkAccess(pda, user);
+            return false;
         }
 
         private void RejectUplinkAccess(EntityUid pda, EntityUid user)
