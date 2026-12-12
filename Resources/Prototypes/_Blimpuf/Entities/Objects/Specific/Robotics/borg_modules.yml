@@ -2,7 +2,7 @@
   parent: [BaseBorgModule, BaseProviderBorgModule, BaseSyndicateContraband]
   id: BorgModuleThief
   name: thief cyborg module
-  description: Gives a cyborg a cloaking device, a slot for a twinpointer, and a spare hand.
+  description: Gives a cyborg a cloaking device and a slot for a twinpointer.
   components:
   - type: Sprite
     layers:
@@ -17,7 +17,6 @@
         whitelist:
           tags:
           - TwinPointer
-    - hand: {}
   - type: BorgModuleIcon
     icon: { sprite: Interface/Actions/actions_borg.rsi, state: xenoborg-door-remote-module }
   - type: Tag
