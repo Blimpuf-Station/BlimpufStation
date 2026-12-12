@@ -7,7 +7,7 @@
     state: brain
   content:
   - MindControlImplanter
-  - HypopenNocturine
+  - TwinPointerKit
   - ThievingGloves
 
 - type: thiefBackpackSet
@@ -15,11 +15,11 @@
   name: thief-backpack-category-getaway-name
   description: thief-backpack-category-getaway-description
   sprite:
-    sprite: Clothing/Shoes/Boots/speedboots.rsi
+    sprite: _Blimpuf/Clothing/Shoes/red_shoes_icon.rsi
     state: icon
   content:
-  - ClothingShoesBootsSpeed
-  - PowerCellHyper
+  - ClothingShoesColorRed
+  - ScramImplanter
   - FreedomImplanter
   - Stimpack
   - Stimpack
@@ -35,9 +35,9 @@
   content:
   - ClothingNeckChameleonPhaseCloak
   - EmpImplanter
-  - ChemistryBottleTazinide
-  - Hypopen
-  - ScramImplanter
+  - TazinideAutoInjector
+  - TazinideAutoInjector
+  - TazinideAutoInjector
 
 - type: thiefBackpackSet
   id: DemolitionistSet
@@ -48,7 +48,6 @@
     state: icon
   content:
   - HammerBreachingNT
-  - RCD
   - SeismicCharge
   - SeismicCharge
   - SeismicCharge
@@ -111,7 +110,7 @@
   content:
   - DeviceQuantumSpinInverter
   - DeviceQuantumSpinInverter
-  - ClothingBackpackHolding
+  - ClothingBackpackHoldingChameleon
   - BluespaceCrystal1
   - BluespaceCrystal1
   - BluespaceCrystal1
@@ -146,6 +145,7 @@
   - ClownShoesNoSlip
   - EnergySwordBanana
   - HoloprojectorClownBorg
+  - JailFree
 
 - type: thiefBackpackSet
   id: BlindingSet
@@ -160,3 +160,17 @@
   - GrenadeFlashBang
   - ClusterBangFull
   - ClothingEyesGlassesSunglasses
+
+- type: thiefBackpackSet
+  id: SiliconArtistSet
+  name: thief-backpack-category-silicon-artist-name
+  description: thief-backpack-category-silicon-artist-description
+  sprite:
+    sprite: Mobs/Silicon/Chassis/synd_eng.rsi
+    state: borg
+  content:
+  - RoboticistIDCard
+  - BorgModuleThief
+  - TwinPointerKit
+  - EmagCyborg
+  - EncryptionKeyBinarySyndicate

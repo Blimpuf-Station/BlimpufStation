@@ -76,13 +76,12 @@
 - type: thiefBackpackSet
   id: CommunicatorSet
   name: thief-backpack-category-communicator-name
-  description: thief-backpack-category-communicator-description-starlight
+  description: thief-backpack-category-communicator-description
   sprite:
     sprite: Objects/Devices/communication.rsi
     state: old-radio
   content:
   - EncryptionKeyStationMaster
-  - EncryptionKeyBinarySyndicate # Starlight. Useful for spying on borgs.
   - CyberPen
   - BriefcaseThiefBribingBundleFilled
   - VoiceMaskImplanter
