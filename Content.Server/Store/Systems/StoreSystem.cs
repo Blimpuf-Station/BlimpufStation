@@ -1,5 +1,6 @@
 ﻿using System.Linq;
 using Content.Server.Store.Components;
+using Content.Shared._Starlight.Administration.Components; // Blimpuf
 using Content.Shared._Starlight.Antags.Traitor; // Blimpuf
 using Content.Shared.FixedPoint;
 using Content.Shared.Implants.Components;
@@ -94,7 +95,7 @@ public sealed partial class StoreSystem : EntitySystem
     {
         // Blimpuf start - error feedback if a non-syndicate attempts to use an uplink radio
         if (!args.Silent && !HasComp<TraitorComponent>(args.User) && !HasComp<NukeOperativeComponent>(args.User)
-            && IsSyndicateUplinkRadio(uid))
+            && !HasComp<AdminGhostComponent>(args.User) && IsSyndicateUplinkRadio(uid))
         {
             _popup.PopupEntity(Loc.GetString("store-uplink-radio-unresponsive"), uid, args.User);
             args.Cancel();

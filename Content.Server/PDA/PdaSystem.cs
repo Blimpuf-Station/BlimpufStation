@@ -14,6 +14,7 @@ using Content.Server.Shuttles.Systems;
 using Content.Server.Station.Systems;
 using Content.Server.Store.Systems;
 using Content.Server.Traitor.Uplink;
+using Content.Shared._Starlight.Administration.Components; // Blimpuf
 using Content.Shared._Starlight.Antags.Traitor; // Blimpuf
 using Content.Shared.Access.Components;
 using Content.Shared.CartridgeLoader;
@@ -334,7 +335,7 @@ namespace Content.Server.PDA
             if (!HasComp<UplinkComponent>(pda) || !IsUnlocked(pda))
                 return false;
 
-            if (HasComp<TraitorComponent>(user) || HasComp<NukeOperativeComponent>(user))
+            if (HasComp<TraitorComponent>(user) || HasComp<NukeOperativeComponent>(user) || HasComp<AdminGhostComponent>(user))
                 return true;
 
             RejectUplinkAccess(pda, user);
