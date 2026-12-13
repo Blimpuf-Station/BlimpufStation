@@ -6,6 +6,7 @@
   description: A modified cryptographic sequencer designed to bypass cyborg security.
   components:
   - type: Emag
+    channelAdd: []
     targetWhitelist:
       components:
       - BorgChassis
