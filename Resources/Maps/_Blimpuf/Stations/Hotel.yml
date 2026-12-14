@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 283.1.7
+  engineVersion: 283.1.8
   forkId: ""
   forkVersion: ""
-  time: 11/26/2026 22:51:18
-  entityCount: 22148
+  time: 12/14/2026 09:50:42
+  entityCount: 22147
 maps:
 - 1
 grids:
@@ -6121,6 +6121,8 @@ entities:
     - type: ImplicitRoof
     - type: NavMap
     - type: ExplosionAirtightGrid
+    - type: TileHistory
+      chunkHistory: {}
   - uid: 5
     components:
     - type: MetaData
@@ -46361,12 +46363,6 @@ entities:
       parent: 2
       rot: 3.141592653589793 rad
       pos: -4.5,-47.5
-  - uid: 7510
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 9.5,-54.5
   - uid: 7511
     components:
     - type: Transform
