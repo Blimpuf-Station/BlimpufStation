@@ -1530,5 +1530,14 @@ Entries:
   id: 30901
   time: '2026-12-16T10:50:18.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/309
+- author: Limerent-Sun
+  changes:
+  - message: Mind control implant now costs 60 TC, up from 25.
+    type: Tweak
+  - message: The Hypodart description now mentions the correct 10u capacity.
+    type: Fix
+  id: 30301
+  time: '2026-12-16T12:14:12.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/303
 Order: -1
 
