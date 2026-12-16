@@ -69,6 +69,9 @@ entities:
       fixtures: {}
     - type: OccluderTree
     - type: SpreaderGrid
+    - type: DeviceNetwork
+      deviceNetId: Wireless
+      transmitFrequencyId: ShuttleTimer
     - type: Shuttle
     - type: GridPathfinding
     - type: Gravity
