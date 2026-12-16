@@ -1,0 +1,17 @@
+- type: entity
+  parent: ClothingBackpackHolding
+  id: ClothingBackpackHoldingChameleon
+  suffix: Chameleon
+  components:
+  - type: Tag
+    tags:
+    - Backpack
+  - type: ChameleonClothing
+    slot: [back]
+    default: ClothingBackpackHolding
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+      enum.ChameleonUiKey.Key:
+        type: ChameleonBoundUserInterface
