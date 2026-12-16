@@ -1523,5 +1523,12 @@ Entries:
   id: 31001
   time: '2026-12-16T10:50:00.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/310
+- author: Limerent-Sun
+  changes:
+  - message: All comms consoles can now call evac and set the same alert levels.
+    type: Tweak
+  id: 30901
+  time: '2026-12-16T10:50:18.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/309
 Order: -1
 
