@@ -61,6 +61,7 @@ public sealed class GridPowerTests : GameTest
         new("/Maps/_Starlight/Shuttles/Cargo/cargo_prism.yml"),
         new("/Maps/_Starlight/Shuttles/Cargo/cargo_silica.yml"),
         new("/Maps/_Starlight/Shuttles/Cargo/cargo_syndicate.yml"),
+        new("/Maps/_Starlight/Shuttles/Cargo/cargo_novolobster.yml"),
 
         // Evac
         // Blimpuf- Readd Wizden shuttles to tests (after SL removed them) as we've modified them
