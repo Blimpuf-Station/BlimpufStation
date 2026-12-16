@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 283.1.7
+  engineVersion: 283.1.9
   forkId: ""
   forkVersion: ""
-  time: 11/26/2026 22:51:18
-  entityCount: 22148
+  time: 12/16/2026 10:50:53
+  entityCount: 22131
 maps:
 - 1
 grids:
@@ -6121,6 +6121,8 @@ entities:
     - type: ImplicitRoof
     - type: NavMap
     - type: ExplosionAirtightGrid
+    - type: TileHistory
+      chunkHistory: {}
   - uid: 5
     components:
     - type: MetaData
@@ -30428,17 +30430,12 @@ entities:
     components:
     - type: Transform
       parent: 2
-      pos: 56.5,7.5
+      pos: 53.5,6.5
   - uid: 4330
     components:
     - type: Transform
       parent: 2
       pos: 56.5,6.5
-  - uid: 4331
-    components:
-    - type: Transform
-      parent: 2
-      pos: 55.5,7.5
   - uid: 4332
     components:
     - type: Transform
@@ -30449,21 +30446,11 @@ entities:
     - type: Transform
       parent: 2
       pos: 54.5,16.5
-  - uid: 4334
-    components:
-    - type: Transform
-      parent: 2
-      pos: 54.5,15.5
-  - uid: 4335
-    components:
-    - type: Transform
-      parent: 2
-      pos: 54.5,14.5
   - uid: 4336
     components:
     - type: Transform
       parent: 2
-      pos: 54.5,13.5
+      pos: 55.5,7.5
   - uid: 4337
     components:
     - type: Transform
@@ -30473,7 +30460,7 @@ entities:
     components:
     - type: Transform
       parent: 2
-      pos: 53.5,12.5
+      pos: 56.5,7.5
   - uid: 4339
     components:
     - type: Transform
@@ -30489,11 +30476,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 53.5,9.5
-  - uid: 4342
-    components:
-    - type: Transform
-      parent: 2
-      pos: 53.5,7.5
   - uid: 4343
     components:
     - type: Transform
@@ -30584,51 +30566,21 @@ entities:
     - type: Transform
       parent: 2
       pos: 41.5,1.5
-  - uid: 4361
-    components:
-    - type: Transform
-      parent: 2
-      pos: 52.5,12.5
   - uid: 4362
     components:
     - type: Transform
       parent: 2
-      pos: 51.5,12.5
-  - uid: 4363
-    components:
-    - type: Transform
-      parent: 2
-      pos: 50.5,12.5
-  - uid: 4364
-    components:
-    - type: Transform
-      parent: 2
-      pos: 49.5,12.5
-  - uid: 4365
-    components:
-    - type: Transform
-      parent: 2
-      pos: 49.5,11.5
+      pos: 57.5,7.5
   - uid: 4366
     components:
     - type: Transform
       parent: 2
-      pos: 49.5,10.5
+      pos: 54.5,7.5
   - uid: 4367
     components:
     - type: Transform
       parent: 2
-      pos: 49.5,10.5
-  - uid: 4368
-    components:
-    - type: Transform
-      parent: 2
-      pos: 48.5,10.5
-  - uid: 4369
-    components:
-    - type: Transform
-      parent: 2
-      pos: 47.5,10.5
+      pos: 55.5,16.5
   - uid: 4370
     components:
     - type: Transform
@@ -30684,21 +30636,11 @@ entities:
     - type: Transform
       parent: 2
       pos: 52.5,-4.5
-  - uid: 4381
-    components:
-    - type: Transform
-      parent: 2
-      pos: 54.5,7.5
   - uid: 4382
     components:
     - type: Transform
       parent: 2
       pos: 52.5,7.5
-  - uid: 4383
-    components:
-    - type: Transform
-      parent: 2
-      pos: 58.5,7.5
   - uid: 4384
     components:
     - type: Transform
@@ -30879,51 +30821,11 @@ entities:
     - type: Transform
       parent: 2
       pos: 40.5,-23.5
-  - uid: 4420
-    components:
-    - type: Transform
-      parent: 2
-      pos: 46.5,10.5
-  - uid: 4421
-    components:
-    - type: Transform
-      parent: 2
-      pos: 45.5,10.5
-  - uid: 4422
-    components:
-    - type: Transform
-      parent: 2
-      pos: 44.5,10.5
-  - uid: 4423
-    components:
-    - type: Transform
-      parent: 2
-      pos: 43.5,10.5
-  - uid: 4424
-    components:
-    - type: Transform
-      parent: 2
-      pos: 41.5,10.5
-  - uid: 4425
-    components:
-    - type: Transform
-      parent: 2
-      pos: 42.5,10.5
-  - uid: 4426
-    components:
-    - type: Transform
-      parent: 2
-      pos: 40.5,10.5
   - uid: 4427
     components:
     - type: Transform
       parent: 2
       pos: 38.5,10.5
-  - uid: 4428
-    components:
-    - type: Transform
-      parent: 2
-      pos: 39.5,10.5
   - uid: 4429
     components:
     - type: Transform
@@ -34484,11 +34386,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 7.5,-37.5
-  - uid: 5142
-    components:
-    - type: Transform
-      parent: 2
-      pos: 57.5,7.5
   - uid: 5143
     components:
     - type: Transform
@@ -34764,11 +34661,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 66.5,4.5
-  - uid: 5198
-    components:
-    - type: Transform
-      parent: 2
-      pos: 51.5,13.5
   - uid: 5199
     components:
     - type: Transform
@@ -37794,6 +37686,21 @@ entities:
       canCollide: False
 - proto: CableMV
   entities:
+  - uid: 4331
+    components:
+    - type: Transform
+      parent: 2
+      pos: 52.5,7.5
+  - uid: 4334
+    components:
+    - type: Transform
+      parent: 2
+      pos: 54.5,7.5
+  - uid: 4335
+    components:
+    - type: Transform
+      parent: 2
+      pos: 53.5,7.5
   - uid: 5802
     components:
     - type: Transform
@@ -46313,6 +46220,21 @@ entities:
       pos: 56.543205,11.6803255
 - proto: CableTerminal
   entities:
+  - uid: 4363
+    components:
+    - type: Transform
+      parent: 2
+      pos: 56.5,7.5
+  - uid: 4364
+    components:
+    - type: Transform
+      parent: 2
+      pos: 55.5,7.5
+  - uid: 4365
+    components:
+    - type: Transform
+      parent: 2
+      pos: 54.5,7.5
   - uid: 7502
     components:
     - type: Transform
@@ -46361,12 +46283,6 @@ entities:
       parent: 2
       rot: 3.141592653589793 rad
       pos: -4.5,-47.5
-  - uid: 7510
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 9.5,-54.5
   - uid: 7511
     components:
     - type: Transform
@@ -119211,6 +119127,13 @@ entities:
       pos: -4.5,-20.5
 - proto: SubstationBasic
   entities:
+  - uid: 4361
+    components:
+    - type: MetaData
+      name: substation (engineering)
+    - type: Transform
+      parent: 2
+      pos: 52.5,7.5
   - uid: 18239
     components:
     - type: Transform
@@ -119258,13 +119181,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 48.5,-19.5
-  - uid: 18246
-    components:
-    - type: MetaData
-      name: substation (engineering)
-    - type: Transform
-      parent: 2
-      pos: 58.5,7.5
   - uid: 18247
     components:
     - type: MetaData
@@ -123746,11 +123662,11 @@ entities:
       pos: -6.5,5.5
 - proto: VendingMachineEngiDrobe
   entities:
-  - uid: 18919
+  - uid: 4342
     components:
     - type: Transform
       parent: 2
-      pos: 52.5,7.5
+      pos: 58.5,7.5
   - uid: 18920
     components:
     - type: Transform

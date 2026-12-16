@@ -7,3 +7,6 @@
 
 - type: Tag
   id: PersonaWhitelisted # Attached to entities that should be disguisable with the persona hologram generator. This is for things that arent included in the whitelist as easily. As of time of writing, this is only for Mechs.
+
+- type: Tag
+  id: TwinPointer # Allows either half of a twinpointer pair in the thief cyborg module's dedicated hand.

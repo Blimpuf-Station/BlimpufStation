@@ -13,7 +13,6 @@ using Content.Shared.Administration.Components;
 using Content.Shared.Body.Components;
 using Content.Shared.GameTicking.Components;
 using Content.Shared.Light.Components;
-using Content.Shared.Medical;
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Components;
 using Content.Shared.Popups;
@@ -35,7 +34,6 @@ public sealed partial class PsychicScreachRule : StationEventSystem<PsychicScrea
     [Dependency] private GameTicker _gameTicker = default!;
     [Dependency] private StunSystem _stunSystem = default!;
     [Dependency] private StatusEffectsSystem _statusEffect = default!;
-    [Dependency] private VomitSystem _vomitSystem = default!;
     [Dependency] private SharedPopupSystem _popup = default!;
     [Dependency] private BloodstreamSystem _bloodstreamSystem = default!;
     [Dependency] private SharedBatterySystem _batterySystem = default!;
@@ -107,7 +105,6 @@ public sealed partial class PsychicScreachRule : StationEventSystem<PsychicScrea
                 _popup.PopupEntity(Loc.GetString("station-event-psychicscreach-nosebleed"), ent, ent, PopupType.LargeCaution);
                 _bloodstreamSystem.TryModifyBleedAmount(ent, 1f);
                 _statusEffect.TryAddStatusEffectDuration(ent, "StatusEffectSeeingRainbow", TimeSpan.FromSeconds(30));
-                _vomitSystem.Vomit(ent);
                 _stunSystem.TryKnockdown(ent, TimeSpan.FromSeconds(1));
             }
         }

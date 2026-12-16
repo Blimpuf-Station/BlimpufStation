@@ -9,6 +9,9 @@ using Content.Server.GameTicking;
 using Content.Server.Shuttles.Components;
 using Content.Server.Shuttles.Systems;
 using Content.Server.Station.Systems;
+using Content.Server.Voting; // Blimpuf
+using Content.Server.Voting.Managers; // Blimpuf
+using Content.Shared._Blimpuf.CCVar; // Blimpuf
 using Content.Shared.Screen.Components;
 using Content.Shared.Database;
 using Content.Shared.DeviceNetwork;
@@ -41,6 +44,7 @@ namespace Content.Server.RoundEnd
         [Dependency] private EmergencyShuttleSystem _shuttle = default!;
         [Dependency] private SharedAudioSystem _audio = default!;
         [Dependency] private StationSystem _stationSystem = default!;
+        [Dependency] private IVoteManager _voteManager = default!; // Blimpuf
 
         public TimeSpan DefaultCooldownDuration { get; set; } = TimeSpan.FromSeconds(30);
 
@@ -287,8 +291,11 @@ namespace Content.Server.RoundEnd
             ActivateCooldown();
             RaiseLocalEvent(RoundEndSystemChangedEvent.Default);
 
-            // remove active clientside evac shuttle timers by zeroing the target time
-            var zero = TimeSpan.Zero;
+            UpdateShuttleTimers(TimeSpan.Zero); // remove active clientside evac shuttle timers by zeroing the target time
+        }
+
+        private void UpdateShuttleTimers(TimeSpan time) // Blimpuf - wrapped into function to update timers if EOR is extended
+        {
             var shuttle = _shuttle.GetShuttle();
             if (shuttle != null && TryComp<DeviceNetworkComponent>(shuttle, out var net))
             {
@@ -297,10 +304,13 @@ namespace Content.Server.RoundEnd
                     [ShuttleTimerMasks.ShuttleMap] = shuttle,
                     [ShuttleTimerMasks.SourceMap] = GetCentcomm(),
                     [ShuttleTimerMasks.DestMap] = GetStation(),
-                    [ShuttleTimerMasks.ShuttleTime] = zero,
-                    [ShuttleTimerMasks.SourceTime] = zero,
-                    [ShuttleTimerMasks.DestTime] = zero,
+                    [ShuttleTimerMasks.ShuttleTime] = time,
+                    [ShuttleTimerMasks.SourceTime] = time,
+                    [ShuttleTimerMasks.DestTime] = time,
                 };
+                if (time > TimeSpan.Zero)
+                    payload.Add(ScreenMasks.Text, ShuttleTimerMasks.Bye); // Blimpuf - update timer screens with extension
+
                 _deviceNetworkSystem.QueuePacket(shuttle.Value, null, payload, net.TransmitFrequency);
             }
         }
@@ -312,8 +322,69 @@ namespace Content.Server.RoundEnd
             ExpectedCountdownEnd = null;
             RaiseLocalEvent(RoundEndSystemChangedEvent.Default);
             _gameTicker.EndRound();
-            StartRestartTimer(countdownTime); // Starlight
+            StartRestartTimer(countdownTime, allowExtension: true); // Starlight - allow quick restart vote & Blimpuf - allow extension vote
         }
+
+        // Blimpuf start - EOR extension vote
+        private void ScheduleExtensionVote(TimeSpan countdown, CancellationToken token)
+        {
+            if (!_cfg.GetCVar(BlimpufCCVars.PostRoundExtensionEnabled))
+                return;
+
+            var delay = TimeSpan.FromSeconds(_cfg.GetCVar(BlimpufCCVars.PostRoundExtensionDelay));
+            var duration = TimeSpan.FromSeconds(_cfg.GetCVar(BlimpufCCVars.PostRoundExtensionDuration));
+            var extension = TimeSpan.FromSeconds(_cfg.GetCVar(BlimpufCCVars.PostRoundExtensionTime));
+            if (delay < TimeSpan.Zero || duration <= TimeSpan.Zero || extension <= TimeSpan.Zero ||
+                delay + duration >= countdown)
+                return;
+
+            var restartAt = _gameTiming.CurTime + countdown;
+            Timer.Spawn(delay, () =>
+            {
+                var options = new VoteOptions
+                {
+                    Title = Loc.GetString("vote-post-round-extension-title", ("time", FormatVoteTime(extension))),
+                    Duration = duration,
+                    Options =
+                    {
+                        (Loc.GetString("ui-vote-restart-yes"), "yes"),
+                        (Loc.GetString("ui-vote-restart-no"), "no")
+                    }
+                };
+                options.SetInitiatorOrServer(null);
+                var vote = _voteManager.CreateVote(options);
+                token.Register(() =>
+                {
+                    if (!vote.Finished)
+                        vote.Cancel();
+                });
+
+                vote.OnFinished += (_, _) =>
+                {
+                    if (token.IsCancellationRequested || !IsRestartTimerActive())
+                        return;
+
+                    if (vote.VotesPerOption["yes"] <= vote.VotesPerOption["no"])
+                    {
+                        _chatManager.DispatchServerAnnouncement(Loc.GetString("vote-post-round-extension-failed"));
+                        return;
+                    }
+
+                    var remaining = restartAt + extension - _gameTiming.CurTime;
+                    SetRestartTimer(remaining);
+                    UpdateShuttleTimers(remaining);
+                    _chatManager.DispatchServerAnnouncement(Loc.GetString("vote-post-round-extension-passed",
+                        ("time", FormatVoteTime(remaining))));
+                };
+            }, token);
+        }
+
+        private static string FormatVoteTime(TimeSpan time)
+        {
+            var seconds = (int) Math.Ceiling(time.TotalSeconds);
+            return $"{seconds / 60}:{seconds % 60:00}";
+        }
+        // Blimpuf end
 
         /// <summary>
         /// Starts a behavior to end the round
@@ -424,11 +495,8 @@ namespace Content.Server.RoundEnd
         /// Starts the round restart timer, making the game return
         /// to <see cref="GameRunLevel.PreRoundLobby"/> after it expires.
         /// </summary>
-        public void StartRestartTimer(TimeSpan? countdownTime = null)
+        public void StartRestartTimer(TimeSpan? countdownTime = null, bool allowExtension = false)
         {
-            _countdownTokenSource?.Cancel();
-            _countdownTokenSource = new CancellationTokenSource();
-
             countdownTime ??= TimeSpan.FromSeconds(_cfg.GetCVar(CCVars.RoundRestartTime));
             int time;
             string unitsLocString;
@@ -458,8 +526,20 @@ namespace Content.Server.RoundEnd
                     "round-end-system-round-restart-eta-announcement",
                     ("time", time),
                     ("units", Loc.GetString(unitsLocString))));
-            Timer.Spawn(countdownTime.Value, AfterEndRoundRestart, _countdownTokenSource.Token);
+            var token = SetRestartTimer(countdownTime.Value);
+            if (allowExtension)
+                ScheduleExtensionVote(countdownTime.Value, token);
         }
+
+        // Blimpuf start - replace the restart timer without repeating the announcement or scheduling another extension vote
+        private CancellationToken SetRestartTimer(TimeSpan countdown)
+        {
+            _countdownTokenSource?.Cancel();
+            _countdownTokenSource = new CancellationTokenSource();
+            Timer.Spawn(countdown, AfterEndRoundRestart, _countdownTokenSource.Token);
+            return _countdownTokenSource.Token;
+        }
+        // Blimpuf end
 
         public bool IsRestartTimerActive() =>
             _gameTicker.RunLevel == GameRunLevel.PostRound && _countdownTokenSource is not null;
