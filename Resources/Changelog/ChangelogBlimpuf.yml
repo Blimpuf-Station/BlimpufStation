@@ -1555,5 +1555,13 @@ Entries:
   id: 31101
   time: '2026-12-16T12:14:42.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/311
+- author: Limerent-Sun
+  changes:
+  - message: CC round end timers now display regardless of what station players are
+      arriving from.
+    type: Fix
+  id: 31301
+  time: '2026-12-16T20:13:45.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/313
 Order: -1
 
