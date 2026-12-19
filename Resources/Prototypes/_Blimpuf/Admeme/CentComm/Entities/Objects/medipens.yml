@@ -1,34 +1,14 @@
+# ----- Base Abstracts -----
+
 - type: entity
   parent: [BaseHypospray, BaseCentcommContraband]
   id: BaseMedipenCC
+  abstract: true
   name: CDHM medipen
   description: A single-dose, non-refillable medipen developed by the Central Department of Health and Medicine.
   components:
   - type: Item
-    sprite: Objects/Specific/Medical/medipen.rsi
-    inhandVisuals:
-      left:
-      - state: base-needle-inhand-left
-      - state: base-colorA-inhand-left
-        color: "#035D00"  # Green
-      - state: base-colorB-inhand-left
-        color: "#BF8933"  # Gold
-      right:
-      - state: base-needle-inhand-right
-      - state: base-colorA-inhand-right
-        color: "#035D00" # Green
-      - state: base-colorB-inhand-right
-        color: "#BF8933" # Gold
     size: Tiny
-  - type: Sprite
-    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
-    layers:
-    - state: ccinjector
-      map: ["enum.SolutionContainerLayers.Fill"]
-  - type: SolutionContainerVisuals
-    maxFillLevels: 1
-    changeColor: false
-    emptySpriteName: ccinjector_empty
   - type: SolutionContainerManager
     solutions:
       pen:
@@ -56,6 +36,212 @@
 
 - type: entity
   parent: [BaseMedipenCC]
+  id: BaseSelfInjectMedipenCC
+  abstract: true
+  name: CDHM medipen
+  description: A single-dose, non-refillable, self-inject medipen developed by the Central Department of Health and Medicine.
+  components:
+  - type: Injector
+    solutionName: pen
+    currentTransferAmount: null
+    activeModeProtoId: HypospraySelfInjectMode
+    allowedModes:
+    - HypospraySelfInjectMode
+
+# ----- Colour Abstracts -----
+
+- type: entity
+  id: BaseColourMedipenCC1a
+  abstract: true
+  components:
+  - type: Item
+    sprite: Objects/Specific/Medical/medipen.rsi
+    inhandVisuals:
+      left:
+      - state: base-needle-inhand-left
+      - state: base-colorA-inhand-left
+        color: "#035D00"  # Green
+      - state: base-colorB-inhand-left
+        color: "#BF8933"  # Gold
+      right:
+      - state: base-needle-inhand-right
+      - state: base-colorA-inhand-right
+        color: "#035D00" # Green
+      - state: base-colorB-inhand-right
+        color: "#BF8933" # Gold
+  - type: Sprite
+    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
+    layers:
+    - state: ccinjector1a
+      map: ["enum.SolutionContainerLayers.Fill"]
+  - type: SolutionContainerVisuals
+    maxFillLevels: 1
+    changeColor: false
+    emptySpriteName: ccinjector1a_empty
+
+- type: entity
+  parent: [BaseColourMedipenCC1a]
+  id: BaseColourMedipenCC1b
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
+    layers:
+    - state: ccinjector1b
+      map: ["enum.SolutionContainerLayers.Fill"]
+  - type: SolutionContainerVisuals
+    maxFillLevels: 1
+    changeColor: false
+    emptySpriteName: ccinjector1b_empty
+
+- type: entity
+  id: BaseColourMedipenCC2a
+  abstract: true
+  components:
+  - type: Item
+    sprite: Objects/Specific/Medical/medipen.rsi
+    inhandVisuals:
+      left:
+      - state: base-needle-inhand-left
+      - state: base-colorA-inhand-left
+        color: "#035D00"  # Green
+      - state: base-colorB-inhand-left
+        color: "#FFFFFF"  # White
+      right:
+      - state: base-needle-inhand-right
+      - state: base-colorA-inhand-right
+        color: "#035D00" # Green
+      - state: base-colorB-inhand-right
+        color: "#FFFFFF" # White
+  - type: Sprite
+    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
+    layers:
+    - state: ccinjector2a
+      map: ["enum.SolutionContainerLayers.Fill"]
+  - type: SolutionContainerVisuals
+    maxFillLevels: 1
+    changeColor: false
+    emptySpriteName: ccinjector2a_empty
+
+- type: entity
+  parent: [BaseColourMedipenCC2a]
+  id: BaseColourMedipenCC2b
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
+    layers:
+    - state: ccinjector2b
+      map: ["enum.SolutionContainerLayers.Fill"]
+  - type: SolutionContainerVisuals
+    maxFillLevels: 1
+    changeColor: false
+    emptySpriteName: ccinjector2b_empty
+
+- type: entity
+  id: BaseColourMedipenCC3a
+  abstract: true
+  components:
+  - type: Item
+    sprite: Objects/Specific/Medical/medipen.rsi
+    inhandVisuals:
+      left:
+      - state: base-needle-inhand-left
+      - state: base-colorA-inhand-left
+        color: "#BF8933"  # Gold
+      - state: base-colorB-inhand-left
+        color: "#FFFFFF"  # White
+      right:
+      - state: base-needle-inhand-right
+      - state: base-colorA-inhand-right
+        color: "#BF8933"  # Gold
+      - state: base-colorB-inhand-right
+        color: "#FFFFFF" # White
+  - type: Sprite
+    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
+    layers:
+    - state: ccinjector3a
+      map: ["enum.SolutionContainerLayers.Fill"]
+  - type: SolutionContainerVisuals
+    maxFillLevels: 1
+    changeColor: false
+    emptySpriteName: ccinjector3a_empty
+
+- type: entity
+  parent: [BaseColourMedipenCC3a]
+  id: BaseColourMedipenCC3b
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
+    layers:
+    - state: ccinjector3b
+      map: ["enum.SolutionContainerLayers.Fill"]
+  - type: SolutionContainerVisuals
+    maxFillLevels: 1
+    changeColor: false
+    emptySpriteName: ccinjector3b_empty
+
+- type: entity
+  id: BaseColourMedipenCC4a
+  abstract: true
+  components:
+  - type: Item
+    sprite: Objects/Specific/Medical/medipen.rsi
+    inhandVisuals:
+      left:
+      - state: base-needle-inhand-left
+      - state: base-colorA-inhand-left
+        color: "#BF8933"  # Gold
+      - state: base-colorB-inhand-left
+        color: "#035D00" # Green
+      right:
+      - state: base-needle-inhand-right
+      - state: base-colorA-inhand-right
+        color: "#BF8933"  # Gold
+      - state: base-colorB-inhand-right
+        color: "#035D00" # Green
+  - type: Sprite
+    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
+    layers:
+    - state: ccinjector4a
+      map: ["enum.SolutionContainerLayers.Fill"]
+  - type: SolutionContainerVisuals
+    maxFillLevels: 1
+    changeColor: false
+    emptySpriteName: ccinjector4a_empty
+
+- type: entity
+  parent: [BaseColourMedipenCC4a]
+  id: BaseColourMedipenCC4b
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
+    layers:
+    - state: ccinjector4b
+      map: ["enum.SolutionContainerLayers.Fill"]
+  - type: SolutionContainerVisuals
+    maxFillLevels: 1
+    changeColor: false
+    emptySpriteName: ccinjector4b_empty
+
+# ----- Empty Medipens -----
+
+- type: entity
+  parent: [BaseMedipenCC, BaseColourMedipenCC1a]
+  id: EmptyMedipenCC
+  suffix: Empty
+
+- type: entity
+  parent: [BaseSelfInjectMedipenCC, BaseColourMedipenCC1a]
+  id: EmptySelfInjectMedipenCC
+  suffix: Empty, SelfInject
+
+# ----- Filled Medipens -----
+
+- type: entity
+  parent: [BaseMedipenCC, BaseColourMedipenCC1a]
   id: CombatMedipenCC
   name: "CDHM medipen #001 'Combat Mix'"
   description: A single-dose, non-refillable medipen developed by the Central Department of Health and Medicine. It contains an experimental medication mix, desgined as combat medication.
@@ -69,40 +255,13 @@
           Quantity: 25
         - ReagentId: TranexamicAcid
           Quantity: 5
-  - type: StaticPrice
-    price: 250
 
 - type: entity
-  parent: [BaseMedipenCC]
+  parent: [BaseMedipenCC, BaseColourMedipenCC1b]
   id: FoodMedipenCC
   name: "CDHM medipen #015 'MRI'"
   description: A single-dose, non-refillable medipen developed by the Central Department of Health and Medicine. It contains an experimental nutrient mix, desgined as 'Meal Ready to Inject'.
   components:
-  - type: Item
-    sprite: Objects/Specific/Medical/medipen.rsi
-    inhandVisuals:
-      left:
-      - state: base-needle-inhand-left
-      - state: base-colorA-inhand-left
-        color: "#035D00"  # Green
-      - state: base-colorB-inhand-left
-        color: "#FFFFFF"  # White
-      right:
-      - state: base-needle-inhand-right
-      - state: base-colorA-inhand-right
-        color: "#035D00" # Green
-      - state: base-colorB-inhand-right
-        color: "#FFFFFF" # White
-    size: Tiny
-  - type: Sprite
-    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
-    layers:
-    - state: ccinjector2
-      map: ["enum.SolutionContainerLayers.Fill"]
-  - type: SolutionContainerVisuals
-    maxFillLevels: 1
-    changeColor: false
-    emptySpriteName: ccinjector2_empty
   - type: SolutionContainerManager
     solutions:
       pen:
@@ -112,40 +271,13 @@
           Quantity: 10
         - ReagentId: MilkSoy
           Quantity: 20
-  - type: StaticPrice
-    price: 250
 
 - type: entity
-  parent: [BaseMedipenCC]
+  parent: [BaseMedipenCC, BaseColourMedipenCC3a]
   id: PeaceMedipenCC
   name: "CDHM medipen #051 'Enforced Peace'"
   description: A single-dose, non-refillable medipen developed by the Central Department of Health and Medicine. It contains an experimental drug mix, designed to pacify agressors to enable a swift arrest without harm.
   components:
-  - type: Item
-    sprite: Objects/Specific/Medical/medipen.rsi
-    inhandVisuals:
-      left:
-      - state: base-needle-inhand-left
-      - state: base-colorA-inhand-left
-        color: "#BF8933"  # Gold
-      - state: base-colorB-inhand-left
-        color: "#FFFFFF"  # White
-      right:
-      - state: base-needle-inhand-right
-      - state: base-colorA-inhand-right
-        color: "#BF8933"  # Gold
-      - state: base-colorB-inhand-right
-        color: "#FFFFFF" # White
-    size: Tiny
-  - type: Sprite
-    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
-    layers:
-    - state: ccinjector3
-      map: ["enum.SolutionContainerLayers.Fill"]
-  - type: SolutionContainerVisuals
-    maxFillLevels: 1
-    changeColor: false
-    emptySpriteName: ccinjector3_empty
   - type: SolutionContainerManager
     solutions:
       pen:
@@ -155,40 +287,13 @@
           Quantity: 15
         - ReagentId: Fresium
           Quantity: 15
-  - type: StaticPrice
-    price: 250
 
 - type: entity
-  parent: [BaseMedipenCC]
+  parent: [BaseMedipenCC, BaseColourMedipenCC2a]
   id: AntiRotMedipenCC
   name: "CDHM medipen #009 'Rot Reversal'"
   description: A single-dose, non-refillable medipen developed by the Central Department of Health and Medicine. It contains an experimental drug, designed to reverse the effect of rotting.
   components:
-  - type: Item
-    sprite: Objects/Specific/Medical/medipen.rsi
-    inhandVisuals:
-      left:
-      - state: base-needle-inhand-left
-      - state: base-colorA-inhand-left
-        color: "#BF8933"  # Gold
-      - state: base-colorB-inhand-left
-        color: "#035D00" # Green
-      right:
-      - state: base-needle-inhand-right
-      - state: base-colorA-inhand-right
-        color: "#BF8933"  # Gold
-      - state: base-colorB-inhand-right
-        color: "#035D00" # Green
-    size: Tiny
-  - type: Sprite
-    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
-    layers:
-    - state: ccinjector4
-      map: ["enum.SolutionContainerLayers.Fill"]
-  - type: SolutionContainerVisuals
-    maxFillLevels: 1
-    changeColor: false
-    emptySpriteName: ccinjector4_empty
   - type: SolutionContainerManager
     solutions:
       pen:
@@ -198,40 +303,13 @@
           Quantity: 10
         - ReagentId: Dylovene
           Quantity: 20
-  - type: StaticPrice
-    price: 250
 
 - type: entity
-  parent: [BaseMedipenCC]
+  parent: [BaseMedipenCC, BaseColourMedipenCC4a]
   id: NacroticMedipenCC
   name: "CDHM medipen #044 'Ascension'"
   description: A single-dose, non-refillable medipen developed by the Central Department of Health and Medicine. It contains an experimental narcotic mixture, designed to be strong enough to make even addicts reconsider.
   components:
-  - type: Item
-    sprite: Objects/Specific/Medical/medipen.rsi
-    inhandVisuals:
-      left:
-      - state: base-needle-inhand-left
-      - state: base-colorA-inhand-left
-        color: "#035D00"  # Green
-      - state: base-colorB-inhand-left
-        color: "#BF8933"  # Gold
-      right:
-      - state: base-needle-inhand-right
-      - state: base-colorA-inhand-right
-        color: "#035D00" # Green
-      - state: base-colorB-inhand-right
-        color: "#BF8933" # Gold
-    size: Tiny
-  - type: Sprite
-    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
-    layers:
-    - state: ccinjector5
-      map: ["enum.SolutionContainerLayers.Fill"]
-  - type: SolutionContainerVisuals
-    maxFillLevels: 1
-    changeColor: false
-    emptySpriteName: ccinjector5_empty
   - type: SolutionContainerManager
     solutions:
       pen:
@@ -243,40 +321,13 @@
           Quantity: 11.75
         - ReagentId: Desoxyephedrine
           Quantity: 11.75
-  - type: StaticPrice
-    price: 250
 
 - type: entity
-  parent: [BaseMedipenCC]
+  parent: [BaseMedipenCC, BaseColourMedipenCC4b]
   id: SoberMedipenCC
   name: "CDHM medipen #045 'System Purge'"
   description: A single-dose, non-refillable medipen developed by the Central Department of Health and Medicine. It contains an experimental drug mixture, designed to immediately sober up from all influences.
   components:
-  - type: Item
-    sprite: Objects/Specific/Medical/medipen.rsi
-    inhandVisuals:
-      left:
-      - state: base-needle-inhand-left
-      - state: base-colorA-inhand-left
-        color: "#035D00"  # Green
-      - state: base-colorB-inhand-left
-        color: "#BF8933"  # Gold
-      right:
-      - state: base-needle-inhand-right
-      - state: base-colorA-inhand-right
-        color: "#035D00" # Green
-      - state: base-colorB-inhand-right
-        color: "#BF8933" # Gold
-    size: Tiny
-  - type: Sprite
-    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
-    layers:
-    - state: ccinjector5
-      map: ["enum.SolutionContainerLayers.Fill"]
-  - type: SolutionContainerVisuals
-    maxFillLevels: 1
-    changeColor: false
-    emptySpriteName: ccinjector5_empty
   - type: SolutionContainerManager
     solutions:
       pen:
@@ -288,5 +339,37 @@
           Quantity: 10
         - ReagentId: Diphenylmethylamine
           Quantity: 10
-  - type: StaticPrice
-    price: 250
+
+# ----- Filled Self-Inject Medipens -----
+
+- type: entity
+  parent: [BaseSelfInjectMedipenCC, BaseColourMedipenCC2b]
+  id: GamblingSelfInjectMedipenCC
+  name: "CDHM medipen #777 'The Vice'"
+  description: A single-dose, non-refillable, self-inject medipen developed by the Central Department of Health and Medicine. It contains an unknown mixture, designed to entice gamblers to give in to their vice.
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      pen:
+        maxVol: 30
+        reagents:
+        - ReagentId: Haloperidol
+          Quantity: 10
+        - ReagentId: Ethylredoxrazine
+          Quantity: 10
+        - ReagentId: Diphenylmethylamine
+          Quantity: 10
+
+# ----- Medipen Random Tables -----
+
+- type: entityTable
+  id: RandomCCMedipenTable
+  table: !type:GroupSelector
+    children:
+    - id: CombatMedipenCC
+    - id: FoodMedipenCC
+    - id: PeaceMedipenCC
+    - id: AntiRotMedipenCC
+    - id: NacroticMedipenCC
+    - id: SoberMedipenCC
+    - id: GamblingMedipenCC

@@ -8,76 +8,76 @@
   },
   "states": [
     {
-      "name": "ccinjector"
+      "name": "ccinjector1a"
     },
     {
-      "name": "ccinjector_empty"
+      "name": "ccinjector1a_empty"
     },
     {
-      "name": "ccinjector2"
+      "name": "ccinjector1b"
     },
     {
-      "name": "ccinjector2_empty"
+      "name": "ccinjector1b_empty"
     },
     {
-      "name": "ccinjector3"
+      "name": "ccinjector2a"
     },
     {
-      "name": "ccinjector3_empty"
+      "name": "ccinjector2a_empty"
     },
     {
-      "name": "ccinjector4"
+      "name": "ccinjector2b"
     },
     {
-      "name": "ccinjector4_empty"
+      "name": "ccinjector2b_empty"
     },
     {
-      "name": "ccinjector5"
+      "name": "ccinjector3a"
     },
     {
-      "name": "ccinjector5_empty"
+      "name": "ccinjector3a_empty"
     },
     {
-      "name": "ccinjector6"
+      "name": "ccinjector3b"
     },
     {
-      "name": "ccinjector6_empty"
+      "name": "ccinjector3b_empty"
     },
     {
-      "name": "ccinjector7"
+      "name": "ccinjector4a"
     },
     {
-      "name": "ccinjector7_empty"
+      "name": "ccinjector4a_empty"
     },
     {
-      "name": "ccinjector8"
+      "name": "ccinjector4b"
     },
     {
-      "name": "ccinjector8_empty"
+      "name": "ccinjector4b_empty"
     },
     {
-      "name": "ccinjector9"
+      "name": "ccinjector5a"
     },
     {
-      "name": "ccinjector9_empty"
+      "name": "ccinjector5a_empty"
     },
     {
-      "name": "ccinjector10"
+      "name": "ccinjector5b"
     },
     {
-      "name": "ccinjector10_empty"
+      "name": "ccinjector5b_empty"
     },
     {
-      "name": "ccinjector11"
+      "name": "ccinjector6a"
     },
     {
-      "name": "ccinjector11_empty"
+      "name": "ccinjector6a_empty"
     },
     {
-      "name": "ccinjector12"
+      "name": "ccinjector6b"
     },
     {
-      "name": "ccinjector12_empty"
+      "name": "ccinjector6b_empty"
     }
   ]
 }

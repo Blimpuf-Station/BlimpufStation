@@ -436,6 +436,18 @@
         - id: FoodMedipenCC
           amount: 6
 
+- type: entity
+  id: PenPackCCFilledRandom
+  suffix: CentComm, Random
+  parent: PenPackCC
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:NestedSelector
+        rolls: 6
+        tableId: RandomCCMedipenTable
+
+
 # ----- Filled Mini Syringe Cases -----
 
 - type: entity
