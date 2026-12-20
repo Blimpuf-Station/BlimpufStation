@@ -345,5 +345,5 @@
   components:
   - type: ProjectileSpread
     proto: BulletKineticSub
-    count: 5 #buffed from starlight due to no advanced modkits
+    count: 3
     spread: 20
