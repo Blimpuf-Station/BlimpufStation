@@ -406,11 +406,11 @@
       storagebase: !type:AllSelector
         children:
         - id: CombatMedipenCC
-          amount: 2
         - id: FoodMedipenCC
-          amount: 2
         - id: PeaceMedipenCC
-          amount: 2
+        - id: AntiRotMedipenCC
+        - id: NacroticMedipenCC
+        - id: SoberMedipenCC
 
 - type: entity
   id: PenPackCCFilledCombat
@@ -447,6 +447,16 @@
         rolls: 6
         tableId: RandomCCMedipenTable
 
+- type: entity
+  id: PenPackCCFilledGambling
+  suffix: CentComm, Gambling
+  parent: PenPackCC
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:NestedSelector
+        rolls: 6
+        tableId: RandomGambleCCMedipenTable
 
 # ----- Filled Mini Syringe Cases -----
 

@@ -226,6 +226,94 @@
     changeColor: false
     emptySpriteName: ccinjector4b_empty
 
+- type: entity
+  id: BaseColourMedipenCC5a
+  abstract: true
+  components:
+  - type: Item
+    sprite: Objects/Specific/Medical/medipen.rsi
+    inhandVisuals:
+      left:
+      - state: base-needle-inhand-left
+      - state: base-colorA-inhand-left
+        color: "#035D00" # Green
+      - state: base-colorB-inhand-left
+        color: "#282828" # Black
+      right:
+      - state: base-needle-inhand-right
+      - state: base-colorA-inhand-right
+        color: "#035D00" # Green
+      - state: base-colorB-inhand-right
+        color: "#282828" # Black
+  - type: Sprite
+    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
+    layers:
+    - state: ccinjector5a
+      map: ["enum.SolutionContainerLayers.Fill"]
+  - type: SolutionContainerVisuals
+    maxFillLevels: 1
+    changeColor: false
+    emptySpriteName: ccinjector5a_empty
+
+- type: entity
+  parent: [BaseColourMedipenCC5a]
+  id: BaseColourMedipenCC5b
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
+    layers:
+    - state: ccinjector5b
+      map: ["enum.SolutionContainerLayers.Fill"]
+  - type: SolutionContainerVisuals
+    maxFillLevels: 1
+    changeColor: false
+    emptySpriteName: ccinjector5b_empty
+
+- type: entity
+  id: BaseColourMedipenCC6a
+  abstract: true
+  components:
+  - type: Item
+    sprite: Objects/Specific/Medical/medipen.rsi
+    inhandVisuals:
+      left:
+      - state: base-needle-inhand-left
+      - state: base-colorA-inhand-left
+        color: "#BF8933"  # Gold
+      - state: base-colorB-inhand-left
+        color: "#282828" # Black
+      right:
+      - state: base-needle-inhand-right
+      - state: base-colorA-inhand-right
+        color: "#BF8933"  # Gold
+      - state: base-colorB-inhand-right
+        color: "#282828" # Black
+  - type: Sprite
+    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
+    layers:
+    - state: ccinjector6a
+      map: ["enum.SolutionContainerLayers.Fill"]
+  - type: SolutionContainerVisuals
+    maxFillLevels: 1
+    changeColor: false
+    emptySpriteName: ccinjector6a_empty
+
+- type: entity
+  parent: [BaseColourMedipenCC6a]
+  id: BaseColourMedipenCC6b
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _Blimpuf/Admeme/CentComm/cc_medipens.rsi
+    layers:
+    - state: ccinjector6b
+      map: ["enum.SolutionContainerLayers.Fill"]
+  - type: SolutionContainerVisuals
+    maxFillLevels: 1
+    changeColor: false
+    emptySpriteName: ccinjector6b_empty
+
 # ----- Empty Medipens -----
 
 - type: entity
@@ -250,6 +338,7 @@
     solutions:
       pen:
         maxVol: 30
+        canReact: false
         reagents:
         - ReagentId: Omnizine
           Quantity: 25
@@ -266,6 +355,7 @@
     solutions:
       pen:
         maxVol: 30
+        canReact: false
         reagents:
         - ReagentId: CranberrySauce #Actually better than Vitamins
           Quantity: 10
@@ -282,6 +372,7 @@
     solutions:
       pen:
         maxVol: 30
+        canReact: false
         reagents:
         - ReagentId: Pax
           Quantity: 15
@@ -298,6 +389,7 @@
     solutions:
       pen:
         maxVol: 30
+        canReact: false
         reagents:
         - ReagentId: AmbuzolPlus
           Quantity: 10
@@ -305,7 +397,7 @@
           Quantity: 20
 
 - type: entity
-  parent: [BaseMedipenCC, BaseColourMedipenCC4a]
+  parent: [BaseMedipenCC, BaseColourMedipenCC5a]
   id: NacroticMedipenCC
   name: "CDHM medipen #044 'Ascension'"
   description: A single-dose, non-refillable medipen developed by the Central Department of Health and Medicine. It contains an experimental narcotic mixture, designed to be strong enough to make even addicts reconsider.
@@ -314,6 +406,7 @@
     solutions:
       pen:
         maxVol: 30
+        canReact: false
         reagents:
         - ReagentId: Phenylpiperidine
           Quantity: 6.5
@@ -323,7 +416,7 @@
           Quantity: 11.75
 
 - type: entity
-  parent: [BaseMedipenCC, BaseColourMedipenCC4b]
+  parent: [BaseMedipenCC, BaseColourMedipenCC5b]
   id: SoberMedipenCC
   name: "CDHM medipen #045 'System Purge'"
   description: A single-dose, non-refillable medipen developed by the Central Department of Health and Medicine. It contains an experimental drug mixture, designed to immediately sober up from all influences.
@@ -332,6 +425,7 @@
     solutions:
       pen:
         maxVol: 30
+        canReact: false
         reagents:
         - ReagentId: Haloperidol
           Quantity: 10
@@ -343,22 +437,24 @@
 # ----- Filled Self-Inject Medipens -----
 
 - type: entity
-  parent: [BaseSelfInjectMedipenCC, BaseColourMedipenCC2b]
+  parent: [BaseSelfInjectMedipenCC, BaseColourMedipenCC6a]
   id: GamblingSelfInjectMedipenCC
+  suffix: True Random
   name: "CDHM medipen #777 'The Vice'"
   description: A single-dose, non-refillable, self-inject medipen developed by the Central Department of Health and Medicine. It contains an unknown mixture, designed to entice gamblers to give in to their vice.
   components:
-  - type: SolutionContainerManager
-    solutions:
-      pen:
-        maxVol: 30
-        reagents:
-        - ReagentId: Haloperidol
-          Quantity: 10
-        - ReagentId: Ethylredoxrazine
-          Quantity: 10
-        - ReagentId: Diphenylmethylamine
-          Quantity: 10
+  - type: RandomFillSolution
+    solution: pen
+    weightedRandomId: RandomFillAnyReagent30
+
+- type: entity
+  parent: [GamblingSelfInjectMedipenCC]
+  id: GamblingSelfInjectMedipenCCWeighted
+  suffix: Weighted Random
+  components:
+  - type: RandomFillSolution
+    solution: pen
+    weightedRandomId: RandomFillAnyReagent30Weighted
 
 # ----- Medipen Random Tables -----
 
@@ -372,4 +468,13 @@
     - id: AntiRotMedipenCC
     - id: NacroticMedipenCC
     - id: SoberMedipenCC
-    - id: GamblingMedipenCC
+    - id: GamblingSelfInjectMedipenCC
+
+- type: entityTable
+  id: RandomGambleCCMedipenTable
+  table: !type:GroupSelector
+    children:
+    - id: GamblingSelfInjectMedipenCC
+      weight: 0.4
+    - id: GamblingSelfInjectMedipenCCWeighted
+      weight: 0.6

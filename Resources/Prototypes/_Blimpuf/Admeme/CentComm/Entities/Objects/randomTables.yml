@@ -1,0 +1,952 @@
+- type: weightedRandomFillSolution
+  id: RandomFillAnyReagent30
+  fills:
+  # True Randomness, includes every Reagent
+    - quantity: 30
+      weight: 100
+      reagents:
+      - AbductorBlood #Metashielded
+      - Absinthe
+      - Acetone
+      - AcidSpit
+      - Acrileni
+      - AdvancedMutationToxin #Admin
+      - Ale
+      - AlienBrainHemorrhage
+      - Allicin
+      - AlliesCocktail
+      - Aloe
+      - Aloxadone
+      - Aluminium
+      - Amalgam
+      - Amasec
+      - Amatoxin #BAD
+      - Ambuzol #Metashielded
+      - AmbuzolPlus #Metashielded
+      - Ammonia
+      - AmmoniaBlood
+      - Amoxla
+      - Andalusia
+      - Anti-Noblium
+      - Antifreeze
+      - Arcryox
+      - Arithrazine
+      - ArnoldPalmer
+      - ArtifactGlue
+      - Artifexium
+      - Ash
+      - Astrotame
+      - AtomicBomb
+      - AvaliBlood
+      - B52
+      - BacchusBlessing
+      - BahamaMama
+      - Bananadine
+      - BananaHonk
+      - Barefoot
+      - Barozine
+      - BarozinePlus
+      - BatteryAcid
+      - BbqSauce
+      - BeepskySmash
+      - Beer
+      - Benzene
+      - Bicaridine
+      - Blackpepper
+      - BlackRussian
+      - Bleach
+      - BlindingStew
+      - Blood
+      - BloodChangeling #Metashielded
+      - BloodyMary
+      - BlueCuracao
+      #- BlueFoamCauser #Immediate Reaction
+      - BlueHawaiian
+      - BoneGel
+      - Booger
+      - BraveBull
+      - Briomadine
+      - Bronx
+      - Bruizine
+      - BudgetInsulsDrink
+      - Bungotoxin #BAD
+      - Butter
+      - BuzzochloricBees #BAD
+      - BZ
+      - BZMetabolites
+      - Caipirinha
+      - Caninase
+      - CapsaicinOil
+      - Carbon
+      - CarbonDioxide
+      - Carpetium
+      - CarpoToxin #BAD
+      - Cellulose
+      - Champagne
+      - ChangelingSting
+      - Charcoal
+      - ChloralHydrate
+      - Chlorine
+      - ChlorineTrifluoride #BAD
+      - Chronexaline
+      - Cinnamon
+      - CocoaPowder
+      - CoconutRum
+      - CoconutWater
+      - Coffee
+      - CoffeeLiqueur
+      - CogChamp
+      - Cognac
+      - Cognizine
+      - Cola
+      - Coldsauce
+      - ConcentratedCorgiJuice #Metashielded
+      - Copper
+      - CopperBlood
+      - CorgiJuice
+      - Cornmeal
+      - Cornoil
+      - Cosmopolitan
+      - CranberrySauce
+      - Cream
+      - CreamOfCoconut
+      - CrushDepth
+      - Cryoxadone
+      - Cryptobiolin
+      - CubaLibre
+      - Daiquiri
+      - DarkandStormy
+      - DarkBlood
+      - DeadRum #Drink
+      - DeathInTheAfternoon
+      - DemonsBlood
+      - Dermaline
+      - Desoxyephedrine
+      - DevilJuice
+      - DevilsKiss
+      - Dexalin
+      - DexalinPlus
+      - Diethylamine
+      - Diphenhydramine
+      - Diphenylmethylamine
+      - DoctorsDelight
+      - Doxarubixadone
+      - DraganSpecial
+      - DrGibb
+      - DriestMartini
+      - DryRamen
+      - Dylovene
+      - Egg
+      - EggCooked
+      - Eggnog
+      - ElectricShark
+      - ElfDiethylamine
+      - ElfSpaceCleaner
+      - ElfTranexamicAcid
+      - Empress75
+      - EnergyDrink
+      - Entropy #Metashield
+      - Enzyme
+      - Ephedrine
+      - Epinephrine
+      - ErikaSurprise
+      - EspressoMartini
+      - Ethanol
+      - Ethyloxyephedrine
+      - Ethylredoxrazine
+      - EZNutrient
+      - Fat
+      - Felinase
+      - FerrochromicAcid
+      - Fersilicite
+      - Fiber
+      - Flour
+      - Fluorine
+      - FluorosulfuricAcid #BAD
+      - Fluorosurfactant
+      - FoamingAgent
+      - FourteenLoko #Drink
+      - Fresium
+      - Frezon #BAD
+      - FrostOil
+      - GargleBlaster
+      - GastroToxin
+      - Gildlager
+      - Gin
+      - GinFizz
+      - GinTonic
+      - Gold
+      - GrapeSoda
+      - Gravy
+      - GreenTea
+      - Grenadine
+      - GreyMatter
+      - Grog
+      - GroundBee
+      - Haloperidol
+      - Happiness
+      - Healium
+      - Helium
+      - Hemorrhinol
+      - Highlander
+      - HippiesDelight
+      - Histamine
+      - Holywater
+      - Honk
+      - Hooch
+      - HorseradishSauce
+      - HotCocoa
+      - HotRamen
+      - Hotsauce
+      - Hummus
+      - Hydrogen
+      - Hydroxide
+      - Hyper-Noblium
+      - Hyronalin
+      - Ice
+      - IceCream
+      - IcedBeer
+      - IcedCoffee
+      - IcedGreenTea
+      - IcedTea
+      - Iceialin
+      - Ichor #Very Good
+      - Impedrezene
+      - ImperfectMutationToxin #Admin
+      - Inaprovaline
+      - Infernaline
+      - InsectBlood
+      - Insuzine
+      - Iodine
+      - Ipecac
+      - IrishBool
+      - IrishCarBomb
+      - IrishCoffee
+      - IrishCream
+      - Iron
+      - JackRose
+      - JuiceApple
+      - JuiceBanana
+      - JuiceBerry
+      - JuiceBerryPoison
+      - JuiceBluePumpkin
+      - JuiceBungo
+      - JuiceCarrot
+      - JuiceCherry
+      - JuiceCrab
+      - JuiceGrape
+      - JuiceLemon
+      - JuiceLime
+      - JuiceOrange
+      - JuicePineapple
+      - JuicePotato
+      - JuiceThatMakesYouHew
+      - JuiceThatMakesYouWeh
+      - JuiceTomato
+      - JuiceWatermelon
+      - JungleBird
+      - Kalimotxo
+      - Kelotane
+      - Ketchunaise
+      - Ketchup
+      - Lacerinol
+      - LaughinSyrup
+      - Laughter
+      - Lead #BAD
+      - Left4Zed
+      - Lemonade
+      - LemonLime
+      - LemonLimeCranberry
+      - Leporazine
+      - Lexorin #Syndie
+      - Licoxide #BAD
+      - Lipolicide
+      - Lipozine
+      - Lithium
+      - LongIslandIcedTea
+      - Lye
+      - Manhattan
+      - ManhattanProject
+      - ManlyDorf
+      - Mannitol
+      - Margarita
+      - Martini
+      - Mayo
+      - Mayojito
+      - Mead
+      - Mechanotoxin
+      - MelonLiquor
+      - Mercury
+      - Milk
+      - MilkGoat
+      - MilkOat
+      - MilkSpoiled
+      - Mimeosa
+      - Mimosa
+      - MindbreakerToxin
+      - MintExtract
+      - Mojito
+      - Mold
+      - MonkeyBusiness
+      - Moonshine
+      - Mopwata
+      - MoscowMule
+      - Mustard
+      - Napalm #BAD
+      - Necrosol
+      - Neurotoxin
+      - Nicotine
+      - Nitrium
+      - Nitrogen
+      - NitrosylPlasmide
+      - NitrousOxide
+      - Nocturine #BAD
+      - NorepinephricAcid
+      - Nothing
+      - NTCahors
+      - NuclearCola
+      - Nutriment
+      - Oats
+      - Oculine
+      - Oil
+      - OilOlive
+      - Omnizine #Very Good
+      - Opporozidone
+      - OrangeLimeSoda
+      #- OrangeSmokeCauser #Immediate Reaction
+      - Oxygen
+      - Painkiller
+      - Patron
+      - Pax
+      - PestKiller
+      - Phalanximine
+      - Phenol
+      - Phenylpiperidine #BAD
+      - Phlogiston #BAD
+      - Phosphorus
+      - Pilk
+      - PinaColada
+      - PlantBGone
+      - Plasma
+      - Pluoxium
+      - PoisonWine
+      - PolypyryliumOligomers
+      - PolytrinicAcid #BAD
+      - Posca
+      - Potassium
+      - PotassiumIodide
+      - Protein
+      - Proto-Nitrate
+      - Psicodine
+      - PulpedBananaPeel
+      - PumpkinFlesh
+      - Puncturase
+      - PwrGame
+      - Pyrazine
+      - Radium
+      - Radler
+      - Razorium
+      - RedMead
+      - RegenerativeJelly
+      - ResomiBlood
+      - Rewriter
+      - Rice
+      - RobustHarvest
+      - Romerol #BAD
+      - RootBeer
+      - RootBeerFloat
+      - Rororium
+      - RoyalJelly
+      - RoyRogers
+      - Rubberneck
+      - Rum
+      - Rumizine
+      - Sake
+      - Saline
+      - Sap
+      - Saxoite
+      - Sbiten
+      - ScrewdriverCocktail
+      - Sedin
+      - ShamblersJuice
+      - ShirleyTemple
+      - Siderlac
+      - Sigynate
+      - Silencer
+      - Silicon
+      - Silver
+      - Singulo
+      - Slime
+      - SnowWhite
+      - SoapReagent
+      - SodaWater
+      - Sodium
+      - SodiumCarbonate
+      - SodiumHydroxide
+      - SodiumPolyacrylate
+      - SolDry
+      - SoyLatte
+      - Soysauce
+      - SpaceCleaner
+      - SpaceDrugs
+      - SpaceGlue
+      - SpaceLube
+      - SpaceMountainWind
+      - SpaceUp
+      - Starkist
+      - Stellibinin
+      - Stimulants
+      - Sugar
+      - SuiDream
+      - Sulfur
+      - SulfuricAcid
+      - Synaptizine
+      - SyndicateBomb
+      - SyndicateSpaceCleaner
+      - Syrup
+      - TableSalt
+      - Tazinide #BAD
+      - Tea
+      - TeaPowder
+      - TearGas
+      - Tequila
+      - TequilaSunrise
+      - THC
+      - TheLastCall
+      - TheMartinez
+      - Theobromine
+      - Thermite
+      - TheSunAlsoRises
+      - ThreeMileIsland
+      - TNebriBlood
+      - TonicWater
+      - Tortuga
+      - Toxin #BAD
+      - ToxinsSpecial
+      - ToxinTrash
+      - TranexamicAcid
+      - Tricordrazine
+      - Tritium
+      - Ulnitranium
+      - Ultravasculine
+      - UncookedAnimalProteins
+      - UnstableMutagen
+      - UnstableMutationToxin #Admin
+      - Uranium
+      - Vampiro
+      - VentCrud
+      - Vermouth
+      - Vestine #Metashielded
+      - Vinaigrette
+      - Vinegar
+      - Vitamin
+      - Vodka
+      - VodkaMartini
+      - VodkaRedBool
+      - VodkaTonic
+      - Vodkizine #Metashielded
+      - Vomit
+      - Warfarin
+      - Water
+      - WatermelonWakeup
+      - WeedKiller
+      - WeldingFuel
+      - Whiskey
+      - WhiskeyCola
+      - WhiskeySoda
+      - WhiskeySour
+      - WhiteGilgamesh
+      - WhiteRussian
+      - Wine
+      - XenoBasher
+      - Zauker
+      - Zinc
+      - ZombieBlood #Metashield
+      - ZombieCocktail
+      - ZXA
+      - ZXAMetabolites
+
+- type: weightedRandomFillSolution
+  id: RandomFillAnyReagent30Weighted
+  fills:
+  # In Total 5 Categories for 100 Weight: 33% Good, 33% Bad, 33% Neutral/Drinks, 1% Special
+  # Good Reagents / Medicine | 33% Chance
+    - quantity: 30
+      weight: 33
+      reagents:
+      - Ambuzol #Metashielded
+      - AmbuzolPlus #Metashielded
+      - Acrileni
+      - Aloxadone #Cryo
+      - Amalgam
+      - Ammonia
+      - Amoxla
+      - Arcryox #Cryo
+      - Arithrazine
+      - Barozine
+      - BarozinePlus
+      - Bicaridine
+      - Briomadine
+      - Bruizine
+      - Charcoal
+      - Chronexaline #Cryo
+      - CranberrySauce #Satiates very well
+      - Cryoxadone #Cryo
+      - Dermaline
+      - Dexalin
+      - DexalinPlus
+      - Diphenhydramine
+      - Diphenylmethylamine
+      - Doxarubixadone #Cryo
+      - Dylovene
+      - ElfTranexamicAcid
+      - Ephedrine
+      - Epinephrine
+      - Ethyloxyephedrine
+      - Ethylredoxrazine
+      - Gravy #Heals a bit
+      - Haloperidol
+      - Healium
+      - Holywater
+      - Hummus #Heals a bit
+      - Hyronalin
+      - Ichor #Very Good
+      - Inaprovaline
+      - Infernaline
+      - Insuzine
+      - Kelotane
+      - Lacerinol
+      - Leporazine
+      - Mannitol
+      - Necrosol #Cryo
+      - Nutriment
+      - Oculine
+      - Omnizine #Very Good
+      - Opporozidone #Cryo
+      - Phalanximine
+      - PolypyryliumOligomers
+      - PotassiumIodide
+      - Protein
+      - Psicodine
+      - Puncturase
+      - Pyrazine
+      - RegenerativeJelly
+      - Rororium
+      - RoyalJelly
+      - Saline
+      - Siderlac
+      - Sigynate
+      - Stellibinin
+      - Stimulants #Metashielded
+      - TranexamicAcid
+      - Tricordrazine
+      - Ultravasculine
+      - Vitamin
+ # Bad Reagents / Poisons | 33% Chance
+    - quantity: 30
+      weight: 33
+      reagents:
+      - Amatoxin #BAD
+      - ArtifactGlue
+      - Artifexium
+      - BatteryAcid
+      - Benzene
+      - Bleach
+      - BlindingStew
+      - BoneGel
+      - Bungotoxin #BAD
+      - BuzzochloricBees #BAD
+      - BZ
+      - Caninase
+      - CapsaicinOil
+      - CarbonDioxide
+      - CarpoToxin #BAD
+      - ChloralHydrate
+      - Chlorine
+      - ChlorineTrifluoride #BAD
+      - ConcentratedCorgiJuice #Metashielded
+      - Copper
+      - CorgiJuice
+      - Cryptobiolin
+      - Desoxyephedrine #Narcotic
+      - DevilJuice
+      - Diethylamine
+      - Felinase
+      - FerrochromicAcid
+      - Fluorine
+      - FluorosulfuricAcid #BAD
+      - Fresium
+      - Frezon #BAD
+      - FrostOil
+      - GastroToxin
+      - GreyMatter
+      - Hemorrhinol
+      - Histamine
+      - Impedrezene
+      - Iron
+      - Lead #BAD
+      - Left4Zed
+      - Lexorin #Really Bad
+      - Licoxide
+      - Lipolicide
+      - Lipozine
+      - Lithium
+      - Lye
+      - Mechanotoxin
+      - Mercury
+      - Mold
+      - Napalm #BAD
+      - NitrosylPlasmide
+      - NitrousOxide
+      - Nocturine #BAD
+      - NorepinephricAcid
+      - Oxygen
+      - Pax
+      - PestKiller
+      - Phenol
+      - Phenylpiperidine #BAD
+      - Phlogiston #BAD
+      - PlantBGone
+      - Plasma
+      - PolytrinicAcid #BAD
+      - Radium
+      - Razorium
+      - Silicon
+      - SodiumHydroxide
+      - SodiumPolyacrylate
+      - Sulfur
+      - SulfuricAcid
+      - SyndicateSpaceCleaner
+      - Tazinide #Metashielded
+      - TearGas
+      - Thermite
+      - Toxin #BAD
+      - Tritium
+      - UnstableMutagen
+      - Uranium
+      - VentCrud
+      - Vestine #Metashielded
+      - WeedKiller
+      - WeldingFuel
+      - Zauker #Gas
+      - ZombieBlood #Metashield
+ # Neutral Reagents / Unreactive | 16.5% Chance
+    - quantity: 30
+      weight: 16.5
+      reagents:
+      - AbductorBlood #Metashielded
+      - Acetone
+      - Allicin
+      - Aloe
+      - Aluminium
+      - AmmoniaBlood
+      - Anti-Noblium
+      - Ash
+      - Astrotame
+      - AvaliBlood
+      - Bananadine #Light Narcotic
+      - BbqSauce
+      - Blackpepper
+      - Blood
+      - BloodChangeling #Metashielded
+      - Butter
+      - BZMetabolites
+      - Carbon
+      - Carpetium
+      - Cellulose
+      - Cinnamon
+      - CocoaPowder
+      - Coldsauce
+      - CopperBlood
+      - Cornmeal
+      - Cornoil
+      - DarkBlood
+      - Egg
+      - EggCooked
+      - ElfDiethylamine
+      - ElfSpaceCleaner
+      - Enzyme
+      - EZNutrient
+      - Fat
+      - Fersilicite
+      - Fiber
+      - Flour
+      - Fluorosurfactant
+      - FoamingAgent
+      - Gold
+      - GroundBee
+      - Happiness
+      - Helium
+      - Honk
+      - HorseradishSauce
+      - Hotsauce
+      - Hydrogen
+      - Hydroxide
+      - Hyper-Noblium
+      - Ice
+      - Iceialin
+      - InsectBlood
+      - Iodine
+      - Ipecac
+      - JuiceThatMakesYouHew
+      - JuiceThatMakesYouWeh
+      - Ketchunaise
+      - Ketchup
+      - LaughinSyrup
+      - Laughter
+      - Mayo
+      - MindbreakerToxin #Light Narcotic
+      - MintExtract
+      - Mustard
+      - Nicotine
+      - Nitrium
+      - Nitrogen
+      - Oats
+      - Oil
+      - OilOlive
+      - Phosphorus
+      - Pluoxium
+      - Potassium
+      - Proto-Nitrate
+      - PulpedBananaPeel
+      - PumpkinFlesh
+      - ResomiBlood
+      - Rice
+      - RobustHarvest
+      - Sap
+      - Saxoite
+      - Sedin
+      - Silver
+      - Slime
+      - SoapReagent
+      - Sodium
+      - SodiumCarbonate
+      - Soysauce
+      - SpaceCleaner
+      - SpaceDrugs
+      - SpaceGlue
+      - SpaceLube
+      - Sugar
+      - Synaptizine
+      - Syrup
+      - TableSalt
+      - TeaPowder
+      - THC #Light Narcotic
+      - Theobromine
+      - TNebriBlood
+      - ToxinTrash
+      - Ulnitranium
+      - UncookedAnimalProteins
+      - Vinaigrette
+      - Vinegar
+      - Vomit
+      - Warfarin
+      - Water
+      - Zinc
+      - ZXA #Gas
+      - ZXAMetabolites
+ # Drinks | 16.5% Chance
+    - quantity: 30
+      weight: 16.5
+      reagents:
+      - Absinthe
+      - AcidSpit
+      - Ale
+      - AlienBrainHemorrhage
+      - AlliesCocktail
+      - Amasec
+      - Andalusia
+      - Antifreeze
+      - ArnoldPalmer
+      - AtomicBomb
+      - B52
+      - BacchusBlessing
+      - BahamaMama
+      - BananaHonk
+      - Barefoot
+      - BeepskySmash
+      - Beer
+      - BlackRussian
+      - BloodyMary
+      - BlueCuracao
+      - BlueHawaiian
+      - Booger
+      - BraveBull
+      - Bronx
+      - BudgetInsulsDrink
+      - Caipirinha
+      - Champagne
+      - ChangelingSting
+      - CoconutRum
+      - CoconutWater
+      - Coffee
+      - CoffeeLiqueur
+      - CogChamp
+      - Cognac
+      - Cola
+      - Cosmopolitan
+      - Cream
+      - CreamOfCoconut
+      - CrushDepth
+      - CubaLibre
+      - Daiquiri
+      - DarkandStormy
+      - DeadRum
+      - DeathInTheAfternoon
+      - DemonsBlood
+      - DevilsKiss
+      - DoctorsDelight
+      - DraganSpecial
+      - DrGibb
+      - DriestMartini
+      - DryRamen #Counts as a drink apaprently
+      - Eggnog
+      - ElectricShark
+      - Empress75
+      - EnergyDrink
+      - ErikaSurprise
+      - EspressoMartini
+      - Ethanol #The purest drink
+      - FourteenLoko
+      - GargleBlaster
+      - Gildlager
+      - Gin
+      - GinFizz
+      - GinTonic
+      - GrapeSoda
+      - GreenTea
+      - Grenadine
+      - Grog
+      - Highlander
+      - HippiesDelight
+      - Hooch
+      - HotCocoa
+      - HotRamen
+      - IceCream
+      - IcedBeer
+      - IcedCoffee
+      - IcedGreenTea
+      - IcedTea
+      - IrishBool
+      - IrishCarBomb
+      - IrishCoffee
+      - IrishCream
+      - JackRose
+      - JuiceApple
+      - JuiceBanana
+      - JuiceBerry
+      - JuiceBerryPoison
+      - JuiceBluePumpkin
+      - JuiceBungo
+      - JuiceCarrot
+      - JuiceCherry
+      - JuiceCrab
+      - JuiceGrape
+      - JuiceLemon
+      - JuiceLime
+      - JuiceOrange
+      - JuicePineapple
+      - JuicePotato
+      - JuiceTomato
+      - JuiceWatermelon
+      - JungleBird
+      - Kalimotxo
+      - Lemonade
+      - LemonLime
+      - LemonLimeCranberry
+      - LongIslandIcedTea
+      - Manhattan
+      - ManhattanProject
+      - ManlyDorf
+      - Margarita
+      - Martini
+      - Mayojito
+      - Mead
+      - MelonLiquor
+      - Milk
+      - MilkGoat
+      - MilkOat
+      - MilkSpoiled
+      - Mimeosa
+      - Mimosa
+      - Mojito
+      - MonkeyBusiness
+      - Moonshine
+      - Mopwata
+      - MoscowMule
+      - Neurotoxin
+      - Nothing
+      - NTCahors
+      - NuclearCola
+      - OrangeLimeSoda
+      - Painkiller
+      - Patron
+      - Pilk
+      - PinaColada
+      - PoisonWine
+      - Posca
+      - PwrGame
+      - Radler
+      - RedMead
+      - Rewriter
+      - RootBeer
+      - RootBeerFloat
+      - RoyRogers
+      - Rubberneck
+      - Rum
+      - Rumizine
+      - Sake
+      - Sbiten
+      - ScrewdriverCocktail
+      - ShamblersJuice
+      - ShirleyTemple
+      - Silencer
+      - Singulo
+      - SnowWhite
+      - SodaWater
+      - SolDry
+      - SoyLatte
+      - SpaceMountainWind
+      - SpaceUp
+      - Starkist
+      - SuiDream
+      - SyndicateBomb
+      - Tea
+      - Tequila
+      - TequilaSunrise
+      - TheLastCall
+      - TheMartinez
+      - TheSunAlsoRises
+      - ThreeMileIsland
+      - TonicWater
+      - Tortuga
+      - ToxinsSpecial
+      - Vampiro
+      - Vermouth
+      - Vodka
+      - VodkaMartini
+      - VodkaRedBool
+      - VodkaTonic
+      - Vodkizine
+      - WatermelonWakeup
+      - Whiskey
+      - WhiskeyCola
+      - WhiskeySoda
+      - WhiskeySour
+      - WhiteGilgamesh
+      - WhiteRussian
+      - Wine
+      - XenoBasher
+      - ZombieCocktail
+ # Special Reagents / Admeme | 1% Chance
+    - quantity: 30
+      weight: 1
+      reagents:
+      - AdvancedMutationToxin #Admin
+      #- BlueFoamCauser #Immediate Reaction
+      - Cognizine #Special
+      - Entropy #Metashielded
+      - ImperfectMutationToxin #Admin
+      #- OrangeSmokeCauser #Immediate Reaction
+      - Romerol #Special
+      - UnstableMutationToxin #Admin
