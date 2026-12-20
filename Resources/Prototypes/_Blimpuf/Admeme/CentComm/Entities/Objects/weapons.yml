@@ -139,7 +139,7 @@
   - type: Storage
     maxItemSize: Normal
     grid:
-    - 0,0,3,1
+    - 0,0,2,1
     whitelist:
       tags:
       - SyringeGunAmmo
