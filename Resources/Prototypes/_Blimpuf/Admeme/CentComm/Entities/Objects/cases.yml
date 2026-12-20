@@ -119,23 +119,23 @@
       map: ["closeLayer"]
     - state: open
       map: ["openLayer"]
-    - state: vial1
-      map: ["vial1"]
+    - state: syringe1
+      map: ["syringe1"]
       visible: false
-    - state: vial2
-      map: ["vial2"]
+    - state: syringe2
+      map: ["syringe2"]
       visible: false
-    - state: vial3
-      map: ["vial3"]
+    - state: syringe3
+      map: ["syringe3"]
       visible: false
-    - state: vial4
-      map: ["vial4"]
+    - state: syringe4
+      map: ["syringe4"]
       visible: false
-    - state: vial5
-      map: ["vial5"]
+    - state: syringe5
+      map: ["syringe5"]
       visible: false
-    - state: vial6
-      map: ["vial6"]
+    - state: syringe6
+      map: ["syringe6"]
       visible: false
   - type: Storage
     grid:
@@ -155,12 +155,12 @@
       tags: [SyringeGunAmmo]
     composite: true
     layerStates:
-    - vial1
-    - vial2
-    - vial3
-    - vial4
-    - vial5
-    - vial6
+    - syringe1
+    - syringe2
+    - syringe3
+    - syringe4
+    - syringe5
+    - syringe6
   - type: Appearance
 
 - type: entity
