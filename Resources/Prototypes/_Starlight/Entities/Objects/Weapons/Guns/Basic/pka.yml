@@ -1,6 +1,6 @@
 - type: entity
   name: VM97
-  id: Weaponpkashotgun
+  id: WeaponProtoKineticShotgun
   parent: [ BaseContrabandTier2, WeaponProtoKineticAcceleratorBase, BaseSalvageContraband ]
   description: The Vulcan Model 2497 "Wreck Sweeper", modified with a duct taped crusher dagger for stabbing and prying.
   components:
