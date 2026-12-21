@@ -3007,9 +3007,6 @@
       effects:
       - !type:SatiateThirst
         factor: 3
-      - !type:AdjustReagent
-        reagent: Ethanol
-        amount: 0.45 # TODO: Figure out why setting this to 0 means this does more damage... WHAT BUG IS THIS?!!
       - !type:EvenHealthChange
         conditions:
         - !type:MetabolizerTypeCondition

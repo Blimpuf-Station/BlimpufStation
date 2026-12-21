@@ -839,14 +839,7 @@
   color: "#86caf7"
   worksOnTheDead: true # starlight
   metabolisms:
-    Bloodstream:
-      effects:
-        - !type:CureZombieInfection
-          conditions:
-            - !type:ReagentCondition
-              reagent: Ambuzol
-              min: 10
-    Digestion:
+    Bloodstream: &AmbuzolMetabolism # Blimpuf
       effects:
         - !type:CureZombieInfection
           conditions:
@@ -861,6 +854,7 @@
             type: [ TNebri ]
           reagent: Ambuzol
           amount: -0.5 # Starlight end
+    Digestion: *AmbuzolMetabolism # Blimpuf
 
 - type: reagent
   id: AmbuzolPlus
@@ -872,15 +866,7 @@
   color: "#1274b5"
   worksOnTheDead: true # starlight
   metabolisms:
-    Bloodstream:
-      effects:
-        - !type:CureZombieInfection
-          innoculate: true
-          conditions:
-            - !type:ReagentCondition
-              reagent: AmbuzolPlus
-              min: 5
-    Digestion:
+    Bloodstream: &AmbuzolPlusMetabolism # Blimpuf
       effects:
       - !type:CureZombieInfection
         innoculate: true
@@ -900,6 +886,7 @@
           type: [ TNebri ]
         reagent: AmbuzolPlus
         amount: -0.5 # Starlight end
+    Digestion: *AmbuzolPlusMetabolism # Blimpuf
 
 - type: reagent
   id: PulpedBananaPeel
