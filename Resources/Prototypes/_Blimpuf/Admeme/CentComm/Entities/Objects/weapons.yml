@@ -181,9 +181,9 @@
         canReact: false
 
 - type: entity
-  name: "CDHM mini syringe 'Explosive'"
+  name: "CDHM mini syringe #024 'Inside Out'"
   parent: BaseMiniSyringeCC
-  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains a explosive mixture.
+  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains an experimental explosive mixture, designed to rapidly turn your insides outside.
   id: MiniSyringeCCExplosive
   components:
   - type: SolutionContainerManager
@@ -198,9 +198,26 @@
           Quantity: 15
 
 - type: entity
-  name: "CDHM mini syringe 'High Explosive'"
+  name: "CDHM mini syringe #024 'Inside Out2'"
   parent: BaseMiniSyringeCC
-  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains a volatile explosive mixture.
+  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains an experimental explosive mixture, designed to rapidly turn your insides outside.
+  id: MiniSyringeCCExplosive2
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      injector:
+        maxVol: 30
+        canReact: false
+        reagents:
+        - ReagentId: JuiceThatMakesYouWeh
+          Quantity: 15
+        - ReagentId: JuiceThatMakesYouHew
+          Quantity: 15
+
+- type: entity
+  name: "CDHM mini syringe #025 'Breacher'"
+  parent: BaseMiniSyringeCC
+  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains an experimental high explosive mixture, designed to breach walls.
   id: MiniSyringeCCHighExplosive
   components:
   - type: SolutionContainerManager
@@ -208,7 +225,7 @@
       injector:
         maxVol: 30
         canReact: false
-        temperature: 370
+        temperature: 10000
         reagents:
         - ReagentId: Chlorine
           Quantity: 7.5
@@ -216,9 +233,9 @@
           Quantity: 22.5
 
 - type: entity
-  name: "CDHM mini syringe 'Flash'"
+  name: "CDHM mini syringe #003 'Flash'"
   parent: BaseMiniSyringeCC
-  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains a mixture designed to blind people.
+  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains an experimental mixture, designed to cause a bright flash of light.
   id: MiniSyringeCCFlash
   components:
   - type: SolutionContainerManager
@@ -235,9 +252,9 @@
           Quantity: 10
 
 - type: entity
-  name: "CDHM mini syringe 'EMP'"
+  name: "CDHM mini syringe #004 'EMP'"
   parent: BaseMiniSyringeCC
-  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains a mixture designed to disrupt electronics.
+  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains an experimental mixture, designed to disrupt electronics and implants.
   id: MiniSyringeCCEmp
   components:
   - type: SolutionContainerManager
@@ -271,9 +288,9 @@
           Quantity: 5
 
 - type: entity
-  name: "CDHM mini syringe 'Burning Desire'"
+  name: "CDHM mini syringe #021 'Burning Desire'"
   parent: BaseMiniSyringeCC
-  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains a self-igniting mixture designed for combat purposes.
+  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains an experimental self-igniting mixture, designed for combat purposes.
   id: MiniSyringeCCBurn
   components:
   - type: SolutionContainerManager
@@ -288,9 +305,9 @@
           Quantity: 29.99
 
 - type: entity
-  name: "CDHM mini syringe 'Ashing Evidence'"
+  name: "CDHM mini syringe #022 'Ashing Evidence'"
   parent: BaseMiniSyringeCC
-  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains a highly volatile self-igniting mixture designed to leave no evidence.
+  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains an experimental highly volatile self-igniting mixture, designed to leave no evidence.
   id: MiniSyringeCCPlasmaBurn
   components:
   - type: SolutionContainerManager
@@ -313,7 +330,7 @@
 - type: entity
   name: "CDHM mini syringe #052 'Peace & Quiet'"
   parent: BaseMiniSyringeCC
-  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains an experimental drug mix designed to shut noisy people up.
+  description: A single-use, non-refillable mini syringe developed by the Central Department of Health and Medicine for use in distance-injection devices. It contains an experimental drug mix, designed to shut noisy people up.
   id: MiniSyringeCCQuietPeace
   components:
   - type: SolutionContainerManager
