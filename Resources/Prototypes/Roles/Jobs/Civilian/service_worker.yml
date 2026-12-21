@@ -14,7 +14,9 @@
   - Hydroponics # Starlight
   extendedAccess:
   - Theatre # Starlight
-#  - Hydroponics # Starlight
+  #  - Hydroponics
+  - Clown
+  - Mime # Starlight end
 
 - type: startingGear
   id: ServiceWorkerGear

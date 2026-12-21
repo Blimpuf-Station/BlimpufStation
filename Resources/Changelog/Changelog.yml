@@ -8831,4 +8831,25 @@
   id: 407756
   time: '2026-08-18T22:19:03.000000+00:00'
   url: https://github.com/ss14Starlight/space-station-14/pull/5690
+- author: wonderfulnewworld
+  changes:
+  - message: Captain, HoP, CCE, CCR, and others in the all access group now have Clown and Mime access.
+    type: Fix
+  id: 407769
+  time: '2026-08-18T23:43:28.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5719
+- author: wonderfulnewworld
+  changes:
+  - message: Reporters now get Theatre access on skeleton crew.
+    type: Tweak
+  id: 407765
+  time: '2026-08-18T23:43:28.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5719
+- author: wonderfulnewworld
+  changes:
+  - message: Some members of Service will get Clown and Mime access on skeleton crew.
+    type: Fix
+  id: 407766
+  time: '2026-08-18T23:43:28.000000+00:00'
+  url: https://github.com/ss14Starlight/space-station-14/pull/5719
 Order: -1

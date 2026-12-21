@@ -55,6 +55,8 @@
     - Surgery
     - Paramedic
     - Debrief
+    - Clown
+    - Mime
   special:
     - !type:AddImplantSpecial
       implants: [MindShieldImplant]
