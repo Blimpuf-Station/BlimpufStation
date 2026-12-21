@@ -21,13 +21,14 @@
       - !type:AdjustReagent
         reagent: Ethanol
         amount: 0.2
-    Bloodstream:
-      effects:
-      - !type:HealthChange
+      - &RumizineHealing !type:HealthChange
         damage:
           groups:
             Burn: -4
             Brute: -4
+    Bloodstream:
+      effects:
+      - *RumizineHealing
 
 - type: entity
   parent: [ DrinkVisualsAllFilled, DrinkBottleGlassBaseFull ]
