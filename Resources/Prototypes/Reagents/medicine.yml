@@ -1528,6 +1528,8 @@
   color: "#91C3F7"
   metabolisms:
     Digestion:
+      metabolites:
+        Holywater: 1 # Blimpuf
       effects:
       - !type:SatiateThirst
         factor: 3
