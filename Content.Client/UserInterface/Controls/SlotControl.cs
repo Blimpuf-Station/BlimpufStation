@@ -1,7 +1,6 @@
 using System.Numerics;
 using Content.Client.Cooldown;
 using Content.Client.UserInterface.Systems.Inventory.Controls;
-using Robust.Client.GameObjects;
 using Robust.Client.UserInterface;
 using Robust.Client.UserInterface.Controls;
 using Robust.Shared.Input;
@@ -234,17 +233,12 @@ namespace Content.Client.UserInterface.Controls
         /// </summary>
         public void SetPrototype(EntProtoId? proto, bool fade)
         {
+            ProtoView.ModulateSelfOverride = fade ? Color.DarkGray.WithAlpha(0.65f) : null;
             ProtoView.SetPrototype(proto);
             SpriteView.Visible = false;
             ProtoView.Visible = true;
 
             UpdateButtonTexture();
-
-            if (ProtoView.Entity is not { } ent || !fade)
-                return;
-
-            var sprites = IoCManager.Resolve<IEntitySystemManager>().GetEntitySystem<SpriteSystem>();
-            sprites.SetColor((ent.Owner, ent.Comp1), Color.DarkGray.WithAlpha(0.65f));
         }
 
         private void UpdateButtonTexture()

@@ -8,6 +8,7 @@ using Content.Shared.IdentityManagement;
 using Content.Shared.Interaction;
 using Content.Shared.Popups;
 using Content.Shared.Tag;
+using Content.Shared.Whitelist; // Blimpuf
 using Robust.Shared.Audio.Systems;
 using Robust.Shared.Serialization;
 using PreventEorgComponent = Content.Shared._Starlight.EndOfRoundGriefing.Components.PreventEorgComponent;
@@ -26,6 +27,7 @@ public sealed partial class EmagSystem : EntitySystem
     [Dependency] private SharedChargesSystem _sharedCharges = default!;
     [Dependency] private SharedPopupSystem _popup = default!;
     [Dependency] private TagSystem _tag = default!;
+    [Dependency] private EntityWhitelistSystem _whitelist = default!; // Blimpuf
     [Dependency] private SharedAudioSystem _audio = default!;
 
     public override void Initialize()
@@ -60,7 +62,7 @@ public sealed partial class EmagSystem : EntitySystem
         if (!Resolve(ent, ref ent.Comp, false))
             return false;
 
-        if (_tag.HasTag(target, ent.Comp.EmagImmuneTag))
+        if (_whitelist.IsWhitelistFail(ent.Comp.TargetWhitelist, target) || _tag.HasTag(target, ent.Comp.EmagImmuneTag)) // Blimpuf - emag whitelist support
             return false;
 
         if (HasComp<PreventEorgComponent>(user)) // Starlight BEGIN
