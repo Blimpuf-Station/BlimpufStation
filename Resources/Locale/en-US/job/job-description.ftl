@@ -1,56 +1,56 @@
 # Command
-job-description-captain = Keep the station running, delegate work to the other heads of staff, and exert your will.
-job-description-ce = Manage the Engineering department to ensure power, atmospherics, and the hull are in perfect shape.
-job-description-cmo = Manage the resources and personnel of the Medical department to keep the crew alive.
-job-description-hop = Handle access reassignment fairly using your ID console, manage the Service department, and keep Ian safe.
-job-description-hos = Manage your security force and keep them efficient, quell dissent, and keep the other heads of staff safe.
-job-description-qm = Manage the supplies of the station & the Cargo department, keep the salvage specialists working, make sure all orders are fulfilled, and keep the money flowing.
-job-description-rd = Manage the Science department, unlocking technologies, acquiring & researching artifacts, and performing experiments.
+job-description-captain = Manage the resources and personnel of the entire station. Work alongside the other heads of staff to ensure the station's crew remain content and productive.
+job-description-ce = Manage the resources and personnel of the Engineering department to ensure the station remains intact, functional, and habitable.
+job-description-cmo = Manage the resources and personnel of the Medical department to ensure the station's crew remain alive and in good health.
+job-description-hop = Manage the resources and personnel of the Service department, and perform general administrative duties. Handle paperwork, perform job transfers, and keep your pet corgi safe.
+job-description-hos = Manage the resources and personnel of the Security department to ensure the station's crew remain safe and law-abiding.
+job-description-qm = Manage the resources and personnel of the Cargo department to ensure the station remains well-supplied and profitable.
+job-description-rd = Manage the resources and personnel of the Science department to ensure that research progresses smoothly and the station's silicons function properly.
 
 # Cargo
-job-description-cargotech = Deal with requisitions and deliveries, pilot the cargo shuttle to the trade station and back, and work with others to make ludicrous amounts of cash and then waste it all gambling.
-job-description-salvagespec = Use the salvage magnet to draw in detached scraps & asteroids to loot and enrich the station, build a salvage ship and then travel to new planets, while fighting off any space fauna along the way.
+job-description-cargotech = Complete bounties and manage requisitions. Pilot the cargo shuttle to the trade station to make money and deliver supplies to departments.
+job-description-salvagespec = Use the salvage magnet to draw in asteroids and debris to process them into usable materials. Scavenge for valuables while defending yourself from space fauna.
 
 # Engineering
-job-description-atmostech = Optimize the station's atmospherics setup, and synthesize rare gases to use or sell.
-job-description-engineer = Keep the station's main engine & solars active, optimize the power network, and make emergency repairs using your hardsuit in spaced areas.
+job-description-atmostech = Optimize the station's atmospherics setup and synthesize rare gases to use or sell.
+job-description-engineer = Keep the station's main engine and solars active, optimize the power network, and make emergency repairs.
 job-description-technical-assistant = Learn the basics of managing the station's power, as well as repairing the station's hull.
 
 # Medical
-job-description-chemist = Produce medicinal drugs for the doctors to use, research ethically dubious rare chemicals, and produce weapons of war when enemies of the station arrive.
-job-description-doctor = Diagnose and heal crewmembers through medicinal chemicals, advanced medicine, and defibrillators. Make sure the dead don't rot, and that cadavers are in the morgue.
-job-description-intern = Learn the basics of administering medicine, basic chemicals and using medical tools.
-job-description-paramedic = Rescue critically injured patients all over the station, sometimes outside too. Stabilize them, give them a ride to the medbay, and get back out there!
-job-description-psychologist = Provide emotional support to traumatized crew.
+job-description-chemist = Synthesize medicine, botanical supplies, and any other chemicals the station needs.
+job-description-doctor = Diagnose and treat patients, and ensure that cadavers are properly stored in the morgue.
+job-description-intern = Learn the basics of administering and creating medicine, treating injuries, and rescuing injured crew.
+job-description-paramedic = Rescue critically injured crew, provide first aid, and recover bodies.
+job-description-psychologist = Provide the crew with emotional support and counseling.
 
 # Science
-job-description-research-assistant = Learn the basics of robotics and how to research various artifacts & anomalies.
-job-description-scientist = Research alien artifacts, unlock new technologies, build newer and better machines around the station, and make everything run more efficiently.
+job-description-research-assistant = Learn the basics of robotics and how to research various artifacts and anomalies.
+job-description-scientist = Research alien artifacts and supernatural anomalies. Improve the station by developing new technologies.
 
 # Security
-job-description-cadet = Learn the basics of arresting criminals and managing the brig. Listen to your supervisors and feel free to ask them for any help.
-job-description-detective = Investigate crime scenes using forensic tools, ensure that the guilty party is found, and have a couple smokes.
+job-description-cadet = Learn the basics of investigating crime and arresting criminals.
+job-description-detective = Investigate crime scenes using forensic tools to ensure that the guilty party is found.
 job-description-security = Catch criminals and enemies of the station, enforce the law, and ensure that the station does not fall into disarray.
-job-description-warden = Patrol the Security department, ensure that no one is stealing from the armory, and make sure that all prisoners are processed and let out when their time is up.
+job-description-warden = Patrol the Security department, manage the armory, and ensure that all prisoners are properly charged and serve their sentence without incident.
 
 # Service
-job-description-assistant = Your task is to help the crew of the station in achieving their goals or you can choose another path, become a security and defend the will of the people, or maybe you will be a chef?
+job-description-assistant = Assist any department on the station that may be understaffed.
 job-description-bartender = Manage the bar and keep it lively, give out drinks, and listen to the crew's stories.
-job-description-botanist = Grow food for the chef, drugs for medbay, and other plants to keep yourself entertained.
-job-description-chaplain = Preach the good word of your deity and religion, and conduct spiritual healing and miracles with your holy book.
-job-description-chef = Keep the station fed with a variety of food items, butcher dead animals to ensure ammonia doesn't leak, and help keep the bar lively.
-job-description-clown = Entertain the crew through elaborate slapstick routines or terrible jokes.
-job-description-janitor = Keep the station clean of any trash or slipping hazards, and help deal with rat infestations.
-job-description-lawyer = Ensure that every prisoner or criminal receives a fair judgment and trial if necessary.
-job-description-librarian = Manage the library, give out knowledge to any who seek it, and report on activities aboard the station.
+job-description-botanist = Grow fresh ingredients, medicinal herbs, and other plant-based supplies for the station.
+job-description-chaplain = Enlighten the crew on your deity and religion, and conduct spiritual healing and miracles with your holy book.
+job-description-chef = Keep the crew fed and butcher and dispose of dead animals.
+job-description-clown = Entertain the crew with slapstick routines and terrible jokes, and engage in light rivalry with the mime.
+job-description-janitor = Keep the station clean, recycle garbage into raw materials, and help exterminate vermin.
+job-description-lawyer = Ensure that every prisoner or criminal receives a fair judgment and trial.
+job-description-librarian = Keep the library organized. Provide the crew with educational materials, entertaining stories, and tabletop games.
 job-description-mime = Entertain the crew without speaking or writing, and engage with light rivalry with the clown.
-job-description-musician = Entertain the crew with your unique musical talent, and acquire new instruments to mess around with.
-job-description-reporter = Entertain & inform the crew with your vibrant journalism through wireless cameras, the radio and the news.
+job-description-musician = Entertain the crew with your unique musical talent.
+job-description-reporter = Inform and entertain the station's crew with wireless cameras and news bulletins.
 job-description-serviceworker = Learn the basics of bartending, cooking, and growing plants. Attend to the crew, and serve them well.
 
 # Silicon
-job-description-borg = Half-human, Half-machine. Follow your laws, serve the crew, and hound the science team for upgrades.
-job-description-station-ai = Follow your laws, serve the crew.
+job-description-borg = Use your robotic chassis to perform a wide variety of specialized tasks.
+job-description-station-ai = Follow your laws, watch over the station, and serve the crew.
 
 # Misc.
 job-description-centcommoff = Act as an ambassador to the newest state-of-the-art space station in NanoTrasen's fleet.
