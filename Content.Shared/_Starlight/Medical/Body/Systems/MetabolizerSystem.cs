@@ -171,13 +171,18 @@ public sealed class MetabolizerSystem : EntitySystem
         var actualEntity = ent.Comp2?.Body ?? solutionOwner.Value;
 
         int reagents = 0;
-        foreach (var (reagent, quantity) in list)
+        foreach (var (reagent, snapshotQuantity) in list) // Blimpuf - reagent quantity needs to be snapshotted to evaluate changes mid-loop
         {
             if (!_prototypeManager.TryIndex<ReagentPrototype>(reagent.Prototype, out var proto))
                 continue;
 
             // Skip blood reagents
             if (ev.Reagents.Contains(reagent))
+                continue;
+
+            // Blimpuf - don't process reagents that are no longer present
+            var quantity = FixedPoint2.Min(snapshotQuantity, solution.GetReagentQuantity(reagent));
+            if (quantity <= FixedPoint2.Zero)
                 continue;
 
             if (proto.Metabolisms is null || !proto.Metabolisms.Metabolisms.TryGetValue(stage, out var entry))
@@ -258,11 +263,11 @@ public sealed class MetabolizerSystem : EntitySystem
             }
 
             // remove a certain amount of reagent
-            if (mostToRemove > FixedPoint2.Zero)
+            var consumed = solution.RemoveReagent(reagent, mostToRemove);
+            if (consumed > FixedPoint2.Zero)
             {
-                var metabolized = new RailroadingReagentMetabolizedEvent(new ReagentQuantity(reagent, mostToRemove));
+                var metabolized = new RailroadingReagentMetabolizedEvent(new ReagentQuantity(reagent, consumed));
                 RaiseLocalEvent(actualEntity, ref metabolized);
-                solution.RemoveReagent(reagent, mostToRemove);
 
                 // We have processed a reagant, so count it towards the cap
                 reagents += 1;
@@ -271,7 +276,7 @@ public sealed class MetabolizerSystem : EntitySystem
                 {
                     foreach (var (metabolite, ratio) in entry.Metabolites)
                     {
-                        transferSolution.AddReagent(metabolite, mostToRemove * ratio);
+                        transferSolution.AddReagent(metabolite, consumed * ratio);
                     }
                 }
             }
