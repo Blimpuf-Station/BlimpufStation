@@ -31681,7 +31681,7 @@ entities:
     - type: Physics
       canCollide: False
     - type: InsideEntityStorage
-- proto: CombatMedipen
+- proto: CombatMedipenCC
   entities:
   - uid: 694
     components:

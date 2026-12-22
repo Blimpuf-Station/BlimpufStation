@@ -363,23 +363,6 @@
           Quantity: 20
 
 - type: entity
-  parent: [BaseMedipenCC, BaseColourMedipenCC3a]
-  id: PeaceMedipenCC
-  name: "CDHM medipen #051 'Enforced Peace'"
-  description: A single-dose, non-refillable medipen developed by the Central Department of Health and Medicine. It contains an experimental drug mix, designed to pacify agressors to enable a swift arrest without harm.
-  components:
-  - type: SolutionContainerManager
-    solutions:
-      pen:
-        maxVol: 30
-        canReact: false
-        reagents:
-        - ReagentId: Pax
-          Quantity: 15
-        - ReagentId: Fresium
-          Quantity: 15
-
-- type: entity
   parent: [BaseMedipenCC, BaseColourMedipenCC2a]
   id: AntiRotMedipenCC
   name: "CDHM medipen #009 'Rot Reversal'"
@@ -411,9 +394,9 @@
         - ReagentId: Phenylpiperidine
           Quantity: 6.5
         - ReagentId: Frezon
-          Quantity: 11.75
-        - ReagentId: Desoxyephedrine
-          Quantity: 11.75
+          Quantity: 10
+        - ReagentId: TearGas #Desoxyephedrine was too enjoyable, this is supposed to be miserable
+          Quantity: 13.5
 
 - type: entity
   parent: [BaseMedipenCC, BaseColourMedipenCC5b]
@@ -428,11 +411,34 @@
         canReact: false
         reagents:
         - ReagentId: Haloperidol
-          Quantity: 10
+          Quantity: 12.5
         - ReagentId: Ethylredoxrazine
-          Quantity: 10
+          Quantity: 5
         - ReagentId: Diphenylmethylamine
-          Quantity: 10
+          Quantity: 12.5
+
+- type: entity
+  parent: [BaseMedipenCC, BaseColourMedipenCC3a]
+  id: PeaceMedipenCC
+  name: "CDHM medipen #051 'Enforced Peace'"
+  description: A single-dose, non-refillable medipen developed by the Central Department of Health and Medicine. It contains an experimental drug mix, designed to pacify agressors to enable a swift arrest without harm.
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      pen:
+        maxVol: 30
+        canReact: false
+        reagents:
+        - ReagentId: Pax
+          Quantity: 14.6
+        - ReagentId: TearGas #Fresium works too
+          Quantity: 14.5
+        - ReagentId: Aluminium
+          Quantity: 0.3
+        - ReagentId: Sulfur
+          Quantity: 0.3
+        - ReagentId: Potassium
+          Quantity: 0.3
 
 # ----- Filled Self-Inject Medipens -----
 
@@ -456,6 +462,23 @@
     solution: pen
     weightedRandomId: RandomFillAnyReagent30Weighted
 
+- type: entity
+  parent: [BaseSelfInjectMedipenCC, BaseColourMedipenCC6b]
+  id: LethalSelfInjectMedipenCC
+  name: "CDHM medipen #027 'Contract Termination'"
+  description: A single-dose, non-refillable, self-inject medipen developed by the Central Department of Health and Medicine. It contains an experimental chemical mixture, designed to cause a swift and painfull death.
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      pen:
+        maxVol: 30
+        canReact: false
+        reagents:
+        - ReagentId: Razorium
+          Quantity: 15
+        - ReagentId: PolytrinicAcid
+          Quantity: 15
+
 # ----- Medipen Random Tables -----
 
 - type: entityTable
@@ -469,6 +492,7 @@
     - id: NacroticMedipenCC
     - id: SoberMedipenCC
     - id: GamblingSelfInjectMedipenCC
+    - id: LethalSelfInjectMedipenCC
 
 - type: entityTable
   id: RandomGambleCCMedipenTable

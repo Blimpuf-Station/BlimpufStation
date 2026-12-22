@@ -461,6 +461,18 @@
 # ----- Filled Mini Syringe Cases -----
 
 - type: entity
+  id: MiniSyringeCaseCCFilledHealing
+  suffix: Combat Mix
+  parent: MiniSyringeCaseCC
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: MiniSyringeCCHealing
+          amount: 6
+
+- type: entity
   id: MiniSyringeCaseCCFilledExplosive
   suffix: Explosive
   parent: MiniSyringeCaseCC
@@ -473,8 +485,20 @@
           amount: 6
 
 - type: entity
+  id: MiniSyringeCaseCCFilledHighExplosive
+  suffix: HighExplosive
+  parent: MiniSyringeCaseCC
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: MiniSyringeCCHighExplosive
+          amount: 6
+
+- type: entity
   id: MiniSyringeCaseCCFilledBurn
-  suffix: Burning Desire
+  suffix: Incendiary
   parent: MiniSyringeCaseCC
   components:
   - type: EntityTableContainerFill
@@ -485,13 +509,40 @@
           amount: 6
 
 - type: entity
-  id: MiniSyringeCaseCCFilledHealing
-  suffix: Combat Mix
+  id: MiniSyringeCaseCCFilledLethal
+  suffix: Lethal
   parent: MiniSyringeCaseCC
   components:
   - type: EntityTableContainerFill
     containers:
       storagebase: !type:AllSelector
         children:
-        - id: MiniSyringeCCHealing
+        - id: MiniSyringeCCLethal
           amount: 6
+
+- type: entity
+  id: MiniSyringeCaseCCFilledUtility
+  suffix: Utility
+  parent: MiniSyringeCaseCC
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: MiniSyringeCCFlash
+          amount: 2
+        - id: MiniSyringeCCEmp
+          amount: 2
+        - id: MiniSyringeCCQuietPeace
+          amount: 2
+
+- type: entity
+  id: MiniSyringeCaseCCFilledRandom
+  suffix: Random
+  parent: MiniSyringeCaseCC
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:NestedSelector
+        rolls: 6
+        tableId: RandomCCMiniSyringeTable
