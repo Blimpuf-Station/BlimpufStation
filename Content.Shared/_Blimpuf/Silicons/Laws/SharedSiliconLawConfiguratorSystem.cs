@@ -59,12 +59,6 @@ public sealed partial class SharedSiliconLawConfiguratorSystem : EntitySystem
             return;
         }
 
-        if (component.ActiveDoAfter != null)
-        {
-            _doAfter.Cancel(component.ActiveDoAfter);
-            component.ActiveDoAfter = null;
-            component.ActiveTarget = null;
-        }
 
         var doAfterArgs = new DoAfterArgs(EntityManager, args.User, component.UploadTime, new LawConfiguratorDoAfterEvent(), eventTarget: uid, target: target, used: uid)
         {
@@ -75,7 +69,8 @@ public sealed partial class SharedSiliconLawConfiguratorSystem : EntitySystem
             BreakOnHandChange = true,
             BreakOnWeightlessMove = true,
             CancelDuplicate = true,
-            BlockDuplicate = true
+            BlockDuplicate = false,
+            DuplicateCondition = DuplicateConditions.SameEvent | DuplicateConditions.SameTool
         };
 
         if (_doAfter.TryStartDoAfter(doAfterArgs, out var id))

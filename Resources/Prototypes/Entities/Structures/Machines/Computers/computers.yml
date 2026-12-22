@@ -1872,7 +1872,7 @@
   - type: ItemSlots
     slots:
       circuit_holder:
-        name: Circuit Holder
+        name: circuit-holder
         insertSuccessPopup: silicon-laws-updated
         whitelist:
           requireAll: true

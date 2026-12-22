@@ -22,7 +22,7 @@
   - type: ItemSlots
     slots:
       circuit_holder:
-        name: Circuit Holder
+        name: circuit-holder
         whitelist:
           requireAll: true
           components:
