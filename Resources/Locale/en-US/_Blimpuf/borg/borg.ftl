@@ -6,3 +6,5 @@ laws-configurator-no-board = A Law Board must be inserted into this device first
 laws-configurator-no-laws = The inserted item cannot provide a lawset!
 laws-configurator-begin = {$user} begins reconfiguring the laws of {$target}...
 laws-configurator-success = {$user} successfully finishes reconfiguring the laws of {$target}!
+
+circuit-holder = Circuit Holder
