@@ -1570,5 +1570,12 @@ Entries:
   id: 32001
   time: '2026-12-22T22:08:15.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/320
+- author: Swonki
+  changes:
+  - message: VM97 "Ruin Sweeper", Salvage lead's unique shotgun.
+    type: Add
+  id: 30101
+  time: '2026-12-22T22:09:21.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/301
 Order: -1
 
