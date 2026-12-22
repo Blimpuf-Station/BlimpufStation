@@ -1563,5 +1563,12 @@ Entries:
   id: 31301
   time: '2026-12-16T20:13:45.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/313
+- author: Shimmers
+  changes:
+  - message: Removed Reach from the map pool.
+    type: Remove
+  id: 32001
+  time: '2026-12-22T22:08:15.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/320
 Order: -1
 
