@@ -78,8 +78,9 @@ public sealed partial class SiliconLawsetPrototype : IPrototype
     [DataField(required: true)]
     public List<ProtoId<SiliconLawPrototype>> Laws = new();
 
+    /// Blimpuf: Cyborg only laws
     /// <summary>
-    /// Blimpuf Edit - Cyborg laws to be added from this board, used in the event there's a lawset with a law not fitting for an AI.
+    /// Cyborg laws to be added from this board, used in the event there's a lawset with a law not fitting for an AI.
     /// </summary>
     [DataField]
     public List<ProtoId<SiliconLawPrototype>> CyborgOnlyLaws = new();
