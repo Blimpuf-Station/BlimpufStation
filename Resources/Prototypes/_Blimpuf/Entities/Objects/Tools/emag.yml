@@ -1,0 +1,12 @@
+- type: entity
+  parent: Emag
+  id: EmagCyborg
+  suffix: Cyborg Only
+  name: cyborg cryptographic sequencer
+  description: A modified cryptographic sequencer designed to bypass cyborg security.
+  components:
+  - type: Emag
+    channelAdd: []
+    targetWhitelist:
+      components:
+      - BorgChassis

@@ -1394,5 +1394,174 @@ Entries:
   id: 26601
   time: '2026-11-14T21:23:16.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/266
+- author: OmgDev
+  changes:
+  - message: Smirk the Slime has finally come out of hiding...
+    type: Add
+  id: 23401
+  time: '2026-11-19T19:36:32.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/234
+- author: Limerent-Sun
+  changes:
+  - message: Paradox clones of traitors can now perform syndicate research.
+    type: Fix
+  id: 28101
+  time: '2026-11-26T22:04:50.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/281
+- author: Shimmers
+  changes:
+  - message: '[Hotel] The HoPline is now wired correctly 2/3rds of the time, instead
+      of 0/3rds of the time.'
+    type: Fix
+  - message: '[Hotel] The rooms for the CCE and CCR no longer display loyalty to NT.'
+    type: Fix
+  id: 28201
+  time: '2026-11-26T23:40:43.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/282
+- author: Shimmers
+  changes:
+  - message: Made the rest of the evacuation shuttles BlueSec.
+    type: Fix
+  id: 28501
+  time: '2026-11-28T16:48:48.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/285
+- author: ItsMaitake
+  changes:
+  - message: New drip has been added to the wardrobe of the Quartermaster.
+    type: Add
+  id: 28601
+  time: '2026-11-29T12:42:52.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/286
+- author: LadyLiliana
+  changes:
+  - message: Added the document printer circuit board to several lathes.
+    type: Add
+  - message: Added a document printer flatpack into the bureaucracy crate.
+    type: Add
+  id: 29101
+  time: '2026-12-01T12:05:52.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/291
+- author: Shimmers
+  changes:
+  - message: Paradox clones now get the character info of the character they're a
+      double of.
+    type: Fix
+  - message: Hay Fever now persists after cloning.
+    type: Fix
+  id: 28301
+  time: '2026-12-01T13:10:12.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/283
+- author: Shimmers
+  changes:
+  - message: Ruminant and Ovinia are now AAC tablet phrases.
+    type: Add
+  id: 27701
+  time: '2026-12-02T11:53:02.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/277
+- author: Limerent-Sun
+  changes:
+  - message: Added some silly admin tools.
+    type: Add
+  id: 28401
+  time: '2026-12-03T00:58:53.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/284
+- author: LadyLiliana
+  changes:
+  - message: Added stripper clips for the cold case.
+    type: Add
+  id: 29201
+  time: '2026-12-03T01:56:15.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/292
+- author: Limerent-Sun
+  changes:
+  - message: CE locker now starts with a portable particle decelerator.
+    type: Add
+  - message: HoP now has access to all department comms, except Corporate.
+    type: Tweak
+  - message: CCE now gets a hardsuit and magboots on Reach.
+    type: Fix
+  - message: HoP's headset now counts for thief "Steal the command over-ear headset"
+      objective.
+    type: Fix
+  id: 29601
+  time: '2026-12-03T11:05:10.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/296
+- author: Limerent-Sun
+  changes:
+  - message: 'Thief: New kit: Silicon artist, with an emag, binary encryption key,
+      roboticist ID, and stealth module.'
+    type: Add
+  - message: 'Thief: Communicator kit no longer includes a binary encryption key.'
+    type: Remove
+  - message: 'Thief: Getaway kit now has a scram implanter instead of speed boots.'
+    type: Tweak
+  - message: 'Thief: Ninja kit no longer includes a hypopen and scram implanter.'
+    type: Tweak
+  - message: 'Thief: Demolitionist kit no longer includes an RCD.'
+    type: Tweak
+  - message: 'Thief: Extrovert kit now has a twinpointer kit instead of nocturine
+      hypopen.'
+    type: Tweak
+  - message: 'Thief: Prankster kit now comes with a ''get out of jail free'' card.'
+    type: Tweak
+  - message: 'Thief: Bluespace kit''s backpack is now a chameleon item.'
+    type: Tweak
+  id: 29901
+  time: '2026-12-13T10:10:34.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/299
+- author: Limerent-Sun
+  changes:
+  - message: Non-syndicate agents can no longer open syndicate uplink PDAs or radios.
+    type: Tweak
+  id: 30201
+  time: '2026-12-13T10:32:31.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/302
+- author: Limerent-Sun
+  changes:
+  - message: End of Round timer can now be extended with a player vote.
+    type: Add
+  id: 31001
+  time: '2026-12-16T10:50:00.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/310
+- author: Limerent-Sun
+  changes:
+  - message: All comms consoles can now call evac and set the same alert levels.
+    type: Tweak
+  id: 30901
+  time: '2026-12-16T10:50:18.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/309
+- author: Limerent-Sun
+  changes:
+  - message: Mind control implant now costs 60 TC, up from 25.
+    type: Tweak
+  - message: The Hypodart description now mentions the correct 10u capacity.
+    type: Fix
+  id: 30301
+  time: '2026-12-16T12:14:12.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/303
+- author: Shimmers
+  changes:
+  - message: '[Hotel] The primary generators'' power now feeds into the main SMES
+      bank.'
+    type: Tweak
+  - message: '[Hotel] The AI Upload room is no longer unpowered.'
+    type: Fix
+  - message: '[Leth] The bridge corridor now properly has a secure vent.'
+    type: Fix
+  - message: Ovinia and Thaven can now have custom species names.
+    type: Fix
+  - message: The tactical maid headband's description properly states that it is blue.
+    type: Fix
+  id: 31101
+  time: '2026-12-16T12:14:42.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/311
+- author: Limerent-Sun
+  changes:
+  - message: CC round end timers now display regardless of what station players are
+      arriving from.
+    type: Fix
+  id: 31301
+  time: '2026-12-16T20:13:45.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/313
 Order: -1
 

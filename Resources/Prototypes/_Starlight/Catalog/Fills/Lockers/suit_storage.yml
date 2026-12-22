@@ -1,3 +1,14 @@
+- type: entityTable
+  id: FillBlueshieldHardsuit
+  table: !type:AllSelector
+    children:
+    - id: OxygenTankFilled
+    - id: NitrogenTankFilled
+    - id: CoolingUnit
+    - id: ClothingOuterHardsuitBlueshield
+    - id: ClothingMaskBreath
+    - id: ClothingShoesBootsMagBSO
+
 - type: entity
   id: SuitStorageBlueShield
   parent: SuitStorageBase
@@ -5,14 +16,8 @@
   components:
   - type: EntityTableContainerFill
     containers:
-      entity_storage: !type:AllSelector
-        children:
-        - id: OxygenTankFilled
-        - id: NitrogenTankFilled
-        - id: CoolingUnit
-        - id: ClothingOuterHardsuitBlueshield
-        - id: ClothingMaskBreath
-        - id: ClothingShoesBootsMagBSO
+      entity_storage: !type:NestedSelector
+        tableId: FillBlueshieldHardsuit
   - type: AccessReader
     access: [["BlueShield"]]
 
