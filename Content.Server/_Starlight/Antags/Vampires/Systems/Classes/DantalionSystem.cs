@@ -27,7 +27,6 @@ using Robust.Shared.Audio.Systems;
 using Robust.Shared.Player;
 using Robust.Shared.Timing;
 using Content.Shared.Damage.Prototypes;
-using Content.Shared.Chemistry.EntitySystems;
 using Robust.Shared.Prototypes;
 using Content.Server.EUI;
 using Content.Server._Starlight.Language;
@@ -58,7 +57,6 @@ public sealed partial class DantalionSystem : EntitySystem
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private IPrototypeManager _proto = default!;
     [Dependency] private DamageableSystem _damageableSystem = default!;
-    [Dependency] private SharedSolutionContainerSystem _solution = default!;
     [Dependency] private EuiManager _euiMan = default!;
     [Dependency] private ISharedPlayerManager _player = default!;
     [Dependency] private LanguageSystem _language = default!;
@@ -128,7 +126,7 @@ public sealed partial class DantalionSystem : EntitySystem
     {
         var (uid, thrall) = ent;
 
-        thrall.HolyWaterConsumed = _solution.GetTotalPrototypeQuantity(uid, thrall.HolyWaterReagentId);
+        thrall.HolyWaterConsumed = _vampire.GetHolyWaterAmount(uid, thrall.HolyWaterReagentId);
         Dirty(uid, thrall);
         if (thrall.HolyWaterConsumed >= thrall.HolyWaterToBreakFree)
         {
