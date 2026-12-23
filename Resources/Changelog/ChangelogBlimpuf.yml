@@ -1577,5 +1577,12 @@ Entries:
   id: 30101
   time: '2026-12-22T22:09:21.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/301
+- author: Shimmers
+  changes:
+  - message: You can now only insert produce into the biogenerator when within range.
+    type: Fix
+  id: 32101
+  time: '2026-12-23T12:55:24.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/321
 Order: -1
 
