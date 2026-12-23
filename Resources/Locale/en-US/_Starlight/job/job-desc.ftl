@@ -16,7 +16,7 @@ job-description-salvagelead = Lead your salvage team and keep them safe. Keep th
 job-description-surgeon = Perform necessary or elective surgeries.
 
 # Science
-job-description-roboticist = Create and deliver researched machinery to the respective departments. Mantain and build silicon life.
+job-description-roboticist = Create and deliver researched machinery to the respective departments. Maintain and build silicon life.
 
 # Security
 job-description-brigmedic = Ensure the health of the security officers and prisoners under your care.
@@ -32,3 +32,4 @@ job-description-decimus = You are a Decimus Operative. Enact Code Epsilon. Recov
 job-description-nanotrasen-special-forces = You are a NanoTrasen Special Forces Operative. Perform your assigned task.
 job-description-stirstir = A disreputable monkey who should not be trusted. A real cell stuffer.
 job-description-prisoner = You are a corporate owned prisoner serving out a sentence in a hard labor colony.
+job-description-centcomoperator = Response to station's requets and play games at your break time.
