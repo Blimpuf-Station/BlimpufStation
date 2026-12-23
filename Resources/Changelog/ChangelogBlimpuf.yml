@@ -1584,5 +1584,15 @@ Entries:
   id: 32101
   time: '2026-12-23T12:55:24.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/321
+- author: wonderulnewworld, sowelipililimute, Shimmers
+  changes:
+  - message: Consumed items now trickle into the bloodstream, instead of all at once
+      after a delay.
+    type: Tweak
+  - message: The guidebook now lists when reagents metabolize into other reagents.
+    type: Tweak
+  id: 29401
+  time: '2026-12-23T12:56:35.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/294
 Order: -1
 
