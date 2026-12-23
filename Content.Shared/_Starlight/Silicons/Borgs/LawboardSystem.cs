@@ -29,7 +29,7 @@ public sealed partial class LawboardSystem : EntitySystem
         var lawsetName = lawsetProto.Name != null
             ? _loc.GetString(lawsetProto.Name)
             : "Unknown";
-        var description = $"[color=cyan]An electronics board containing the [color=yellow]{lawsetName}[/color] lawset.[/color]\n[color=orange]Uploaded Laws:[/color]";
+        var description = $"[color=cyan]An electronics board containing the [color=yellow]{lawsetName}[/color] lawset.[/color]";
 
         int lawNum = lawsetProto.StartAtZero ? 0 : 1;
 
