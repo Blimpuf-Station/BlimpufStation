@@ -40,7 +40,7 @@ guide-entry-fires = Fires
 guide-entry-spacing = Spacing
 guide-entry-deltapressure = Delta Pressure
 guide-entry-atmostools = Atmos Tools
-guide-entry-gasses = Gasses
+guide-entry-gasses-mixing = Gasses Mixing
 guide-entry-botany = Botany
 guide-entry-shuttle-craft = Shuttle-craft
 guide-entry-networking = Networking
@@ -103,6 +103,9 @@ guide-entry-radio = Radio and Speech
 
 guide-entry-references = Tables & References
 guide-entry-chemicals = Chemicals
+guide-entry-gasses = Gasses
+guide-entry-gasses-glossary = Glossary
+guide-entry-gasses-making-design = Designs
 guide-entry-drinks = Drinks
 guide-entry-foodrecipes = Food Recipes
 
