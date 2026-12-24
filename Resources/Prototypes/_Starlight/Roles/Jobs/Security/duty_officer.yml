@@ -1,7 +1,7 @@
 - type: job
   id: DutyOfficer
   name: job-name-dutyofficer
-  description: job-description-dutyofficer
+  description: job-description-dutyofficer-blimpufv
   playTimeTracker: JobDutyOfficer
   requirements:
   - !type:DepartmentTimeRequirement

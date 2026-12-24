@@ -1,7 +1,7 @@
 - type: job
   id: Boxer
   name: job-name-boxer
-  description: job-description-boxer
+  description: job-description-boxer-blimpuf
   playTimeTracker: JobBoxer
   startingGear: BoxerGear
   icon: "JobIconBoxer"

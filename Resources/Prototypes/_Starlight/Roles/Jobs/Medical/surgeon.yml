@@ -1,7 +1,7 @@
 - type: job
   id: Surgeon
   name: job-name-surgeon
-  description: job-description-surgeon
+  description: job-description-surgeon-blimpuf
   playTimeTracker: JobSurgeon
   requirements:
   - !type:DepartmentTimeRequirement

@@ -1,7 +1,7 @@
 - type: job
   id: NanotrasenCareerTrainer
   name: job-name-nct
-  description: job-description-nct
+  description: job-description-nct-blimpuf
   playTimeTracker: JobNanotrasenCareerTrainer
   requirements:
     - !type:RolesRequirement

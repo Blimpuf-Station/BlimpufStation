@@ -1,7 +1,7 @@
 - type: job
   id: Chaplain
   name: job-name-chaplain
-  description: job-description-chaplain
+  description: job-description-chaplain-blimpuf
   playTimeTracker: JobChaplain
   startingGear: ChaplainGear
   icon: "JobIconChaplain"
