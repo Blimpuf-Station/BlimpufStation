@@ -49,6 +49,7 @@
     - SyndicateAgent
     - CentralCommand
     - Solgov # SL
+  - type: MindShield
   - type: UserInterface
     interfaces:
       enum.SolarControlConsoleUiKey.Key:

@@ -23,6 +23,14 @@
   popupUserAttempt: injector-component-needle-injecting-user
   popupTargetAttempt: injector-component-needle-injecting-target
 
+- type: injectorMode
+  abstract: true
+  id: BaseSelfInjectMode
+  name: injector-component-selfinject-mode-name
+  behavior: SelfInject
+  popupUserAttempt: injector-component-needle-injecting-user
+  popupTargetAttempt: injector-component-needle-injecting-target
+
 ## Syringes
 - type: injectorMode
   abstract: true
@@ -113,6 +121,10 @@
 - type: injectorMode
   parent: [ BaseInstantHyposprayMode, BaseInjectMode ]
   id: HyposprayInjectMode
+
+- type: injectorMode
+  parent: [ BaseInstantHyposprayMode, BaseSelfInjectMode ]
+  id: HypospraySelfInjectMode
 
 - type: injectorMode
   parent: [ BaseInstantHyposprayMode, BaseDynamicMode ]

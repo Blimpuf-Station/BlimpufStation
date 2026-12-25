@@ -9,6 +9,7 @@ injector-toggle-verb-text = Toggle Injector Mode
 ## Entity
 
 injector-component-inject-mode-name = inject
+injector-component-selfinject-mode-name = self inject
 injector-component-draw-mode-name = draw
 injector-component-dynamic-mode-name = dynamic
 injector-component-mode-changed-text = Now {$mode}

@@ -76,7 +76,7 @@
     - PhoneInstrument
     - PinpointerNuclear
     - EmergencyMedipen
-    - CombatMedipen
+    - CombatMedipenCC
     - CrisisButton
 
 - type: startingGear
@@ -516,15 +516,15 @@
     - BodyBagLockableFolded
     - BodyBagLockableFolded
     belt:
-    - CombatMedipen
-    - CombatMedipen
+    - CombatMedipenCC
+    - CombatMedipenCC
     - DefibrillatorCompact
     - MedkitCombatFilled
     - MedkitCombatFilled
     - BodyBagLockableFolded
     - WeaponPistolSP8AR
     - MagazinePistol40SP
-    - CombatMedipen
+    - CombatMedipenCC
 
 - type: startingGear
   parent: ERTMedicalGearEVA

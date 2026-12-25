@@ -486,6 +486,7 @@
 - type: entity
   parent: Paper
   id: SharpPaper
+  suffix: Sharp
   description: 'A piece of white paper that appears razor thin.'
   components:
     - type: Fixtures
