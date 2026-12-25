@@ -1594,5 +1594,12 @@ Entries:
   id: 29401
   time: '2026-12-23T12:56:35.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/294
+- author: leaf
+  changes:
+  - message: Changed job descriptions in the character creator tab.
+    type: Tweak
+  id: 32201
+  time: '2026-12-25T10:54:09.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/322
 Order: -1
 
