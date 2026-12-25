@@ -1,0 +1,14 @@
+- type: guideEntry
+  id: Gasses
+  name: guide-entry-gasses
+  text: "/ServerInfo/Guidebook/Gasses.xml"
+  children:
+  - GassesGlossary
+  - GassesMakingDesign
+  filterEnabled: True
+
+- type: guideEntry
+  id: GassesMakingDesign
+  name: guide-entry-gasses-making-design
+  text: "/ServerInfo/Guidebook/GassesTabs/Designs.xml"
+  filterEnabled: True
