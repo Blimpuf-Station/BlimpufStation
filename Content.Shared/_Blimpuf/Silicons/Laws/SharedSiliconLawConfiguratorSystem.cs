@@ -38,7 +38,7 @@ public sealed partial class SharedSiliconLawConfiguratorSystem : EntitySystem
             return;
         }
 
-        if (TryComp<WiresPanelComponent>(target, out var panel) && !panel.Open)
+        if (!TryComp<WiresPanelComponent>(target, out var panel) || !panel.Open)
         {
             _popup.PopupClient(Loc.GetString("borg-panel-not-open"), uid, args.User);
             args.Handled = true;
