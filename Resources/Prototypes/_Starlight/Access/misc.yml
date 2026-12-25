@@ -36,6 +36,8 @@
     - SalvageLead
     - Mail
     - Shuttle
+    - Clown
+    - Mime
 
 - type: accessLevel
   id: Debug1
