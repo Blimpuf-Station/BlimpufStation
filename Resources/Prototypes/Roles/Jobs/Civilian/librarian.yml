@@ -1,7 +1,7 @@
 - type: job
   id: Librarian
   name: job-name-librarian
-  description: job-description-librarian
+  description: job-description-librarian-blimpuf
   playTimeTracker: JobLibrarian
   requirements:
     - !type:TraitsRequirement

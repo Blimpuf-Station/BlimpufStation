@@ -2,7 +2,7 @@
   id: NanoTrasenRepresentative
   name: job-name-ntrep
   jobSelectName: job-name-ntrep-job-select
-  description: job-description-ntrep
+  description: job-description-ntrep-blimpuf
   playTimeTracker: JobNanoTrasenRepresentative
   requirements:
   - !type:OverallPlaytimeRequirement

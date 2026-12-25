@@ -1,7 +1,7 @@
 - type: job
   id: Zookeeper
   name: job-name-zookeeper
-  description: job-description-zookeeper
+  description: job-description-zookeeper-blimpuf
   playTimeTracker: JobZookeeper
   startingGear: ZookeeperGear
   icon: "JobIconZookeeper"

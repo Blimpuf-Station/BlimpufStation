@@ -1,7 +1,7 @@
 - type: job
   id: Mime
   name: job-name-mime
-  description: job-description-mime
+  description: job-description-mime-blimpuf
   playTimeTracker: JobMime
   startingGear: MimeGear
   icon: "JobIconMime"

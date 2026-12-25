@@ -1,7 +1,7 @@
 - type: job
   id: StationAi
   name: job-name-station-ai
-  description: job-description-station-ai
+  description: job-description-station-ai-blimpuf
   playTimeTracker: JobStationAi
   requirements:
   - !type:OverallPlaytimeRequirement
@@ -29,7 +29,7 @@
 - type: job
   id: Borg
   name: job-name-borg
-  description: job-description-borg
+  description: job-description-borg-blimpuf
   playTimeTracker: JobBorg
   requirements:
   - !type:DepartmentTimeRequirement

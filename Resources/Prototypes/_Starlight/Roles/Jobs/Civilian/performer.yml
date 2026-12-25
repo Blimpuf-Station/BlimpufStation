@@ -1,7 +1,7 @@
 - type: job
   id: Performer
   name: job-name-performer
-  description: job-description-performer
+  description: job-description-performer-blimpuf
   playTimeTracker: JobPerformer
   requirements:
   - !type:DepartmentTimeRequirement

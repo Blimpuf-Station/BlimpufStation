@@ -1,7 +1,7 @@
 - type: job
   id: Psychologist
   name: job-name-psychologist
-  description: job-description-psychologist
+  description: job-description-psychologist-blimpuf
   playTimeTracker: JobPsychologist
   requirements:
   - !type:DepartmentTimeRequirement

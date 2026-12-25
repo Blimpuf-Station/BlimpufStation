@@ -1,7 +1,7 @@
 - type: job
   id: StationEngineer
   name: job-name-engineer
-  description: job-description-engineer
+  description: job-description-engineer-blimpuf
   playTimeTracker: JobStationEngineer
   requirements:
   - !type:DepartmentTimeRequirement
