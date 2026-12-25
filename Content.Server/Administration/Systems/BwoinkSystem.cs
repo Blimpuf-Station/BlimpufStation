@@ -568,7 +568,7 @@ namespace Content.Server.Administration.Systems
                     }
                 }
             }
-            else
+            else if (discordMention.Receivers)
             {
                 existingEmbed.OnCall = false;
             }
