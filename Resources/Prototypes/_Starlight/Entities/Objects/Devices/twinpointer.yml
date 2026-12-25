@@ -30,6 +30,9 @@
   parent: PinpointerBase
   categories: [ HideSpawnMenu ]
   components:
+    - type: Tag
+      tags:
+        - TwinPointer
     - type: Sprite
       layers:
         - state: twinpointer-left
@@ -70,6 +73,9 @@
   parent: PinpointerBase
   categories: [ HideSpawnMenu ]
   components:
+    - type: Tag
+      tags:
+        - TwinPointer
     - type: Sprite
       layers:
         - state: twinpointer-right

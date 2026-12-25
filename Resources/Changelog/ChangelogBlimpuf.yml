@@ -1486,5 +1486,113 @@ Entries:
   id: 29601
   time: '2026-12-03T11:05:10.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/296
+- author: Limerent-Sun
+  changes:
+  - message: 'Thief: New kit: Silicon artist, with an emag, binary encryption key,
+      roboticist ID, and stealth module.'
+    type: Add
+  - message: 'Thief: Communicator kit no longer includes a binary encryption key.'
+    type: Remove
+  - message: 'Thief: Getaway kit now has a scram implanter instead of speed boots.'
+    type: Tweak
+  - message: 'Thief: Ninja kit no longer includes a hypopen and scram implanter.'
+    type: Tweak
+  - message: 'Thief: Demolitionist kit no longer includes an RCD.'
+    type: Tweak
+  - message: 'Thief: Extrovert kit now has a twinpointer kit instead of nocturine
+      hypopen.'
+    type: Tweak
+  - message: 'Thief: Prankster kit now comes with a ''get out of jail free'' card.'
+    type: Tweak
+  - message: 'Thief: Bluespace kit''s backpack is now a chameleon item.'
+    type: Tweak
+  id: 29901
+  time: '2026-12-13T10:10:34.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/299
+- author: Limerent-Sun
+  changes:
+  - message: Non-syndicate agents can no longer open syndicate uplink PDAs or radios.
+    type: Tweak
+  id: 30201
+  time: '2026-12-13T10:32:31.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/302
+- author: Limerent-Sun
+  changes:
+  - message: End of Round timer can now be extended with a player vote.
+    type: Add
+  id: 31001
+  time: '2026-12-16T10:50:00.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/310
+- author: Limerent-Sun
+  changes:
+  - message: All comms consoles can now call evac and set the same alert levels.
+    type: Tweak
+  id: 30901
+  time: '2026-12-16T10:50:18.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/309
+- author: Limerent-Sun
+  changes:
+  - message: Mind control implant now costs 60 TC, up from 25.
+    type: Tweak
+  - message: The Hypodart description now mentions the correct 10u capacity.
+    type: Fix
+  id: 30301
+  time: '2026-12-16T12:14:12.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/303
+- author: Shimmers
+  changes:
+  - message: '[Hotel] The primary generators'' power now feeds into the main SMES
+      bank.'
+    type: Tweak
+  - message: '[Hotel] The AI Upload room is no longer unpowered.'
+    type: Fix
+  - message: '[Leth] The bridge corridor now properly has a secure vent.'
+    type: Fix
+  - message: Ovinia and Thaven can now have custom species names.
+    type: Fix
+  - message: The tactical maid headband's description properly states that it is blue.
+    type: Fix
+  id: 31101
+  time: '2026-12-16T12:14:42.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/311
+- author: Limerent-Sun
+  changes:
+  - message: CC round end timers now display regardless of what station players are
+      arriving from.
+    type: Fix
+  id: 31301
+  time: '2026-12-16T20:13:45.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/313
+- author: Shimmers
+  changes:
+  - message: Removed Reach from the map pool.
+    type: Remove
+  id: 32001
+  time: '2026-12-22T22:08:15.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/320
+- author: Swonki
+  changes:
+  - message: VM97 "Ruin Sweeper", Salvage lead's unique shotgun.
+    type: Add
+  id: 30101
+  time: '2026-12-22T22:09:21.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/301
+- author: Shimmers
+  changes:
+  - message: You can now only insert produce into the biogenerator when within range.
+    type: Fix
+  id: 32101
+  time: '2026-12-23T12:55:24.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/321
+- author: wonderulnewworld, sowelipililimute, Shimmers
+  changes:
+  - message: Consumed items now trickle into the bloodstream, instead of all at once
+      after a delay.
+    type: Tweak
+  - message: The guidebook now lists when reagents metabolize into other reagents.
+    type: Tweak
+  id: 29401
+  time: '2026-12-23T12:56:35.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/294
 Order: -1
 

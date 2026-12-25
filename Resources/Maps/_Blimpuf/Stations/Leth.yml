@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 283.1.7
+  engineVersion: 283.1.8
   forkId: ""
   forkVersion: ""
-  time: 11/17/2026 11:29:09
-  entityCount: 18055
+  time: 12/15/2026 01:42:57
+  entityCount: 18054
 maps:
 - 1
 grids:
@@ -9040,6 +9040,8 @@ entities:
     - type: RadiationGridResistance
     - type: NavMap
     - type: ExplosionAirtightGrid
+    - type: TileHistory
+      chunkHistory: {}
 - proto: AcousticGuitarInstrument
   entities:
   - uid: 3
@@ -9597,7 +9599,7 @@ entities:
       pos: -1.5,-11.5
     - type: DeviceList
       devices:
-      - 10790
+      - 6657
       - 500
       - 11053
       - 8087
@@ -75815,17 +75817,6 @@ entities:
       - 53
     - type: AtmosPipeColor
       color: '#0055CCFF'
-  - uid: 10790
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 0.5,-6.5
-    - type: DeviceNetwork
-      deviceLists:
-      - 39
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
   - uid: 10792
     components:
     - type: Transform
@@ -97105,6 +97096,21 @@ entities:
       pos: 44.5,-60.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
+  - uid: 6657
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 0.5,-6.5
+    - type: AccessReader
+      accessListsOriginal:
+      - - Command
+      - - Armory
+    - type: DeviceNetwork
+      deviceLists:
+      - 39
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
   - uid: 6758
     components:
     - type: Transform
@@ -97318,18 +97324,6 @@ entities:
       - - Armory
     - type: AtmosPipeColor
       color: '#0055CCFF'
-  - uid: 10771
-    components:
-    - type: Transform
-      parent: 2
-      rot: 1.5707963267948966 rad
-      pos: 0.5,-6.5
-      anchored: False
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-    - type: Physics
-      canCollide: True
-      bodyType: Dynamic
   - uid: 10772
     components:
     - type: Transform

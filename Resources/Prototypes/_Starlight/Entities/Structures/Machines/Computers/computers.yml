@@ -537,12 +537,7 @@
       title: comms-console-announcement-title-eng
       sound: /Audio/_Starlight/Announcements/announce2.ogg
       color: "#ff733c"
-      settableAlertLevels:
-        - green
-        - yellow
-        - orange
       canBroadcast: false
-      canShuttle: false
     - type: SecureCommandTerminalConsole
       enabled: false
     - type: Computer
@@ -579,9 +574,7 @@
       title: comms-console-announcement-title-med
       sound: /Audio/_Starlight/Announcements/announce2.ogg
       color: "#8fd6ff"
-      settableAlertLevels: []
       canBroadcast: false
-      canShuttle: false
     - type: SecureCommandTerminalConsole
       enabled: false
     - type: Computer
@@ -618,9 +611,7 @@
       title: comms-console-announcement-title-sci
       sound: /Audio/_Starlight/Announcements/announce2.ogg
       color: "#cd7ccd"
-      settableAlertLevels: []
       canBroadcast: false
-      canShuttle: false
     - type: SecureCommandTerminalConsole
       enabled: false
     - type: Computer
@@ -657,12 +648,7 @@
       title: comms-console-announcement-title-sec
       sound: /Audio/_Starlight/Announcements/announce2.ogg
       color: "#02cfe0"
-      settableAlertLevels:
-        - green
-        - blue
-        - red
       canBroadcast: false
-      canShuttle: false
     - type: SecureCommandTerminalConsole
       enabled: false
     - type: Computer
@@ -699,9 +685,7 @@
       title: comms-console-announcement-title-srv
       sound: /Audio/_Starlight/Announcements/announce2.ogg
       color: "#a6e012"
-      settableAlertLevels: []
       canBroadcast: false
-      canShuttle: false
     - type: SecureCommandTerminalConsole
       enabled: false
     - type: Computer
@@ -738,9 +722,7 @@
       title: comms-console-announcement-title-sup
       sound: /Audio/_Starlight/Announcements/announce2.ogg
       color: "#b48b57"
-      settableAlertLevels: []
       canBroadcast: false
-      canShuttle: false
     - type: SecureCommandTerminalConsole
       enabled: false
     - type: Computer
@@ -777,9 +759,7 @@
       title: comms-console-announcement-title-law
       sound: /Audio/_Starlight/Announcements/announce2.ogg
       color: "#10c410"
-      settableAlertLevels: []
       canBroadcast: false
-      canShuttle: false
     - type: SecureCommandTerminalConsole
       enabled: false
     - type: Computer

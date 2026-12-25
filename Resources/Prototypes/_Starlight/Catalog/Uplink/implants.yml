@@ -24,9 +24,9 @@
   productEntity: MindControlImplanter
   discountCategory: usualDiscounts
   discountDownTo:
-    Telecrystal: 10
+    Telecrystal: 20
   cost:
-    Telecrystal: 25
+    Telecrystal: 60
   categories:
     - UplinkDisruption
     - UplinkImplants

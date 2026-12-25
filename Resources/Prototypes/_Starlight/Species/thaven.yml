@@ -11,6 +11,7 @@
   maleFirstNames: NamesThaven
   femaleFirstNames: NamesThaven
   naming: First
+  customName: true
   sexes:
   - Male
   - Female
