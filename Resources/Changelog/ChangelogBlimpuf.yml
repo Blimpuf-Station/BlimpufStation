@@ -1601,5 +1601,12 @@ Entries:
   id: 32201
   time: '2026-12-25T10:54:09.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/322
+- author: Shimmers
+  changes:
+  - message: Internal slime storage now properly restores after dying in Geras form.
+    type: Fix
+  id: 31601
+  time: '2026-12-25T15:02:04.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/316
 Order: -1
 
