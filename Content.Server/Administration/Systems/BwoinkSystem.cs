@@ -544,7 +544,6 @@ namespace Content.Server.Administration.Systems
                 if (!string.IsNullOrEmpty(roleMention))
                 {
                     var message = new StringBuilder();
-                    message.AppendLine($"<@&{roleMention}>");
                     message.AppendLine("Unanswered SOS");
 
                     // Need webhook data to get the correct link for that channel rather than on-call data.
@@ -555,6 +554,9 @@ namespace Content.Server.Administration.Systems
                     }
 
                     payload = GeneratePayload(message.ToString(), existingEmbed.Username, existingEmbed.CharacterName);
+                    // Discord only pings the role when the mention is outside the embed.
+                    payload.Content = $"<@&{roleMention}>";
+                    payload.AllowedMentions.AllowRoleMentions();
 
                     var request = await _httpClient.PostAsync($"{_onCallUrl}?wait=true",
                         new StringContent(JsonSerializer.Serialize(payload), Encoding.UTF8, "application/json"));
