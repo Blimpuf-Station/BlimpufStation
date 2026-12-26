@@ -2,6 +2,7 @@ using System.Linq;
 using Content.Server.Silicons.Laws;
 using Content.Shared._Blimpuf.Silicons.Laws;
 using Content.Shared._Blimpuf.Silicons.Laws.Components;
+using Content.Shared._Starlight.Silicons.Borgs;
 using Content.Shared.Containers.ItemSlots;
 using Content.Shared.IdentityManagement;
 using Content.Shared.Popups;
@@ -33,17 +34,30 @@ public sealed class SiliconLawConfiguratorSystem : EntitySystem
         if (args.Cancelled || args.Handled || args.Args.Target is not { } target)
             return;
 
-        if (_itemSlots.GetItemOrNull(ent, "circuit_holder") is not { } board || !TryComp<SiliconLawProviderComponent>(board, out var provider))
+        if (_itemSlots.GetItemOrNull(ent, "circuit_holder") is not { } board ||
+            !TryComp<SiliconLawProviderComponent>(board, out var provider))
             return;
 
-        var laws = BuildLaws(provider);
+        if (!TryComp<WiresPanelComponent>(target, out var panel) || !panel.Open)
+            return;
 
-        if (TryComp<WiresPanelComponent>(target, out var panel) && panel.Open)
+        List<SiliconLaw> laws;
+
+        if (!TryComp<StationAIShuntComponent>(target, out var shunt) || shunt.Return is null )
         {
-            _siliconLaw.SetLaws(laws, target, provider.LawUploadSound);
-            _popup.PopupEntity(Loc.GetString("laws-configurator-success", ("user", Identity.Entity(args.User, EntityManager)), ("target", Identity.Entity(target, EntityManager))), target, PopupType.Medium);
-            args.Handled = true;
+            laws = BuildLaws(provider);
         }
+        else
+        {
+            var lawset = provider.Lawset ?? _siliconLaw.GetLawset(provider.Laws);
+            laws = [.. lawset.Laws];
+        }
+
+        _siliconLaw.SetLaws(laws, target, provider.LawUploadSound);
+        _popup.PopupEntity(
+            Loc.GetString("laws-configurator-success", ("user", Identity.Entity(args.User, EntityManager)),
+                ("target", Identity.Entity(target, EntityManager))), target, PopupType.Medium);
+        args.Handled = true;
     }
 
     private List<SiliconLaw> BuildLaws(SiliconLawProviderComponent provider)
