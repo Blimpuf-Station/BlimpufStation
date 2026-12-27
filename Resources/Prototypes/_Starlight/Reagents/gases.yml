@@ -1,6 +1,7 @@
 - type: reagent
   id: Ulnitranium
   name: reagent-name-ulnitranium
+  group: Utility
   desc: reagent-desc-ulnitranium
   physicalDesc: reagent-physical-desc-gaseous
   flavor: sour
@@ -21,6 +22,7 @@
 - type: reagent
   id: ZXA
   name: reagent-name-zxa
+  group: Utility
   desc: reagent-desc-zxa
   physicalDesc: reagent-physical-desc-gaseous
   flavor: sweet

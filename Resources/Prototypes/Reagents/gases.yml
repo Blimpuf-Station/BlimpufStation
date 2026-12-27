@@ -4,6 +4,7 @@
 - type: reagent
   id: Oxygen
   name: reagent-name-oxygen
+  group: Mundane
   desc: reagent-desc-oxygen
   physicalDesc: reagent-physical-desc-gaseous
   flavor: bitter
@@ -78,6 +79,7 @@
 - type: reagent
   id: Plasma
   name: reagent-name-plasma
+  group: Common
   desc: reagent-desc-plasma
   physicalDesc: reagent-physical-desc-gaseous
   flavor: bitter
@@ -121,6 +123,7 @@
 - type: reagent
   id: Tritium
   name: reagent-name-tritium
+  group: Common
   desc: reagent-desc-tritium
   physicalDesc: reagent-physical-desc-ionizing
   contrabandTier: Tier1 # Blimpuf
@@ -162,6 +165,7 @@
 - type: reagent
   id: CarbonDioxide
   name: reagent-name-carbon-dioxide
+  group: Mundane
   desc: reagent-desc-carbon-dioxide
   physicalDesc: reagent-physical-desc-odorless
   flavor: bitter
@@ -221,6 +225,7 @@
 - type: reagent
   id: Nitrogen
   name: reagent-name-nitrogen
+  group: Mundane
   desc: reagent-desc-nitrogen
   physicalDesc: reagent-physical-desc-gaseous
   flavor: bitter
@@ -267,6 +272,7 @@
 - type: reagent
   id: NitrousOxide
   name: reagent-name-nitrous-oxide
+  group: Mundane
   desc: reagent-desc-nitrous-oxide
   physicalDesc: reagent-physical-desc-gaseous
   flavor: bitter
@@ -353,6 +359,7 @@
 - type: reagent
   id: Frezon
   name: reagent-name-frezon
+  group: Common
   desc: reagent-desc-frezon
   physicalDesc: reagent-physical-desc-gaseous
   contrabandTier: Tier1 # Blimpuf

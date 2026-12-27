@@ -10,6 +10,7 @@
 
 - type: gas
   id: ZXA
+  group: Utility
   name: gases-zxa
   specificHeat: 21
   heatCapacityRatio: 1.5

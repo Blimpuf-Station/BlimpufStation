@@ -1,3 +1,17 @@
 ﻿<Document>
-    This is all the gaz you should probably know
+    ## Mundane
+    <GuideReagentGroupEmbed Group="Mundane"/>
+
+    ## Common
+    <GuideReagentGroupEmbed Group="Common"/>
+
+    ## Utility
+    <GuideReagentGroupEmbed Group="Utility"/>
+
+    ## Advanced
+    <GuideReagentGroupEmbed Group="Advanced"/>
+
+    ## Rare
+    <GuideReagentGroupEmbed Group="Rare"/>
+
 </Document>
