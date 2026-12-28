@@ -45,7 +45,7 @@
   - MedicalBackpack
   - MedicalDoctorOuterClothing
   - MedicalShoes
-  - MedicalDoctorPDA
+  #- MedicalDoctorPDA # Blimuf - Surgeon gets their own PDA
   - MedicalEyewear
   - SurvivalMedical
   - Trinkets

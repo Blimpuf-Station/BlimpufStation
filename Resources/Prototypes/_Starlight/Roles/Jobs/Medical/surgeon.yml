@@ -22,6 +22,7 @@
 - type: startingGear
   id: SurgeonGear
   equipment:
+    id: SurgeonPDA # Blimpuf
     ears: ClothingHeadsetMedical
     belt: ClothingBeltMedicalFilled
   inhand:
