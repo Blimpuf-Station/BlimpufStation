@@ -1608,5 +1608,12 @@ Entries:
   id: 31601
   time: '2026-12-25T15:02:04.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/316
+- author: Shimmers
+  changes:
+  - message: Fixed lizard assistant plushy unlock.
+    type: Fix
+  id: 33001
+  time: '2026-12-28T14:58:07.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/330
 Order: -1
 
