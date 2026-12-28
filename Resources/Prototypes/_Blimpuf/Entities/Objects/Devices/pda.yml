@@ -4,18 +4,21 @@
   name: surgeon PDA
   description: Shiny and sterile.
   components:
+  - type: Sprite
+    sprite: _Blimpuf/Objects/Devices/pda.rsi
   - type: Pda
     id: SurgeonIDCard
   - type: Appearance
     appearanceDataInit:
      enum.PdaVisuals.PdaType:
        !type:String
-       pda-medical
+       pda-surgeon
   - type: PdaBorderColor
     borderColor: "#d7d7d0"
-    accentVColor: "#447987"
+    accentVColor: "#29645A"
   - type: Icon
-    state: pda-medical
+    sprite: _Blimpuf/Objects/Devices/pda.rsi
+    state: pda-surgeon
   - type: GuideHelp
     guides:
     - MedicalDoctor
