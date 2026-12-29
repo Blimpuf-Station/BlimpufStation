@@ -121,6 +121,9 @@
           conditions:
           - !type:HasBudgetCondition
           - !type:MaxRuleOccurenceCondition
+          - !type:MutuallyExclusiveRuleCondition
+            rules:
+            - ZombieScaling
         - id: NukeopsScaling
           weight: 30 # this might seem high but it can only be selected while there's enough budget while other rules can roll later
           conditions:
@@ -141,11 +144,11 @@
           - !type:HasBudgetCondition
           - !type:MaxRuleOccurenceCondition
         - id: RevolutionaryScalingExtraHeadRev
-          weight: 100 #want moer non-headrev antag
+          weight: 100 #want more non-headrev antag
           conditions:
           - !type:HasBudgetCondition
           - !type:MaxRuleOccurenceCondition
-            max: 4 # 5 headrev max
+            max: 4 # 6 headrev max
           - !type:RequiresOtherRuleCondition
             rules:
             - RevolutionaryScaling
@@ -168,6 +171,10 @@
           conditions:
           - !type:HasBudgetCondition
           - !type:MaxRuleOccurenceCondition
+          - !type:MutuallyExclusiveRuleCondition
+            rules:
+            - WizardScaling
+            - WizardDuelScaling
         - id: ZombieScalingExtraInitial
           weight: 150 # want other antags + zeds more than other gamerules
           conditions:
