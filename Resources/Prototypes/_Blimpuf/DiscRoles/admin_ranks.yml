@@ -74,7 +74,7 @@
     roles:
     - 1587595749871325205 # Blimpuf Head Admins
     flags: [ADMIN, BAN, DEBUG, FUN, SERVER, SPAWN, VAREDIT, MAPPING, LOGS, ROUND, QUERY, ADMINHELP, VIEWNOTES, EDITNOTES, STEALTH, ADMINCHAT, MODERATOR, ADMINWHO]
-    oocColor: "#5ff6b6b"
+    oocColor: "#ff6b6b"
 
   - name: Game Admin
     roles:
