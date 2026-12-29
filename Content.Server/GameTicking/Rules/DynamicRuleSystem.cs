@@ -13,7 +13,6 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 using System.Linq;
 using Content.Server.Chat.Managers;
-using Content.Server.Database;
 using Content.Server.Antag;
 
 namespace Content.Server.GameTicking.Rules;
@@ -52,7 +51,7 @@ public sealed partial class DynamicRuleSystem : GameRuleSystem<DynamicRuleCompon
 
         component.Budget = _random.Next(component.StartingBudgetMin, component.StartingBudgetMax);
 
-        if(component.UsePlayerScaling) //blimpuf start - player scaling
+        if (component.UsePlayerScaling) //blimpuf start - player scaling
         {
             var playerCount = _ticker.GetEffectivePlayerCountGamerule(_ticker.ReadyPlayerCount());
 
@@ -208,7 +207,7 @@ public sealed partial class DynamicRuleSystem : GameRuleSystem<DynamicRuleCompon
 
         var executedRules = new List<EntityUid>();
 
-        void ProcessRules(List<EntityUid> executedRules, Entity<DynamicRuleComponent> entity) //blimpuf make this a function
+        void ProcessRules()
             {
                 foreach (var rule in GetRuleSpawns(entity))
                 {
@@ -218,6 +217,9 @@ public sealed partial class DynamicRuleSystem : GameRuleSystem<DynamicRuleCompon
                     // events calling its Added method are fired. This makes the rule
                     // hierarchy available for the Added method.
                     var ruleUid = GameTicker.AddGameRule(rule, entity.Comp.Rules);
+                    if (ruleUid == EntityUid.Invalid)
+                        continue;
+
                     var res = GameTicker.StartGameRule(ruleUid);
                     // Starlight end
                     // var res = GameTicker.StartGameRule(rule, out var ruleUid); Starlight - commented out in favor of the above
@@ -257,7 +259,7 @@ public sealed partial class DynamicRuleSystem : GameRuleSystem<DynamicRuleCompon
             {
                 var preBudget = entity.Comp.Budget;
 
-                ProcessRules(executedRules, entity);
+                ProcessRules();
 
                 if (preBudget == entity.Comp.Budget) //no more affordable rules
                     break;
@@ -267,7 +269,7 @@ public sealed partial class DynamicRuleSystem : GameRuleSystem<DynamicRuleCompon
         }
         else
         {
-            ProcessRules(executedRules, entity);
+            ProcessRules();
         }
         #endregion
 

@@ -64,19 +64,12 @@
   components:
   - type: GameRule
     minPlayers: 0
-    # Starlight Start
     denyGameRules:
     - AbductorsSpawn
   - type: SubRule
     table: !type:GroupSelector
       children:
       - id: NukiePlanetSpawn
-  #    - id: NukiePlanetSpawnWestern Blimpuf disabled
-  #    - id: NukiePlanetSpawnGeiger Blimpuf disabled
-  # Starlight end
-  # Starlight - removing the LoadMapRule from here to instead handle it in the dynamic rules above
-  #- type: LoadMapRule
-  #  mapPath: /Maps/_Starlight/nukieplanet.yml
   - type: AntagSelection
     antags:
     - !type:FixedAntagCount
@@ -87,10 +80,10 @@
       proto: NukeopsOperative
       range:
         min: 1
-        max: 1 # Blimpuf - only spawn additional via seperate rule
+        max: 1
   - type: DynamicRuleCost
     cost: 250
-    cooldown: 1 # Starlight
+    cooldown: 1
 
 - type: entity
   parent: [ BaseRoundstartAntagRule ]
@@ -123,23 +116,23 @@
   components:
   - type: GameRule
     minPlayers: 0
-    #delay: # Starlight start
+    #delay:
     #  min: 240 # Delay it so people can have some calm at the start.
-    #  max: 420 # Starlight end
+    #  max: 420
   - type: RevolutionaryRule
   - type: SpecialLobbyContent
     music: "/Audio/_Starlight/Lobby/Liberation.ogg"
     background: RevClown
   - type: AntagSelection
     selectionTime: PrePlayerSpawn
-    lateJoinAdditional: true # Starlight
+    lateJoinAdditional: true
     antags:
     - !type:FixedAntagCount
       proto: HeadRev
       count: 2
   - type: DynamicRuleCost
     cost: 250 #same as nukies
-    cooldown: 1 # Starlight
+    lateJoinAdditional: true
 
 - type: entity
   parent: [ BaseRoundstartAntagRule ]
@@ -205,15 +198,15 @@
     #  max: 900
   - type: ZombieRule
   - type: AntagSelection
-    lateJoinAdditional: true # Starlight
+    lateJoinAdditional: true
     antags:
     - !type:FixedAntagCount
       proto: InitialInfected
-      playerRatio: 18 # Starlight
+      playerRatio: 18
       count: 2 #
   - type: DynamicRuleCost
     cost: 200 # more interesting with other antags than most 'gamemode' antags
-    cooldown: 1 # Starlight
+    cooldown: 1
 
 - type: entity
   parent: [ BaseRoundstartAntagRule ]
@@ -267,7 +260,7 @@
   components:
   - type: GameRule
     minPlayers: 0
-  - type: AntagSelection # Starlight start
+  - type: AntagSelection
     agentName: wizard-round-end-name
     antags:
     - !type:FixedAntagCount
@@ -285,7 +278,6 @@
       cost: 300
 
 
-
 # midrounds
 
 #Sleeper agent
@@ -294,8 +286,8 @@
   id: SleeperAgentsScaling
   components:
   - type: StationEvent
-    globalAnnouncement: false # Starlight
-    startAnnouncement: station-event-communication-interception
+    globalAnnouncement: false
+    globalAnnouncement: false
     startAudio:
       path: /Audio/_Starlight/Announcements/attention.ogg
     duration: null # the rule has to last the whole round not 1 second

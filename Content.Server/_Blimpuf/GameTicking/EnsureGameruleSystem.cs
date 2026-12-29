@@ -5,11 +5,6 @@ namespace Content.Server._Blimpuf.GameTicking;
 
 public sealed partial class EnsureGameruleSystem : GameRuleSystem<EnsureGameruleComponent>
 {
-    public override void Initialize()
-    {
-        base.Initialize();
-    }
-
     protected override void Started(EntityUid uid, EnsureGameruleComponent component, GameRuleComponent gamerule, GameRuleStartedEvent args)
     {
 
