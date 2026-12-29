@@ -1563,5 +1563,57 @@ Entries:
   id: 31301
   time: '2026-12-16T20:13:45.000000+00:00'
   url: https://github.com/Blimpuf-Station/BlimpufStation/pull/313
+- author: Shimmers
+  changes:
+  - message: Removed Reach from the map pool.
+    type: Remove
+  id: 32001
+  time: '2026-12-22T22:08:15.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/320
+- author: Swonki
+  changes:
+  - message: VM97 "Ruin Sweeper", Salvage lead's unique shotgun.
+    type: Add
+  id: 30101
+  time: '2026-12-22T22:09:21.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/301
+- author: Shimmers
+  changes:
+  - message: You can now only insert produce into the biogenerator when within range.
+    type: Fix
+  id: 32101
+  time: '2026-12-23T12:55:24.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/321
+- author: wonderulnewworld, sowelipililimute, Shimmers
+  changes:
+  - message: Consumed items now trickle into the bloodstream, instead of all at once
+      after a delay.
+    type: Tweak
+  - message: The guidebook now lists when reagents metabolize into other reagents.
+    type: Tweak
+  id: 29401
+  time: '2026-12-23T12:56:35.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/294
+- author: leaf
+  changes:
+  - message: Changed job descriptions in the character creator tab.
+    type: Tweak
+  id: 32201
+  time: '2026-12-25T10:54:09.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/322
+- author: Shimmers
+  changes:
+  - message: Internal slime storage now properly restores after dying in Geras form.
+    type: Fix
+  id: 31601
+  time: '2026-12-25T15:02:04.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/316
+- author: Shimmers
+  changes:
+  - message: Fixed lizard assistant plushy unlock.
+    type: Fix
+  id: 33001
+  time: '2026-12-28T14:58:07.000000+00:00'
+  url: https://github.com/Blimpuf-Station/BlimpufStation/pull/330
 Order: -1
 

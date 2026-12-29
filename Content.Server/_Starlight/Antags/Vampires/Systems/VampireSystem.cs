@@ -37,6 +37,9 @@ using Content.Server._Starlight.Medical.Body.Systems;
 using Content.Shared._Starlight.Overlay.Components;
 using Content.Server._Starlight.Objectives.Components;
 using Content.Shared._Starlight.Vampire.Components;
+using Content.Shared._Starlight.Medical.Body.Components;
+using Content.Shared._Starlight.Medical.Body.Systems;
+using Content.Shared.Chemistry.Reagent;
 
 namespace Content.Server._Starlight.Antags.Vampires.Systems;
 
@@ -74,6 +77,7 @@ public sealed partial class VampireSystem : EntitySystem
     [Dependency] private MovementSpeedModifierSystem _movementSpeed = default!;
     [Dependency] private GameTicker _gameTicker = default!;
     [Dependency] private SharedInteractionSystem _interaction = default!;
+    [Dependency] private BodySystem _body = default!;
 
     private ISawmill? _sawmill;
     private static readonly ProtoId<DamageGroupPrototype> _bruteGroupId = "Brute";
@@ -638,6 +642,21 @@ public sealed partial class VampireSystem : EntitySystem
         Dirty(uid, comp);
     }
 
+    // Blimpuf start - query the stomach's holy water
+    internal FixedPoint2 GetHolyWaterAmount(EntityUid uid, ProtoId<ReagentPrototype> reagent)
+    {
+        var total = _solution.GetTotalPrototypeQuantity(uid, reagent);
+        foreach (var (organ, _) in _body.GetBodyOrgans(uid))
+        {
+            if (HasComp<StomachComponent>(organ)
+                && _solution.TryGetSolution(organ, StomachSystem.DefaultSolutionName, out _, out var contents))
+                total += contents.GetTotalPrototypeQuantity(reagent);
+        }
+
+        return total;
+    }
+    // Blimpuf end
+
     private void HandleHolyWater(EntityUid uid, VampireComponent comp)
     {
         if (comp.UniqueHumanoidVictims < 1)
@@ -646,7 +665,7 @@ public sealed partial class VampireSystem : EntitySystem
         if (_timing.CurTime < comp.NextHolyWaterTick)
             return;
 
-        var holywater = _solution.GetTotalPrototypeQuantity(uid, comp.HolyWaterReagentId);
+        var holywater = GetHolyWaterAmount(uid, comp.HolyWaterReagentId);
         if (holywater <= FixedPoint2.Zero)
             return;
 

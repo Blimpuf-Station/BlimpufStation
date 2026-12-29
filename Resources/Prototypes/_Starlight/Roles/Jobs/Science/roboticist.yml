@@ -1,7 +1,7 @@
 - type: job
   id: Roboticist
   name: job-name-roboticist
-  description: job-description-roboticist
+  description: job-description-roboticist-blimpuf
   playTimeTracker: JobRoboticist
   requirements:
   - !type:DepartmentTimeRequirement

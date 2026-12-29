@@ -27,6 +27,9 @@ public sealed partial class ProduceMaterialExtractorSystem : EntitySystem
         if (args.Handled)
             return;
 
+        if (!args.CanReach)
+            return;
+
         if (!this.IsPowered(ent, EntityManager))
             return;
 

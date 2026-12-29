@@ -1,7 +1,7 @@
 - type: job
   id: Captain
   name: job-name-captain
-  description: job-description-captain
+  description: job-description-captain-blimpuf
   playTimeTracker: JobCaptain
   requirements:
   - !type:DepartmentTimeRequirement

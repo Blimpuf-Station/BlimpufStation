@@ -1,7 +1,7 @@
 - type: job
   id: Chef
   name: job-name-chef
-  description: job-description-chef
+  description: job-description-chef-blimpuf
   playTimeTracker: JobChef
   startingGear: ChefGear
   icon: "JobIconChef"

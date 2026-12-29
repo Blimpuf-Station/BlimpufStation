@@ -1,7 +1,7 @@
 - type: job
   id: Chemist
   name: job-name-chemist
-  description: job-description-chemist
+  description: job-description-chemist-blimpuf
   playTimeTracker: JobChemist
   requirements:
   - !type:RoleTimeRequirement

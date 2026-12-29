@@ -7,6 +7,7 @@ using System.Threading.Tasks;
 using Content.Server.Chat.Managers;
 using Content.Server.Database;
 using Content.Server.GameTicking;
+using Content.Shared._Blimpuf.CCVar; // Blimpuf
 using Content.Shared.CCVar;
 using Content.Shared.Database;
 using Content.Shared.Players;
@@ -73,8 +74,6 @@ public sealed partial class BanManager : IBanManager, IPostInjectInit
     private string _serverName = string.Empty;
     private string _webhookUrl = string.Empty;
     private WebhookData? _webhookData;
-    private string _webhookName = "STARLIGHT Punishments";
-    private string _webhookAvatarUrl = "https://i.imgur.com/whiqrpC.png";
 
     private readonly Dictionary<ICommonSession, List<ServerRoleBanDef>> _cachedRoleBans = new();
     // Cached ban exemption flags are used to handle
@@ -697,6 +696,9 @@ public sealed partial class BanManager : IBanManager, IPostInjectInit
     {
         if (_webhookUrl == string.Empty) return;
 
+        payload.Username = _cfg.GetCVar(BlimpufCCVars.DiscordBanWebhookName);
+        payload.AvatarUrl = _cfg.GetCVar(BlimpufCCVars.DiscordBanWebhookAvatarUrl);
+
         var request = await _httpClient.PostAsync($"{_webhookUrl}?wait=true",
             new StringContent(JsonSerializer.Serialize(payload), Encoding.UTF8, "application/json"));
 
@@ -776,8 +778,6 @@ public sealed partial class BanManager : IBanManager, IPostInjectInit
         if (banDef.ExpirationTime != null && minutes != null) // Time ban
             return new WebhookPayload
             {
-                Username = _webhookName,
-                AvatarUrl = _webhookAvatarUrl,
                 AllowedMentions = allowedMentions,
                 Mentions = mentions,
                 Embeds = new List<Embed>
@@ -798,7 +798,7 @@ public sealed partial class BanManager : IBanManager, IPostInjectInit
                         Footer = new EmbedFooter
                         {
                             Text =  Loc.GetString("server-ban-footer", ("server", serverName), ("round", round)),
-                            IconUrl = "https://i.imgur.com/40FeP1B.png"
+                            IconUrl = _cfg.GetCVar(BlimpufCCVars.DiscordBanWebhookFooterIconUrl)
                         },
                     },
                 },
@@ -806,8 +806,6 @@ public sealed partial class BanManager : IBanManager, IPostInjectInit
         else // Perma ban
             return new WebhookPayload
             {
-                Username = _webhookName,
-                AvatarUrl = _webhookAvatarUrl,
                 AllowedMentions = allowedMentions,
                 Mentions = mentions,
                 Embeds = new List<Embed>
@@ -828,7 +826,7 @@ public sealed partial class BanManager : IBanManager, IPostInjectInit
                         Footer = new EmbedFooter
                         {
                             Text = Loc.GetString("server-ban-footer", ("server", serverName), ("round", round)),
-                            IconUrl = "https://i.imgur.com/40FeP1B.png"
+                            IconUrl = _cfg.GetCVar(BlimpufCCVars.DiscordBanWebhookFooterIconUrl)
                         },
                     },
                 },
@@ -894,8 +892,6 @@ public sealed partial class BanManager : IBanManager, IPostInjectInit
         if (banDef.ExpirationTime != null && minutes != null) // Time ban
             return new WebhookPayload
             {
-                Username = _webhookName,
-                AvatarUrl = _webhookAvatarUrl,
                 AllowedMentions = allowedMentions,
                 Mentions = mentions,
                 Embeds = new List<Embed>
@@ -916,7 +912,7 @@ public sealed partial class BanManager : IBanManager, IPostInjectInit
                         Footer = new EmbedFooter
                         {
                             Text =  Loc.GetString("server-ban-footer", ("server", serverName), ("round", round)),
-                            IconUrl = "https://i.imgur.com/40FeP1B.png"
+                            IconUrl = _cfg.GetCVar(BlimpufCCVars.DiscordBanWebhookFooterIconUrl)
                         },
                     },
                 },
@@ -924,8 +920,6 @@ public sealed partial class BanManager : IBanManager, IPostInjectInit
         else // Perma ban
             return new WebhookPayload
             {
-                Username = _webhookName,
-                AvatarUrl = _webhookAvatarUrl,
                 AllowedMentions = allowedMentions,
                 Mentions = mentions,
                 Embeds = new List<Embed>
@@ -946,7 +940,7 @@ public sealed partial class BanManager : IBanManager, IPostInjectInit
                         Footer = new EmbedFooter
                         {
                             Text = Loc.GetString("server-ban-footer", ("server", serverName), ("round", round)),
-                            IconUrl = "https://i.imgur.com/40FeP1B.png"
+                            IconUrl = _cfg.GetCVar(BlimpufCCVars.DiscordBanWebhookFooterIconUrl)
                         },
                     },
                 },

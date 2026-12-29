@@ -13,7 +13,7 @@
   metamorphicFillBaseName: fill-
   metamorphicChangeColor: false
   metabolisms:
-    Drink:
+    Digestion:
       effects:
       - !type:SatiateThirst
         factor: 3
@@ -28,11 +28,9 @@
           groups:
             Brute: -3
             Burn: -1.25
-    Alcohol:
-      effects:
-      - !type:Drunk
+      - &DraganDrunk !type:Drunk
         boozePower: 5
-      - !type:HealthChange
+      - &DraganVoxPoison !type:HealthChange
         conditions:
         - !type:ReagentCondition
           reagent: DraganSpecial
@@ -42,11 +40,8 @@
         damage:
           types:
             Poison: 0.4
-    Poison:
-      metabolismRate: 0.5
-      effects:
       # Enhanced screaming for higher doses
-      - !type:Emote
+      - &DraganScream !type:Emote
         emote: Scream
         showInChat: true
         force: true
@@ -56,7 +51,7 @@
           reagent: DraganSpecial
           min: 6
       # Toxin damage for non-Vox who dare to drink it
-      - !type:HealthChange
+      - &DraganPoison !type:HealthChange
         conditions:
         - !type:ReagentCondition
           reagent: DraganSpecial
@@ -67,7 +62,7 @@
         damage:
           types:
             Poison: 2
-      - !type:Vomit
+      - &DraganVomit !type:Vomit
         probability: 0.1
         conditions:
         - !type:ReagentCondition
@@ -76,24 +71,23 @@
         - !type:MetabolizerTypeCondition
           type: [ Vox ]
           inverted: true
-    Narcotic:
-      effects:
-      - !type:MovementSpeedModifier
+      # Narcotic
+      - &DraganSpeed !type:MovementSpeedModifier
         walkSpeedModifier: 1.20
         sprintSpeedModifier: 1.20
-      - !type:GenericStatusEffect
+      - &DraganStutter !type:GenericStatusEffect
         key: Stutter
         component: StutteringAccent
-      - !type:Jitter
-      - !type:GenericStatusEffect
+      - &DraganJitter !type:Jitter
+      - &DraganRemoveStun !type:GenericStatusEffect
         key: Stun
         time: 1.5
         type: Remove
-      - !type:GenericStatusEffect
+      - &DraganRemoveKnockdown !type:GenericStatusEffect
         key: KnockedDown
         time: 1.5
         type: Remove
-      - !type:GenericStatusEffect
+      - &DraganRainbows !type:GenericStatusEffect
         conditions:
         - !type:ReagentCondition
           reagent: DraganSpecial
@@ -102,6 +96,22 @@
         component: SeeingRainbows
         type: Add
         time: 120
+    Metabolites:
+      effects:
+      - *DraganDrunk
+      - *DraganVoxPoison
+    Bloodstream:
+      metabolismRate: 0.5
+      effects:
+      - *DraganScream
+      - *DraganPoison
+      - *DraganVomit
+      - *DraganSpeed
+      - *DraganStutter
+      - *DraganJitter
+      - *DraganRemoveStun
+      - *DraganRemoveKnockdown
+      - *DraganRainbows
 
 - type: reagent
   id: Highlander
@@ -118,7 +128,7 @@
   metamorphicFillBaseName: full-
   metamorphicChangeColor: false
   metabolisms:
-    Drink:
+    Digestion:
       effects:
       - !type:SatiateThirst
         factor: 2
@@ -153,7 +163,7 @@
   metamorphicFillBaseName: fill-
   metamorphicChangeColor: false
   metabolisms:
-    Drink:
+    Digestion:
       effects:
       - !type:SatiateThirst
         factor: 2

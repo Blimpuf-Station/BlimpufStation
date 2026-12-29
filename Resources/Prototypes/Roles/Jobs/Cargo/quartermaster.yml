@@ -1,7 +1,7 @@
 - type: job
   id: Quartermaster
   name: job-name-qm
-  description: job-description-qm
+  description: job-description-qm-blimpuf
   playTimeTracker: JobQuartermaster
   requirements:
   - !type:RoleTimeRequirement
