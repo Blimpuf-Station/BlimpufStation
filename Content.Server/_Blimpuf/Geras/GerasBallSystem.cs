@@ -24,6 +24,7 @@ public sealed partial class GerasBallSystem : EntitySystem
     [Dependency] private readonly SharedStorageSystem _storageSystem = default!;
     [Dependency] private readonly SharedContainerSystem _containerSystem = default!;
     [Dependency] private readonly UserInterfaceSystem _uiSystem = default!;
+
     public override void Initialize()
     {
         base.Initialize();
@@ -42,9 +43,11 @@ public sealed partial class GerasBallSystem : EntitySystem
         if (polymorphedComp.Action != null)
         {
             _actionsSystem.SetEnabled(polymorphedComp.Action.Value, false);
-            _popup.PopupEntity(Loc.GetString("geras-popup-morph-infected-failed-message-user"), uid, uid, PopupType.LargeCaution);
+            _popup.PopupEntity(Loc.GetString("geras-popup-morph-infected-failed-message-user"), uid, uid,
+                PopupType.LargeCaution);
         }
     }
+
     private void OnActivateInWorld(EntityUid uid, GerasBallComponent component, ActivateInWorldEvent args)
     {
         if (args.User != args.Target)
@@ -59,42 +62,18 @@ public sealed partial class GerasBallSystem : EntitySystem
             _storageSystem.OpenStorageUI(uid, args.User, storageComp, false);
         }
     }
+
     private void OnManualRevertAction(RevertPolymorphActionEvent args)
     {
-        if (!TryComp<PolymorphedEntityComponent>(args.Performer, out var polymorphedComp))
-            return;
-
-        if (polymorphedComp.Parent is not { } originalEntity)
-            return;
-
-        if (!Exists(originalEntity))
-            return;
-        if (!TryComp<StorageComponent>(args.Performer, out var sourceStorage) ||
-            !TryComp<StorageComponent>(originalEntity, out var targetStorage))
-            return;
-
-        var storedEntities = new List<EntityUid>(sourceStorage.Container.ContainedEntities);
-
-        foreach (var item in storedEntities)
-        {
-            if (_storageSystem.CanInsert(originalEntity, item, out _, targetStorage))
-            {
-                _storageSystem.Insert(originalEntity, item, out _, originalEntity, targetStorage);
-            }
-            else
-            {
-                _containerSystem.Remove(item, sourceStorage.Container);
-            }
-        }
-
-        _storageSystem.UpdateUI(originalEntity);
         var morphedEntity = args.Performer;
-        if (!HasComp<PendingZombieComponent>(morphedEntity))
-            return;
-        if (!HasComp<ZombieComponent>(morphedEntity))
-            return;
-        _popup.PopupEntity(Loc.GetString("geras-popup-morph-infected-failed-message-user"), morphedEntity, morphedEntity, PopupType.LargeCaution);
+
+        if (HasComp<ZombieComponent>(morphedEntity) || HasComp<PendingZombieComponent>(morphedEntity))
+        {
+            _popup.PopupEntity(Loc.GetString("geras-popup-morph-infected-failed-message-user"), morphedEntity,
+                morphedEntity, PopupType.LargeCaution);
+        }
     }
+
     private void OnPendingZombieShutdown(EntityUid uid, PendingZombieComponent component, ref ComponentShutdown args)
     {
         if (TryComp<GerasBallComponent>(uid, out var ballComp))
@@ -112,15 +91,12 @@ public sealed partial class GerasBallSystem : EntitySystem
             }
         }
     }
-    private void OnZombification(EntityUid uid, GerasBallComponent component, EntityZombifiedEvent args) => component.IsZombified = true;
+
+    private void OnZombification(EntityUid uid, GerasBallComponent component, EntityZombifiedEvent args) =>
+        component.IsZombified = true;
 
     private void OnGerasBallTerminating(EntityUid uid, GerasBallComponent component, ref EntityTerminatingEvent args)
     {
-        // 1. Only act if the Geras Ball form became zombified
-        if (!component.IsZombified)
-            return;
-
-        // 2. Fetch the polymorph tracking data on the same entity to find the original body
         if (!TryComp<PolymorphedEntityComponent>(uid, out var polymorphedComp))
             return;
 
@@ -130,11 +106,34 @@ public sealed partial class GerasBallSystem : EntitySystem
         if (!Exists(originalEntity))
             return;
 
-        // 3. Apply the Zombie component to the reverting original player body
+        // Move internal storage from Geras to Person
+        if (TryComp<StorageComponent>(uid, out var sourceStorage) && TryComp<StorageComponent>(originalEntity, out var targetStorage))
+        {
+            var storedEntities = new List<EntityUid>(sourceStorage.Container.ContainedEntities);
+
+            foreach (var item in storedEntities)
+            {
+                if (_storageSystem.CanInsert(originalEntity, item, out _, targetStorage))
+                {
+                    _storageSystem.Insert(originalEntity, item, out _, originalEntity, targetStorage);
+                }
+                else
+                {
+                    _containerSystem.Remove(item, sourceStorage.Container);
+                }
+            }
+
+            _storageSystem.UpdateUI(originalEntity);
+        }
+
+        // 1. Only act if the Geras Ball form became zombified
+        if (!component.IsZombified)
+            return;
+        // 2. Apply the Zombie component to the reverting original player body
         var zombieSystem = _entityManager.System<ZombieSystem>();
         zombieSystem.ZombifyEntity(originalEntity);
         var mobStateSystem = EntityManager.System<MobStateSystem>();
-        // 4. Force the state change to Dead
+        // 3. Force the state change to Dead
         mobStateSystem.ChangeMobState(originalEntity, MobState.Dead);
     }
 }

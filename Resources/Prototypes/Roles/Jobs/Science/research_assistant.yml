@@ -1,7 +1,7 @@
 ﻿- type: job
   id: ResearchAssistant
   name: job-name-research-assistant
-  description: job-description-research-assistant
+  description: job-description-research-assistant-blimpuf
   playTimeTracker: JobResearchAssistant
   requirements:
   - !type:DepartmentTimeRequirement

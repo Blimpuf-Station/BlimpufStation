@@ -5,6 +5,15 @@ namespace Content.Shared._Blimpuf.CCVar;
 [CVarDefs]
 public sealed partial class BlimpufCCVars
 {
+    public static readonly CVarDef<string> DiscordBanWebhookName =
+        CVarDef.Create("discord.ban_webhook_name", "Smile", CVar.SERVERONLY);
+
+    public static readonly CVarDef<string> DiscordBanWebhookAvatarUrl =
+        CVarDef.Create("discord.ban_webhook_avatar_url", "https://blimpuf.space/images/3/39/Smile-avatar-1024.png", CVar.SERVERONLY);
+
+    public static readonly CVarDef<string> DiscordBanWebhookFooterIconUrl =
+        CVarDef.Create("discord.ban_webhook_footer_icon_url", "https://blimpuf.space/favicon.png", CVar.SERVERONLY);
+
     public static readonly CVarDef<string> DiscordRolesApiUrl =
         CVarDef.Create("blimpuf.discord_roles.api_url", "", CVar.SERVERONLY | CVar.CONFIDENTIAL);
 

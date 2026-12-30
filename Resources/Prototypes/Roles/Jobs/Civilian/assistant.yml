@@ -1,7 +1,7 @@
 - type: job
   id: Assistant
   name: job-name-assistant
-  description: job-description-assistant
+  description: job-description-assistant-blimpuf
   playTimeTracker: JobPassenger
   startingGear: AssistantGear
   icon: "JobIconAssistant"
@@ -14,7 +14,7 @@
   overrideConsoleVisibility: false # SL - don't show in ID console
   hidden: true
   name: job-name-assistant
-  description: job-description-assistant
+  description: job-description-assistant-blimpuf
   playTimeTracker: JobAssistant
   startingGear: AssistantGear
   icon: "JobIconAssistant"

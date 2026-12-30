@@ -1,7 +1,7 @@
 - type: job
   id: Scientist
   name: job-name-scientist
-  description: job-description-scientist
+  description: job-description-scientist-blimpuf
   playTimeTracker: JobScientist
   requirements:
   - !type:DepartmentTimeRequirement

@@ -1,7 +1,7 @@
 - type: job
   id: ResearchDirector
   name: job-name-rd
-  description: job-description-rd
+  description: job-description-rd-blimpuf
   playTimeTracker: JobResearchDirector
   requirements:
   - !type:RoleTimeRequirement

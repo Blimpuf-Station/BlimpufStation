@@ -1,7 +1,7 @@
 - type: job
   id: Magistrate
   name: job-name-magistrate
-  description: job-description-magistrate
+  description: job-description-magistrate-blimpuf
   playTimeTracker: JobMagistrate
   requirements:
   - !type:DepartmentTimeRequirement

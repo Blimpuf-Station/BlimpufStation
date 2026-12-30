@@ -1,7 +1,7 @@
 - type: job
   id: HeadOfPersonnel
   name: job-name-hop
-  description: job-description-hop
+  description: job-description-hop-blimpuf
   playTimeTracker: JobHeadOfPersonnel
   requirements:
   - !type:OverallPlaytimeRequirement

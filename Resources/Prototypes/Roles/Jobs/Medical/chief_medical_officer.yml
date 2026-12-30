@@ -1,7 +1,7 @@
 - type: job
   id: ChiefMedicalOfficer
   name: job-name-cmo
-  description: job-description-cmo
+  description: job-description-cmo-blimpuf
   playTimeTracker: JobChiefMedicalOfficer
   requirements:
   - !type:RoleTimeRequirement

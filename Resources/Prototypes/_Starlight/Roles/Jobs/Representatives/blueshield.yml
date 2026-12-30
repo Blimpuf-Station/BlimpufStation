@@ -2,7 +2,7 @@
   id: BlueShield
   name: job-name-blueshield
   jobSelectName: job-name-blueshield-job-select
-  description: job-description-blueshield
+  description: job-description-blueshield-blimpuf
   playTimeTracker: JobBlueShield
   requirements:
   - !type:DepartmentTimeRequirement

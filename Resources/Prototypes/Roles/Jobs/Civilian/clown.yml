@@ -1,7 +1,7 @@
 - type: job
   id: Clown
   name: job-name-clown
-  description: job-description-clown
+  description: job-description-clown-blimpuf
   playTimeTracker: JobClown
   startingGear: ClownGear
   icon: "JobIconClown"

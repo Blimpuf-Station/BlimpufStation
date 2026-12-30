@@ -1,7 +1,7 @@
 - type: job
   id: Paramedic
   name: job-name-paramedic
-  description: job-description-paramedic
+  description: job-description-paramedic-blimpuf
   playTimeTracker: JobParamedic
   requirements:
   - !type:DepartmentTimeRequirement

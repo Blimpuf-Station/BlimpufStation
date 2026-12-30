@@ -1,7 +1,7 @@
 ﻿- type: job
   id: MedicalIntern
   name: job-name-intern
-  description: job-description-intern
+  description: job-description-intern-blimpuf
   playTimeTracker: JobMedicalIntern
   requirements:
   - !type:DepartmentTimeRequirement
