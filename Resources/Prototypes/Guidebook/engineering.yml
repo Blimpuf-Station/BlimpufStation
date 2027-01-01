@@ -50,7 +50,7 @@
   - AtmosphericsSystems
   - AtmosphericUpsets
   - AtmosTools
-  - Gasses
+  - GassesMixing
 
 - type: guideEntry
   id: GasManipulation
@@ -260,9 +260,9 @@
   text: "/ServerInfo/Guidebook/Engineering/AtmosTools.xml"
 
 - type: guideEntry
-  id: Gasses
-  name: guide-entry-gasses
-  text: "/ServerInfo/Guidebook/Engineering/Gasses.xml"
+  id: GassesMixing
+  name: guide-entry-gasses-mixing
+  text: "/ServerInfo/Guidebook/Engineering/GassesMixing.xml"
 
 - type: guideEntry
   id: ShuttleCraft

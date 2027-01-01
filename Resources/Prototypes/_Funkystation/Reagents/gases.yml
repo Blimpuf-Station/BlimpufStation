@@ -2,6 +2,7 @@
 - type: reagent
   id: BZ
   name: reagent-name-bz
+  group: Common
   desc: reagent-desc-bz
   physicalDesc: reagent-physical-desc-gaseous
   flavor: bitter
@@ -116,6 +117,7 @@
 - type: reagent
   id: Healium
   name: reagent-name-healium
+  group: Mundane
   desc: reagent-desc-healium
   physicalDesc: reagent-physical-desc-gaseous
   flavor: strange
@@ -197,6 +199,7 @@
 - type: reagent
   id: Nitrium
   name: reagent-name-nitrium
+  group: Advanced
   desc: reagent-desc-nitrium
   physicalDesc: reagent-physical-desc-gaseous
   flavor: sour
@@ -261,6 +264,7 @@
 - type: reagent
   id: Pluoxium
   name: reagent-name-pluoxium
+  group: Utility
   desc: reagent-desc-pluoxium
   physicalDesc: reagent-physical-desc-gaseous
   flavor: bitter
@@ -308,6 +312,7 @@
 - type: reagent
   id: Hyper-Noblium
   name: reagent-name-hyper-noblium
+  group: Advanced
   desc: reagent-desc-hyper-noblium
   physicalDesc: reagent-physical-desc-gaseous
   flavor: bitter
@@ -316,6 +321,7 @@
 - type: reagent
   id: Proto-Nitrate
   name: reagent-name-proto-nitrate
+  group: Advanced
   desc: reagent-desc-proto-nitrate
   physicalDesc: reagent-physical-desc-gaseous
   flavor: bitter
@@ -324,6 +330,7 @@
 - type: reagent
   id: Zauker
   name: reagent-name-zauker
+  group: Rare
   desc: reagent-desc-zauker
   physicalDesc: reagent-physical-desc-gaseous
   flavor: bitter
@@ -361,6 +368,7 @@
 - type: reagent
   id: Halon
   name: reagent-name-halon
+  group: Utility
   desc: reagent-desc-halon
   physicalDesc: reagent-physical-desc-gaseous
   flavor: bitter
@@ -369,6 +377,7 @@
 - type: reagent
   id: Helium
   name: reagent-name-helium
+  group: Advanced
   desc: reagent-desc-helium
   physicalDesc: reagent-physical-desc-gaseous
   flavor: bitter
@@ -377,6 +386,7 @@
 - type: reagent
   id: Anti-Noblium
   name: reagent-name-anti-noblium
+  group: Rare
   desc: reagent-desc-anti-noblium
   physicalDesc: reagent-physical-desc-gaseous
   flavor: bitter

@@ -5,6 +5,7 @@
   text: "/ServerInfo/Guidebook/References.xml"
   children:
   - Chemicals
+  - Gasses
   - Drinks
   - FoodRecipes
   - Writing

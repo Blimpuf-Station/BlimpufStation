@@ -1,0 +1,5 @@
+- type: guideEntry
+  id: GassesGlossary
+  name: guide-entry-gasses-glossary
+  text: "/ServerInfo/Guidebook/GassesTabs/Glossary.xml"
+  filterEnabled: True
