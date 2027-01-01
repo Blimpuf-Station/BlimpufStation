@@ -55,6 +55,8 @@ public sealed partial class AntagGhostRoleTest : AntagTest
         // Covered by NukeOpsTest
         "Nukeops",
         "NukeopsLate",
+        "NukeopsScaling", //blimpuf
+        "NukeopsScalingExtraOp", //blimpuf
         /// Groupings that don't already have their own tests
         // Covered by DerelictGenericCyborgSpawn
         "DerelictBorgiSpawn",
