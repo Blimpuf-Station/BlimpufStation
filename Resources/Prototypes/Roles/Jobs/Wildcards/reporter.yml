@@ -12,6 +12,8 @@
   access:
   - Service
   - Maintenance
+  extendedAccess:
+  - Theatre # Starlight end
 
 - type: startingGear
   id: ReporterGear

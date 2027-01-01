@@ -58,6 +58,8 @@
     - Mining
     - SalvageLead
     - Debrief
+    - Clown
+    - Mime
   special:
     - !type:AddImplantSpecial
       implants: [MindShieldImplant]
