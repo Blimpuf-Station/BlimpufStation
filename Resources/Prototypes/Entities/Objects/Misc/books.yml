@@ -89,7 +89,10 @@
       color: "#42b6f5"
   - type: GuideHelp
     guides:
-    - SS14
+    #- SS14 #Contains Metashielded info
+    - Jobs
+    - Survival
+    - Glossary
 
 - type: entity
   id: BookTheBookOfControl
@@ -230,7 +233,7 @@
   - type: GuideHelp
     guides:
     - Security
-    - Antagonists
+    #- Antagonists # Blimpuf Removed due to containing metashielded information
 
 - type: entity
   id: BookHowToKeepStationClean
