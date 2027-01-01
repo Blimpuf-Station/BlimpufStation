@@ -29,9 +29,33 @@ public sealed partial class LawboardSystem : EntitySystem
         var lawsetName = lawsetProto.Name != null
             ? _loc.GetString(lawsetProto.Name)
             : "Unknown";
-        var description = $"[color=cyan]An electronics board containing the [color=yellow]{lawsetName}[/color] lawset.[/color]\n[color=orange]Uploaded Laws:[/color]";
+        var description = $"[color=cyan]An electronics board containing the [color=yellow]{lawsetName}[/color] lawset.[/color]";
 
         int lawNum = lawsetProto.StartAtZero ? 0 : 1;
+
+        // Blimpuf Start- Cyborg only laws
+        if (lawsetProto.CyborgOnlyLaws is { } cyborgOnlyLaws && cyborgOnlyLaws.Count > 0)
+        {
+            lawNum -= cyborgOnlyLaws.Count;
+            description += $"\n[color=orange]Cyborg Only Laws:[/color]";
+
+            foreach (var lawId in cyborgOnlyLaws)
+            {
+                if (_prototype.TryIndex<SiliconLawPrototype>(lawId, out var lawProto))
+                {
+                    var lawText = lawProto.LawString != null
+                        ? _loc.GetString(lawProto.LawString)
+                        : lawProto.ID;
+
+                    description += $"\n[color=lime]Law {lawNum}:[/color] [color=white]{lawText}[/color]";
+                    lawNum++;
+                }
+            }
+        }
+
+        description += $"\n[color=orange]Silicon Laws:[/color]";
+        // Blimpuf End
+
         foreach (var lawId in lawsetProto.Laws)
         {
             if (_prototype.TryIndex<SiliconLawPrototype>(lawId, out var lawProto))
