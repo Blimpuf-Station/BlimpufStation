@@ -142,4 +142,9 @@ public enum InjectorBehavior
     /// The injector will draw from containers and inject into mobs.
     /// </summary>
     Dynamic = 1 << 2,
+
+    /// <summary>
+    /// The injector will inject only to the user.
+    /// </summary>
+    SelfInject = 1 << 3,
 }

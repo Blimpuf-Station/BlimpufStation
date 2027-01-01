@@ -1,0 +1,46 @@
+- type: entity
+  id: BoxFolderSyndicateClipboardEmpty
+  parent: [BoxFolderClipboardEmpty, BaseContrabandTier1, BaseSyndicateContraband]
+  name: Syndicate clipboard
+  description: A stylish clipboard in Syndicate colors.
+  components:
+    - type: Sprite
+      sprite: _Blimpuf/Admeme/Syndicate/shc-clipboard.rsi
+      layers:
+        - state: clipboard
+        - state: clipboard_paper
+          map: ["clipboard_paper"]
+          visible: false
+        - state: clipboard_pen
+          map: ["clipboard_pen"]
+          visible: false
+        - state: clipboard_over
+    - type: Item
+      sprite: _Blimpuf/Admeme/Syndicate/shc-clipboard.rsi
+    - type: Clothing
+      sprite: _Blimpuf/Admeme/Syndicate/shc-clipboard.rsi
+
+- type: entity
+  id: BoxFolderSyndicateClipboard
+  suffix: Filled
+  parent: [BoxFolderSyndicateClipboardEmpty, BoxFolderFill]
+
+- type: entity
+  id: BoxFolderSyndicateClipboardThreePapers
+  suffix: 3 papers
+  parent: [BoxFolderSyndicateClipboardEmpty, BoxFolderFillThreePapers]
+
+- type: entity
+  id: BoxFolderSyndicateClipboardSharp
+  suffix: Pen, Sharp
+  parent: BoxFolderSyndicateClipboardEmpty
+  components:
+    - type: EntityTableContainerFill
+      containers:
+        storagebase: !type:AllSelector
+          children:
+          - id: SharpPaper
+            amount: 20
+        pen_slot: !type:AllSelector
+          children:
+          - id: CyberPen

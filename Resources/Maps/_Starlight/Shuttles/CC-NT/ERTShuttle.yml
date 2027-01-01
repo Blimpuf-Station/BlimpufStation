@@ -1989,7 +1989,7 @@ entities:
     - type: Transform
       pos: 0.497077,3.6066496
       parent: 1
-- proto: CombatMedipen
+- proto: CombatMedipenCC
   entities:
   - uid: 297
     components:

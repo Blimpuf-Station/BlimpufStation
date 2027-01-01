@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-4.0",
+  "copyright": "CC variants by ItsMaitake. Taken from tgstation at 986af32e22a88dae14fd147d812a5a4d27c1bc30 | stimpen sprites made by PuroSlavKing (Github) for Space Station 14.",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "ccinjector1a"
+    },
+    {
+      "name": "ccinjector1a_empty"
+    },
+    {
+      "name": "ccinjector1b"
+    },
+    {
+      "name": "ccinjector1b_empty"
+    },
+    {
+      "name": "ccinjector2a"
+    },
+    {
+      "name": "ccinjector2a_empty"
+    },
+    {
+      "name": "ccinjector2b"
+    },
+    {
+      "name": "ccinjector2b_empty"
+    },
+    {
+      "name": "ccinjector3a"
+    },
+    {
+      "name": "ccinjector3a_empty"
+    },
+    {
+      "name": "ccinjector3b"
+    },
+    {
+      "name": "ccinjector3b_empty"
+    },
+    {
+      "name": "ccinjector4a"
+    },
+    {
+      "name": "ccinjector4a_empty"
+    },
+    {
+      "name": "ccinjector4b"
+    },
+    {
+      "name": "ccinjector4b_empty"
+    },
+    {
+      "name": "ccinjector5a"
+    },
+    {
+      "name": "ccinjector5a_empty"
+    },
+    {
+      "name": "ccinjector5b"
+    },
+    {
+      "name": "ccinjector5b_empty"
+    },
+    {
+      "name": "ccinjector6a"
+    },
+    {
+      "name": "ccinjector6a_empty"
+    },
+    {
+      "name": "ccinjector6b"
+    },
+    {
+      "name": "ccinjector6b_empty"
+    }
+  ]
+}

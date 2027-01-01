@@ -23461,7 +23461,7 @@ entities:
       user: 3601
     - type: Physics
       canCollide: False
-- proto: CombatMedipen
+- proto: CombatMedipenCC
   entities:
   - uid: 97
     components:
